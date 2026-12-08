@@ -1,6 +1,6 @@
 # Unidade 05 · house model
 
-Generated 2026-11-04 17:54 from the interactive 3D model. Source drawings: floor plans (térreo, superior) and sections Corte AA / Corte BB at 1:50. Two-floor attached townhouse.
+Generated 2026-12-08 12:08 from the interactive 3D model. Source drawings: floor plans (térreo, superior) and sections Corte AA / Corte BB at 1:50. Two-floor attached townhouse.
 
 ## How to read this file
 
@@ -64,6 +64,7 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | g12 | Garagem chamfer | 242, 1200 | 295, 1253 | 75 | 10 | 290 | masonry | no | no | — |
 | g13 | Garagem side | 295, 1253 | 295, 1695 | 442 | 10 | 290 | masonry | no | no | door 142×210 @311 (approx) |
 | g14 | Entrance | 300, 1488 | 476, 1488 | 176 | 10 | 290 | masonry | yes | no | door 130×250 @106 |
+| wyioquh | Wall 41 | 25, 1690 | 285, 1690 | 260 | 10 | 290 | masonry | yes | no | door 600×280 @0 |
 
 ### Superior
 
@@ -98,7 +99,7 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 
 ## Junction boxes
 
-96 boxes: 75 on walls, 21 on ceilings. Boxes are 12 × 12 cm squares (panels 30 × 45). Ceiling boxes sit on the underside of the slab or roof above their floor.
+128 boxes: 106 on walls, 22 on ceilings. Boxes are 12 × 12 cm squares (panels and the alarm central 30 × 45). Ceiling boxes sit on the underside of the slab or roof above their floor.
 
 | ID | Label | Type | Circuit | Floor | Room | Mount | Wall | Along | z | Face | Faces | Plan x, y | Abs. elevation | Approx | Conduits |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -121,7 +122,7 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | gLh | Wall light h | Light point | 1 | Térreo | Churrasqueira (r3) | wall | g2 Party wall (right) | 596 | 200 | A | −x (left) | 475, 446 | 200 | yes | 1 |
 | gM | Spa motor (hidromassagem) | Other | 5 | Térreo | Churrasqueira (r3) | wall | g8 Churrasqueira / Estar | 437 | 30 | B | −y (toward back) | 457, 564 | 30 | yes | 1 |
 | gLa | Light a (Estar) | Light point | 1 | Térreo | Estar/Jantar (r5) | ceiling | — | — | — | — | down (ceiling) | 146, 726 | 290 | no | 6 |
-| gLj | Light j (Cozinha) | Light point | 1 | Térreo | Cozinha (r4) | ceiling | — | — | — | — | down (ceiling) | 373, 726 | 290 | no | 4 |
+| gLj | Light j (Cozinha) | Light point | 1 | Térreo | Cozinha (r4) | ceiling | — | — | — | — | down (ceiling) | 373, 726 | 290 | no | 5 |
 | gLk | Light k (Jantar) | Light point | 1 | Térreo | Estar/Jantar (r5) | ceiling | — | — | — | — | down (ceiling) | 94, 1037 | 290 | no | 3 |
 | gK1 | Outlet Cozinha (under window) | Outlet | 3 | Térreo | Cozinha (r4) | wall | g8 Churrasqueira / Estar | 293 | 100 | A | +y (toward street) | 313, 576 | 100 | yes | 1 |
 | gK2 | Outlet Cozinha 1 | Outlet | 3 | Térreo | Cozinha (r4) | wall | g2 Party wall (right) | 784 | 110 | A | −x (left) | 475, 634 | 110 | yes | 1 |
@@ -198,107 +199,171 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | by3a9gz | Box 94 | Outlet | — | Térreo | Churrasqueira (r3) | wall | g8 Churrasqueira / Estar | 212 | 122 | B | −y (toward back) | 232, 564 | 122 | no | 0 |
 | binmxjl | Box 95 | Outlet | — | Térreo | Cozinha (r4) | wall | g10 Cozinha / Estar | 113 | 75 | B | −y (toward back) | 381, 874 | 75 | no | 1 |
 | bhl7tz3 | Box 96 | Outlet | — | Térreo | Cozinha (r4) | wall | g10 Cozinha / Estar | 113 | 75 | B | −y (toward back) | 381, 874 | 75 | no | 0 |
+| aJ0 | Alarm junction (rises to central) | Junction box | — | Térreo | Estar/Jantar (r5) | ceiling | — | — | — | — | down (ceiling) | 249, 821 | 290 | yes | 9 |
+| aCam1 | Camera (back yard) | Camera | — | Térreo | Lavanderia (r1) | wall | g3 A.Serviço back | 8 | 220 | B | −y (toward back) | 28, -1 | 220 | no | 1 |
+| aS1 | Sensor A.Serviço window | Alarm sensor (door/window) | — | Térreo | Lavanderia (r1) | wall | g3 A.Serviço back | 107 | 220 | A | +y (toward street) | 127, 11 | 220 | yes | 1 |
+| aS2 | Sensor A.Serviço door | Alarm sensor (door/window) | — | Térreo | Churrasqueira (r3) | wall | g4 A.Serviço side | 176 | 220 | B | +x (right) | 170, 176 | 220 | yes | 2 |
+| aM1 | Motion sensor Churrasqueira | Motion sensor | — | Térreo | Churrasqueira (r3) | wall | g4 A.Serviço side | 264 | 220 | B | +x (right) | 170, 264 | 220 | yes | 3 |
+| aS3 | Sensor Lavabo door | Alarm sensor (door/window) | — | Térreo | — | wall | g6 Lavabo side | 74 | 220 | B | +x (right) | 156, 350 | 220 | yes | 2 |
+| aS4 | Sensor Estar (door side) | Alarm sensor (door/window) | — | Térreo | Estar/Jantar (r5) | wall | g8 Churrasqueira / Estar | 234 | 220 | A | +y (toward street) | 254, 576 | 220 | yes | 2 |
+| aS5 | Sensor Estar window | Alarm sensor (door/window) | — | Térreo | Cozinha (r4) | wall | g8 Churrasqueira / Estar | 257 | 220 | A | +y (toward street) | 277, 576 | 220 | yes | 2 |
+| aVP | Video intercom | Video intercom | — | Térreo | Cozinha (r4) | wall | g10 Cozinha / Estar | 27 | 150 | B | −y (toward back) | 295, 874 | 150 | yes | 1 |
+| aM2 | Motion sensor stair | Motion sensor | — | Térreo | Estar/Jantar (r5) | wall | g10 Cozinha / Estar | 48 | 220 | A | +y (toward street) | 316, 886 | 220 | yes | 1 |
+| aS6 | Sensor Garagem window | Alarm sensor (door/window) | — | Térreo | Estar/Jantar (r5) | wall | g11 Garagem / Estar | 104 | 220 | B | −y (toward back) | 124, 1194 | 220 | yes | 2 |
+| aKey | Alarm keypad | Alarm keypad | — | Térreo | — | wall | g13 Garagem side | 198 | 150 | B | +x (right) | 301, 1451 | 150 | no | 1 |
+| aS7 | Sensor entrance door | Alarm sensor (door/window) | — | Térreo | — | wall | g14 Entrance | 24 | 260 | B | −y (toward back) | 324, 1482 | 260 | yes | 1 |
+| aCam2 | Camera (entrance) | Camera | — | Térreo | — | wall | g2 Party wall (right) | 1655 | 220 | A | −x (left) | 475, 1505 | 220 | no | 1 |
+| aCentral | Alarm central | Alarm central | — | Superior | Circ. (r10) | wall | u13 Dormitório 2 side | 205 | 150 | A | −x (left) | 244, 780 | 452 | yes | 7 |
+| aS8 | Sensor Dormitório window | Alarm sensor (door/window) | — | Superior | Dormitório (r7) | wall | u3 Dormitório back | 164 | 220 | A | +y (toward street) | 314, 11 | 522 | yes | 1 |
+| aS9 | Sensor BWC window | Alarm sensor (door/window) | — | Superior | BWC (r8) | wall | u5 BWC window wall | 13 | 220 | A | +y (toward street) | 33, 171 | 522 | yes | 2 |
+| aS10 | Sensor BWC door | Alarm sensor (door/window) | — | Superior | Circ. (r10) | wall | u4 BWC / Dormitório | 348 | 220 | B | +x (right) | 156, 348 | 522 | yes | 2 |
+| aS11 | Sensor light well (circulation) | Alarm sensor (door/window) | — | Superior | Circ. (r10) | wall | u8 Vazio glass (circulation) | 118 | 220 | A | −x (left) | 234, 443 | 522 | yes | 1 |
+| aS12 | Sensor light well (BWC side) | Alarm sensor (door/window) | — | Superior | Circ. (r10) | wall | u9 Vazio glass (light well) | 70 | 220 | B | +x (right) | 156, 498 | 522 | yes | 3 |
+| aS13 | Sensor BWC suíte window | Alarm sensor (door/window) | — | Superior | BWC (r9) | wall | u10 BWC 2 back | 120 | 220 | A | +y (toward street) | 140, 576 | 522 | yes | 3 |
+| aS14 | Sensor Dormitório 2 window | Alarm sensor (door/window) | — | Superior | Dormitório (r11) | wall | u11 Dormitório 2 back | 158 | 220 | A | +y (toward street) | 398, 576 | 522 | yes | 1 |
+| aS15 | Sensor Sacada door | Alarm sensor (door/window) | — | Superior | Suíte Casal (r12) | wall | u22 Suíte / Sacada | 235 | 220 | B | −y (toward back) | 255, 1564 | 522 | yes | 1 |
+| aTV1 | TV Dormitório | TV outlet | — | Superior | Dormitório (r7) | wall | u3 Dormitório back | 257 | 30 | A | +y (toward street) | 407, 11 | 332 | yes | 1 |
+| aD1 | Phone/data Dormitório | Phone/data outlet | — | Superior | Dormitório (r7) | wall | u2 Party wall (right) | 452 | 30 | A | −x (left) | 475, 302 | 332 | yes | 2 |
+| aTV2 | TV Dormitório 2 | TV outlet | — | Superior | Dormitório (r11) | wall | u15 Dormitório 2 front | 104 | 30 | B | −y (toward back) | 398, 874 | 332 | yes | 2 |
+| aD2 | Phone/data Dormitório 2 | Phone/data outlet | — | Superior | Dormitório (r11) | wall | u2 Party wall (right) | 756 | 30 | A | −x (left) | 475, 606 | 332 | yes | 1 |
+| aTV3 | TV stair wall | TV outlet | — | Superior | Vazio (r16) | wall | u2 Party wall (right) | 1237 | 30 | A | −x (left) | 475, 1087 | 332 | yes | 2 |
+| aD3 | Phone/data stair wall | Phone/data outlet | — | Superior | Vazio (r16) | wall | u2 Party wall (right) | 1274 | 30 | A | −x (left) | 475, 1124 | 332 | yes | 1 |
+| aD4 | Phone/data Suíte | Phone/data outlet | — | Superior | Vazio (r16) | wall | u21 Suíte side (vazio) | 201 | 30 | A | −x (left) | 289, 1446 | 332 | yes | 2 |
+| aTV4 | TV Suíte | TV outlet | — | Superior | Suíte Casal (r12) | wall | u1 Party wall (left) | 1507 | 30 | B | +x (right) | 21, 1507 | 332 | yes | 1 |
+| bl403xe | Sirene Garagem | Outlet | — | Térreo | Garagem (r6) | wall | wyioquh Wall 41 | 110 | 284 | B | −y (toward back) | 135, 1684 | 284 | no | 1 |
 
 ## Conduits
 
-94 conduits, 253.54 m in total. Orthogonal routing runs on the wall face; otherwise it rises to 6 cm below the ceiling, runs straight through the ceiling/slab to the other box (ceiling boxes connect directly at that level) and drops to it. Straight routing is a direct line.
+126 conduits, 416.58 m in total. Orthogonal routing runs on the wall face; otherwise it rises to 6 cm below the ceiling, runs straight through the ceiling/slab to the other box (ceiling boxes connect directly at that level) and drops to it. Straight routing is a direct line. Custom routing passes through the listed joints.
 
-| ID | From | To | Routing | Length (m) | Path points (x, y, abs. elevation) |
-|---|---|---|---|---|---|
-| c1 | gLb Light b (A.Serviço) | gA2 Outlet A.Serviço 2 | orthogonal | 2.53 | (90, 134, 284) → (21, 94, 284) → (21, 94, 110) |
-| c2 | gA2 Outlet A.Serviço 2 | gA1 Outlet A.Serviço 1 | orthogonal | 0.50 | (21, 94, 110) → (21, 44, 110) |
-| c3 | gLb Light b (A.Serviço) | gA3 Outlet A.Serviço 3 | orthogonal | 2.93 | (90, 134, 284) → (158, 36, 284) → (158, 36, 110) |
-| c4 | gLb Light b (A.Serviço) | gA4 Switch b + outlet | orthogonal | 2.50 | (90, 134, 284) → (158, 168, 284) → (158, 168, 110) |
-| c5 | gLb Light b (A.Serviço) | gLg Light g (Churrasqueira) | orthogonal | 2.35 | (90, 134, 284) → (323, 162, 284) |
-| c6 | gLb Light b (A.Serviço) | gLc Light c (Lavabo) | orthogonal | 2.17 | (90, 134, 284) → (84, 351, 284) |
-| c7 | gLg Light g (Churrasqueira) | gSf Switch f | orthogonal | 2.56 | (323, 162, 284) → (433, 83, 214) → (433, 83, 110) |
-| c8 | gSf Switch f | gLf Light f (grill hood) | orthogonal | 0.72 | (433, 83, 110) → (433, 83, 160) → (455, 83, 160) |
-| c9 | gLg Light g (Churrasqueira) | gC3 Double outlet Churrasqueira | orthogonal | 3.73 | (323, 162, 284) → (475, 291, 284) → (475, 291, 110) |
-| c10 | gC1 Outlet Churrasqueira 1 | gC2 Outlet Churrasqueira 2 | orthogonal | 0.90 | (475, 98, 110) → (475, 188, 110) |
-| c11 | gC2 Outlet Churrasqueira 2 | gC3 Double outlet Churrasqueira | orthogonal | 1.03 | (475, 188, 110) → (475, 291, 110) |
-| c12 | gC3 Double outlet Churrasqueira | gLh Wall light h | orthogonal | 2.45 | (475, 291, 110) → (475, 291, 200) → (475, 446, 200) |
-| c13 | gLg Light g (Churrasqueira) | gShgi Switch h/g/i | orthogonal | 3.85 | (323, 162, 284) → (156, 291, 284) → (156, 291, 110) |
-| c14 | gLg Light g (Churrasqueira) | gLc Light c (Lavabo) | orthogonal | 3.05 | (323, 162, 284) → (84, 351, 284) |
-| c15 | gLc Light c (Lavabo) | gSc Switch c | orthogonal | 2.34 | (84, 351, 284) → (144, 345, 284) → (144, 345, 110) |
-| c16 | gLc Light c (Lavabo) | gLav Outlet Lavabo | orthogonal | 2.57 | (84, 351, 284) → (21, 406, 284) → (21, 406, 110) |
-| c17 | gLav Outlet Lavabo | gLi Wall light i (light well) | orthogonal | 1.87 | (21, 406, 110) → (21, 406, 200) → (21, 503, 200) |
-| c18 | gLc Light c (Lavabo) | gLa Light a (Estar) | orthogonal | 3.80 | (84, 351, 284) → (146, 726, 284) |
-| c19 | gLa Light a (Estar) | gK1 Outlet Cozinha (under window) | orthogonal | 4.08 | (146, 726, 284) → (313, 576, 284) → (313, 576, 100) |
-| c20 | gLa Light a (Estar) | gE1 Outlet Estar 1 | orthogonal | 4.20 | (146, 726, 284) → (21, 616, 284) → (21, 616, 30) |
-| c21 | gE1 Outlet Estar 1 | gE2 Outlet Estar 2 | orthogonal | 2.99 | (21, 616, 30) → (21, 915, 30) |
-| c22 | gLa Light a (Estar) | gLj Light j (Cozinha) | orthogonal | 2.27 | (146, 726, 284) → (373, 726, 284) |
-| c23 | gLa Light a (Estar) | gSak Switch a + k | orthogonal | 3.83 | (146, 726, 284) → (280, 886, 284) → (280, 886, 110) |
-| c24 | gSak Switch a + k | gK5 Outlet + switch j (Cozinha) | orthogonal | 3.79 | (280, 886, 110) → (280, 886, 284) → (308, 874, 284) → (308, 874, 110) |
-| c25 | gLa Light a (Estar) | gLk Light k (Jantar) | orthogonal | 3.15 | (146, 726, 284) → (94, 1037, 284) |
-| c26 | gLj Light j (Cozinha) | gM Spa motor (hidromassagem) | orthogonal | 4.37 | (373, 726, 284) → (457, 564, 284) → (457, 564, 30) |
-| c27 | gLj Light j (Cozinha) | gK3 Outlet Cozinha 2 | orthogonal | 2.76 | (373, 726, 284) → (475, 717, 284) → (475, 717, 110) |
-| c28 | gK2 Outlet Cozinha 1 | gK3 Outlet Cozinha 2 | orthogonal | 0.83 | (475, 634, 110) → (475, 717, 110) |
-| c29 | gK3 Outlet Cozinha 2 | gK4 Outlet Cozinha 3 | orthogonal | 1.30 | (475, 717, 110) → (475, 847, 110) |
-| c30 | gLj Light j (Cozinha) | gQD1 QD1 | orthogonal | 2.82 | (373, 726, 284) → (358, 874, 284) → (358, 874, 150) |
-| c31 | gLk Light k (Jantar) | gE3 Outlet Jantar | orthogonal | 4.13 | (94, 1037, 284) → (21, 1178, 284) → (21, 1178, 30) |
-| c32 | gLk Light k (Jantar) | gLd1 Light d 1 (Garagem) | orthogonal | 2.99 | (94, 1037, 284) → (155, 1330, 284) |
-| c33 | gLd1 Light d 1 (Garagem) | gLd2 Light d 2 (Garagem) | orthogonal | 2.46 | (155, 1330, 284) → (155, 1576, 284) |
-| c34 | gLd1 Light d 1 (Garagem) | gG1 Outlet Garagem | orthogonal | 3.22 | (155, 1330, 284) → (269, 1236, 284) → (269, 1236, 110) |
-| c35 | gLd1 Light d 1 (Garagem) | gH1 Outlet hall | orthogonal | 5.77 | (155, 1330, 284) → (475, 1375, 284) → (475, 1375, 30) |
-| c36 | gLe1 Stair light e 1 | gS1 Double outlet stair 1 | orthogonal | 3.06 | (475, 930, 200) → (475, 930, 30) → (475, 1066, 30) |
-| c37 | gS1 Double outlet stair 1 | gLe2 Stair light e 2 | orthogonal | 2.00 | (475, 1066, 30) → (475, 1066, 200) → (475, 1096, 200) |
-| c38 | gLe2 Stair light e 2 | gS2 Double outlet stair 2 | orthogonal | 2.13 | (475, 1096, 200) → (475, 1096, 30) → (475, 1139, 30) |
-| c39 | gS2 Double outlet stair 2 | gLe3 Stair light e 3 | orthogonal | 3.12 | (475, 1139, 30) → (475, 1139, 200) → (475, 1281, 200) |
-| c40 | gLe3 Stair light e 3 | gH1 Outlet hall | orthogonal | 2.64 | (475, 1281, 200) → (475, 1281, 30) → (475, 1375, 30) |
-| c41 | gH1 Outlet hall | gSuve Switch u/v/e (riser up) | orthogonal | 1.46 | (475, 1375, 30) → (475, 1375, 110) → (475, 1441, 110) |
-| c42 | gSuve Switch u/v/e (riser up) | gSd Switch d | orthogonal | 0.40 | (475, 1441, 110) → (475, 1481, 110) |
-| c43 | uLl Light l (Dormitório) | uO1 Outlet Dormitório 1 | orthogonal | 4.24 | (315, 162, 576) → (216, 11, 576) → (216, 11, 332) |
-| c44 | uLl Light l (Dormitório) | uSl1 Switch l (3-way) | orthogonal | 3.44 | (315, 162, 576) → (413, 11, 576) → (413, 11, 412) |
-| c45 | uSl1 Switch l (3-way) | uO2 Outlet Dormitório 2 | orthogonal | 1.02 | (413, 11, 412) → (413, 11, 332) → (435, 11, 332) |
-| c46 | uLl Light l (Dormitório) | uO3 Outlet Dormitório 3 | orthogonal | 4.44 | (315, 162, 576) → (475, 282, 576) → (475, 282, 332) |
-| c47 | uLl Light l (Dormitório) | uLm Light m (BWC) | orthogonal | 2.71 | (315, 162, 576) → (82, 300, 576) |
-| c48 | uLl Light l (Dormitório) | uSmw Switch m + w (3-way) | orthogonal | 4.02 | (315, 162, 576) → (156, 340, 576) → (156, 340, 412) |
-| c49 | uLl Light l (Dormitório) | uSl2 Switch l (3-way, door) | orthogonal | 3.26 | (315, 162, 576) → (257, 314, 576) → (257, 314, 412) |
-| c50 | uLl Light l (Dormitório) | uLw1 Light w 1 (Circ.) | orthogonal | 4.47 | (315, 162, 576) → (204, 595, 576) |
-| c51 | uLm Light m (BWC) | uSmw Switch m + w (3-way) | orthogonal | 2.48 | (82, 300, 576) → (156, 340, 576) → (156, 340, 412) |
-| c52 | uLm Light m (BWC) | uLmir1 Wall light (BWC mirror) | orthogonal | 1.68 | (82, 300, 576) → (21, 372, 576) → (21, 372, 502) |
-| c53 | uLmir1 Wall light (BWC mirror) | uO4 Outlet BWC | orthogonal | 0.55 | (21, 372, 502) → (21, 372, 522) → (21, 407, 522) |
-| c54 | uLw1 Light w 1 (Circ.) | uSw Switch w (3-way) | orthogonal | 2.12 | (204, 595, 576) → (234, 557, 576) → (234, 557, 412) |
-| c55 | uLw1 Light w 1 (Circ.) | uLn Light n (BWC suíte) | orthogonal | 1.58 | (204, 595, 576) → (82, 696, 576) |
-| c56 | uLw1 Light w 1 (Circ.) | uLr Light r (Dormitório 2) | orthogonal | 2.07 | (204, 595, 576) → (366, 724, 576) |
-| c57 | uLw1 Light w 1 (Circ.) | uLw2 Light w 2 (stair top) | orthogonal | 3.39 | (204, 595, 576) → (226, 933, 576) |
-| c58 | uLn Light n (BWC suíte) | uSh Shower | orthogonal | 1.68 | (82, 696, 576) → (21, 600, 576) → (21, 600, 522) |
-| c59 | uLn Light n (BWC suíte) | uLt Wall light t (mirror) | orthogonal | 1.71 | (82, 696, 576) → (21, 772, 576) → (21, 772, 502) |
-| c60 | uLt Wall light t (mirror) | uO5 Outlet BWC suíte | orthogonal | 0.56 | (21, 772, 502) → (21, 772, 522) → (21, 808, 522) |
-| c61 | uLn Light n (BWC suíte) | uStn Switch t + n | orthogonal | 2.93 | (82, 696, 576) → (63, 824, 576) → (63, 824, 412) |
-| c62 | uLn Light n (BWC suíte) | uQD2 QD2 | orthogonal | 3.26 | (82, 696, 576) → (244, 817, 576) → (244, 817, 452) |
-| c63 | uQD2 QD2 | uLw2 Light w 2 (stair top) | orthogonal | 2.41 | (244, 817, 452) → (244, 817, 576) → (226, 933, 576) |
-| c64 | uQD2 QD2 | uLr Light r (Dormitório 2) | orthogonal | 2.78 | (244, 817, 452) → (244, 817, 576) → (366, 724, 576) |
-| c65 | uLr Light r (Dormitório 2) | uSr1 Switch r (3-way, door) | orthogonal | 2.85 | (366, 724, 576) → (256, 673, 576) → (256, 673, 412) |
-| c66 | uSr1 Switch r (3-way, door) | uO6 Outlet Dormitório 2 (door) | orthogonal | 1.07 | (256, 673, 412) → (256, 673, 332) → (256, 700, 332) |
-| c67 | uO6 Outlet Dormitório 2 (door) | uO7 Outlet Circ. | orthogonal | 5.01 | (256, 700, 332) → (256, 700, 576) → (244, 700, 576) → (244, 700, 332) |
-| c68 | uLr Light r (Dormitório 2) | uO8 Outlet Dormitório 2 right | orthogonal | 3.92 | (366, 724, 576) → (475, 624, 576) → (475, 624, 332) |
-| c69 | uLr Light r (Dormitório 2) | uO9 Outlet Dormitório 2 front | orthogonal | 4.01 | (366, 724, 576) → (415, 874, 576) → (415, 874, 332) |
-| c70 | uO9 Outlet Dormitório 2 front | uSr2 Switch r (3-way) | orthogonal | 1.17 | (415, 874, 332) → (415, 874, 412) → (452, 874, 412) |
-| c71 | uLr Light r (Dormitório 2) | uLw2 Light w 2 (stair top) | orthogonal | 2.52 | (366, 724, 576) → (226, 933, 576) |
-| c72 | uLw2 Light w 2 (stair top) | uSeuv Switch e/u/v | orthogonal | 2.51 | (226, 933, 576) → (262, 854, 576) → (262, 854, 412) |
-| c73 | uSeuv Switch e/u/v | uSw2 Switch w (3-way, stair) | orthogonal | 0.20 | (262, 854, 412) → (275, 869, 412) |
-| c74 | uLw2 Light w 2 (stair top) | uSpo Switch p + o (3-way) | orthogonal | 2.36 | (226, 933, 576) → (159, 957, 576) → (159, 957, 412) |
-| c75 | uLw2 Light w 2 (stair top) | uLp Light p (Suíte) | orthogonal | 1.37 | (226, 933, 576) → (121, 1021, 576) |
-| c76 | uLw2 Light w 2 (stair top) | uLv1 Light v 1 (void) | orthogonal | 1.22 | (226, 933, 576) → (247, 1053, 576) |
-| c77 | uLv1 Light v 1 (void) | uLv2 Light v 2 (void) | orthogonal | 1.07 | (247, 1053, 576) → (307, 1141, 576) |
-| c78 | uLv2 Light v 2 (void) | uLu Light u (void) | orthogonal | 2.33 | (307, 1141, 576) → (389, 1359, 576) |
-| c79 | uLp Light p (Suíte) | uO10 Outlet Suíte 1 | orthogonal | 3.44 | (121, 1021, 576) → (21, 1013, 576) → (21, 1013, 332) |
-| c80 | uLp Light p (Suíte) | uO11 Outlet Suíte 2 | orthogonal | 3.45 | (121, 1021, 576) → (159, 1115, 576) → (159, 1115, 332) |
-| c81 | uLp Light p (Suíte) | uLo Light o (Suíte) | orthogonal | 3.67 | (121, 1021, 576) → (155, 1386, 576) |
-| c82 | uLo Light o (Suíte) | uO12 Outlet Suíte 3 | orthogonal | 4.33 | (155, 1386, 576) → (197, 1201, 576) → (197, 1201, 332) |
-| c83 | uO12 Outlet Suíte 3 | uO13 Outlet Suíte 4 | orthogonal | 5.66 | (197, 1201, 332) → (197, 1201, 576) → (270, 1229, 576) → (270, 1229, 332) |
-| c84 | uLo Light o (Suíte) | uLu Light u (void) | orthogonal | 2.36 | (155, 1386, 576) → (389, 1359, 576) |
-| c85 | uLo Light o (Suíte) | uO16 Outlet Suíte 7 | orthogonal | 4.03 | (155, 1386, 576) → (289, 1472, 576) → (289, 1472, 332) |
-| c86 | uLo Light o (Suíte) | uO15 Outlet Suíte 6 | orthogonal | 4.40 | (155, 1386, 576) → (21, 1529, 576) → (21, 1529, 332) |
-| c87 | uO15 Outlet Suíte 6 | uSo Switch o (3-way) | orthogonal | 2.24 | (21, 1529, 332) → (21, 1529, 412) → (21, 1385, 412) |
-| c88 | uSo Switch o (3-way) | uO14 Outlet Suíte 5 | orthogonal | 1.67 | (21, 1385, 412) → (21, 1385, 332) → (21, 1298, 332) |
-| c89 | uLo Light o (Suíte) | uLq2 Light q 2 (Sacada) | orthogonal | 2.64 | (155, 1386, 576) → (241, 1636, 576) |
-| c90 | uLq2 Light q 2 (Sacada) | uLq1 Light q 1 (Sacada) | orthogonal | 1.60 | (241, 1636, 576) → (81, 1636, 576) |
-| c91 | uLq1 Light q 1 (Sacada) | uSq Switch q | orthogonal | 2.39 | (81, 1636, 576) → (60, 1564, 576) → (60, 1564, 412) |
-| c92 | gQD1 QD1 | uQD2 QD2 | orthogonal | 5.77 | (358, 874, 150) → (358, 874, 284) → (244, 817, 576) → (244, 817, 452) |
-| c93 | gSuve Switch u/v/e (riser up) | uLu Light u (void) | orthogonal | 4.89 | (475, 1441, 110) → (475, 1441, 284) → (389, 1359, 576) |
-| co8uyqu | binmxjl Box 95 | gQD1 QD1 | orthogonal | 0.99 | (381, 874, 75) → (381, 874, 150) → (358, 874, 150) |
+| ID | Type | From | To | Routing | Length (m) | Path points (x, y, abs. elevation) |
+|---|---|---|---|---|---|---|
+| c1 | Power | gLb Light b (A.Serviço) | gA2 Outlet A.Serviço 2 | orthogonal | 2.53 | (90, 134, 284) → (21, 94, 284) → (21, 94, 110) |
+| c2 | Power | gA2 Outlet A.Serviço 2 | gA1 Outlet A.Serviço 1 | orthogonal | 0.50 | (21, 94, 110) → (21, 44, 110) |
+| c3 | Power | gLb Light b (A.Serviço) | gA3 Outlet A.Serviço 3 | orthogonal | 2.93 | (90, 134, 284) → (158, 36, 284) → (158, 36, 110) |
+| c4 | Lighting | gLb Light b (A.Serviço) | gA4 Switch b + outlet | orthogonal | 2.50 | (90, 134, 284) → (158, 168, 284) → (158, 168, 110) |
+| c5 | Lighting | gLb Light b (A.Serviço) | gLg Light g (Churrasqueira) | orthogonal | 2.35 | (90, 134, 284) → (323, 162, 284) |
+| c6 | Lighting | gLb Light b (A.Serviço) | gLc Light c (Lavabo) | orthogonal | 2.17 | (90, 134, 284) → (84, 351, 284) |
+| c7 | Lighting | gLg Light g (Churrasqueira) | gSf Switch f | orthogonal | 2.56 | (323, 162, 284) → (433, 83, 214) → (433, 83, 110) |
+| c8 | Lighting | gSf Switch f | gLf Light f (grill hood) | orthogonal | 0.72 | (433, 83, 110) → (433, 83, 160) → (455, 83, 160) |
+| c9 | Power | gLg Light g (Churrasqueira) | gC3 Double outlet Churrasqueira | orthogonal | 3.73 | (323, 162, 284) → (475, 291, 284) → (475, 291, 110) |
+| c10 | Power | gC1 Outlet Churrasqueira 1 | gC2 Outlet Churrasqueira 2 | orthogonal | 0.90 | (475, 98, 110) → (475, 188, 110) |
+| c11 | Power | gC2 Outlet Churrasqueira 2 | gC3 Double outlet Churrasqueira | orthogonal | 1.03 | (475, 188, 110) → (475, 291, 110) |
+| c12 | Power | gC3 Double outlet Churrasqueira | gLh Wall light h | orthogonal | 2.45 | (475, 291, 110) → (475, 291, 200) → (475, 446, 200) |
+| c13 | Lighting | gLg Light g (Churrasqueira) | gShgi Switch h/g/i | orthogonal | 3.85 | (323, 162, 284) → (156, 291, 284) → (156, 291, 110) |
+| c14 | Lighting | gLg Light g (Churrasqueira) | gLc Light c (Lavabo) | orthogonal | 3.05 | (323, 162, 284) → (84, 351, 284) |
+| c15 | Lighting | gLc Light c (Lavabo) | gSc Switch c | orthogonal | 2.34 | (84, 351, 284) → (144, 345, 284) → (144, 345, 110) |
+| c16 | Power | gLc Light c (Lavabo) | gLav Outlet Lavabo | orthogonal | 2.57 | (84, 351, 284) → (21, 406, 284) → (21, 406, 110) |
+| c17 | Power | gLav Outlet Lavabo | gLi Wall light i (light well) | orthogonal | 1.87 | (21, 406, 110) → (21, 406, 200) → (21, 503, 200) |
+| c18 | Lighting | gLc Light c (Lavabo) | gLa Light a (Estar) | orthogonal | 3.80 | (84, 351, 284) → (146, 726, 284) |
+| c19 | Power | gLa Light a (Estar) | gK1 Outlet Cozinha (under window) | orthogonal | 4.08 | (146, 726, 284) → (313, 576, 284) → (313, 576, 100) |
+| c20 | Power | gLa Light a (Estar) | gE1 Outlet Estar 1 | orthogonal | 4.20 | (146, 726, 284) → (21, 616, 284) → (21, 616, 30) |
+| c21 | Power | gE1 Outlet Estar 1 | gE2 Outlet Estar 2 | orthogonal | 2.99 | (21, 616, 30) → (21, 915, 30) |
+| c22 | Lighting | gLa Light a (Estar) | gLj Light j (Cozinha) | orthogonal | 2.27 | (146, 726, 284) → (373, 726, 284) |
+| c23 | Lighting | gLa Light a (Estar) | gSak Switch a + k | orthogonal | 3.83 | (146, 726, 284) → (280, 886, 284) → (280, 886, 110) |
+| c24 | Lighting | gSak Switch a + k | gK5 Outlet + switch j (Cozinha) | orthogonal | 3.79 | (280, 886, 110) → (280, 886, 284) → (308, 874, 284) → (308, 874, 110) |
+| c25 | Lighting | gLa Light a (Estar) | gLk Light k (Jantar) | orthogonal | 3.15 | (146, 726, 284) → (94, 1037, 284) |
+| c26 | Power | gLj Light j (Cozinha) | gM Spa motor (hidromassagem) | orthogonal | 4.37 | (373, 726, 284) → (457, 564, 284) → (457, 564, 30) |
+| c27 | Power | gLj Light j (Cozinha) | gK3 Outlet Cozinha 2 | orthogonal | 2.76 | (373, 726, 284) → (475, 717, 284) → (475, 717, 110) |
+| c28 | Power | gK2 Outlet Cozinha 1 | gK3 Outlet Cozinha 2 | orthogonal | 0.83 | (475, 634, 110) → (475, 717, 110) |
+| c29 | Power | gK3 Outlet Cozinha 2 | gK4 Outlet Cozinha 3 | orthogonal | 1.30 | (475, 717, 110) → (475, 847, 110) |
+| c30 | Power | gLj Light j (Cozinha) | gQD1 QD1 | orthogonal | 2.82 | (373, 726, 284) → (358, 874, 284) → (358, 874, 150) |
+| c31 | Power | gLk Light k (Jantar) | gE3 Outlet Jantar | orthogonal | 4.13 | (94, 1037, 284) → (21, 1178, 284) → (21, 1178, 30) |
+| c32 | Lighting | gLk Light k (Jantar) | gLd1 Light d 1 (Garagem) | orthogonal | 2.99 | (94, 1037, 284) → (155, 1330, 284) |
+| c33 | Lighting | gLd1 Light d 1 (Garagem) | gLd2 Light d 2 (Garagem) | orthogonal | 2.46 | (155, 1330, 284) → (155, 1576, 284) |
+| c34 | Power | gLd1 Light d 1 (Garagem) | gG1 Outlet Garagem | orthogonal | 3.22 | (155, 1330, 284) → (269, 1236, 284) → (269, 1236, 110) |
+| c35 | Power | gLd1 Light d 1 (Garagem) | gH1 Outlet hall | orthogonal | 5.77 | (155, 1330, 284) → (475, 1375, 284) → (475, 1375, 30) |
+| c36 | Power | gLe1 Stair light e 1 | gS1 Double outlet stair 1 | orthogonal | 3.06 | (475, 930, 200) → (475, 930, 30) → (475, 1066, 30) |
+| c37 | Power | gS1 Double outlet stair 1 | gLe2 Stair light e 2 | orthogonal | 2.00 | (475, 1066, 30) → (475, 1066, 200) → (475, 1096, 200) |
+| c38 | Power | gLe2 Stair light e 2 | gS2 Double outlet stair 2 | orthogonal | 2.13 | (475, 1096, 200) → (475, 1096, 30) → (475, 1139, 30) |
+| c39 | Power | gS2 Double outlet stair 2 | gLe3 Stair light e 3 | orthogonal | 3.12 | (475, 1139, 30) → (475, 1139, 200) → (475, 1281, 200) |
+| c40 | Power | gLe3 Stair light e 3 | gH1 Outlet hall | orthogonal | 2.64 | (475, 1281, 200) → (475, 1281, 30) → (475, 1375, 30) |
+| c41 | Power | gH1 Outlet hall | gSuve Switch u/v/e (riser up) | orthogonal | 1.46 | (475, 1375, 30) → (475, 1375, 110) → (475, 1441, 110) |
+| c42 | Lighting | gSuve Switch u/v/e (riser up) | gSd Switch d | orthogonal | 0.40 | (475, 1441, 110) → (475, 1481, 110) |
+| c43 | Power | uLl Light l (Dormitório) | uO1 Outlet Dormitório 1 | orthogonal | 4.24 | (315, 162, 576) → (216, 11, 576) → (216, 11, 332) |
+| c44 | Lighting | uLl Light l (Dormitório) | uSl1 Switch l (3-way) | orthogonal | 3.44 | (315, 162, 576) → (413, 11, 576) → (413, 11, 412) |
+| c45 | Power | uSl1 Switch l (3-way) | uO2 Outlet Dormitório 2 | orthogonal | 1.02 | (413, 11, 412) → (413, 11, 332) → (435, 11, 332) |
+| c46 | Power | uLl Light l (Dormitório) | uO3 Outlet Dormitório 3 | orthogonal | 4.44 | (315, 162, 576) → (475, 282, 576) → (475, 282, 332) |
+| c47 | Lighting | uLl Light l (Dormitório) | uLm Light m (BWC) | orthogonal | 2.71 | (315, 162, 576) → (82, 300, 576) |
+| c48 | Lighting | uLl Light l (Dormitório) | uSmw Switch m + w (3-way) | orthogonal | 4.02 | (315, 162, 576) → (156, 340, 576) → (156, 340, 412) |
+| c49 | Lighting | uLl Light l (Dormitório) | uSl2 Switch l (3-way, door) | orthogonal | 3.26 | (315, 162, 576) → (257, 314, 576) → (257, 314, 412) |
+| c50 | Lighting | uLl Light l (Dormitório) | uLw1 Light w 1 (Circ.) | orthogonal | 4.47 | (315, 162, 576) → (204, 595, 576) |
+| c51 | Lighting | uLm Light m (BWC) | uSmw Switch m + w (3-way) | orthogonal | 2.48 | (82, 300, 576) → (156, 340, 576) → (156, 340, 412) |
+| c52 | Lighting | uLm Light m (BWC) | uLmir1 Wall light (BWC mirror) | orthogonal | 1.68 | (82, 300, 576) → (21, 372, 576) → (21, 372, 502) |
+| c53 | Power | uLmir1 Wall light (BWC mirror) | uO4 Outlet BWC | orthogonal | 0.55 | (21, 372, 502) → (21, 372, 522) → (21, 407, 522) |
+| c54 | Lighting | uLw1 Light w 1 (Circ.) | uSw Switch w (3-way) | orthogonal | 2.12 | (204, 595, 576) → (234, 557, 576) → (234, 557, 412) |
+| c55 | Lighting | uLw1 Light w 1 (Circ.) | uLn Light n (BWC suíte) | orthogonal | 1.58 | (204, 595, 576) → (82, 696, 576) |
+| c56 | Lighting | uLw1 Light w 1 (Circ.) | uLr Light r (Dormitório 2) | orthogonal | 2.07 | (204, 595, 576) → (366, 724, 576) |
+| c57 | Lighting | uLw1 Light w 1 (Circ.) | uLw2 Light w 2 (stair top) | orthogonal | 3.39 | (204, 595, 576) → (226, 933, 576) |
+| c58 | Power | uLn Light n (BWC suíte) | uSh Shower | orthogonal | 1.68 | (82, 696, 576) → (21, 600, 576) → (21, 600, 522) |
+| c59 | Lighting | uLn Light n (BWC suíte) | uLt Wall light t (mirror) | orthogonal | 1.71 | (82, 696, 576) → (21, 772, 576) → (21, 772, 502) |
+| c60 | Power | uLt Wall light t (mirror) | uO5 Outlet BWC suíte | orthogonal | 0.56 | (21, 772, 502) → (21, 772, 522) → (21, 808, 522) |
+| c61 | Lighting | uLn Light n (BWC suíte) | uStn Switch t + n | orthogonal | 2.93 | (82, 696, 576) → (63, 824, 576) → (63, 824, 412) |
+| c62 | Power | uLn Light n (BWC suíte) | uQD2 QD2 | orthogonal | 3.26 | (82, 696, 576) → (244, 817, 576) → (244, 817, 452) |
+| c63 | Power | uQD2 QD2 | uLw2 Light w 2 (stair top) | orthogonal | 2.41 | (244, 817, 452) → (244, 817, 576) → (226, 933, 576) |
+| c64 | Power | uQD2 QD2 | uLr Light r (Dormitório 2) | orthogonal | 2.78 | (244, 817, 452) → (244, 817, 576) → (366, 724, 576) |
+| c65 | Lighting | uLr Light r (Dormitório 2) | uSr1 Switch r (3-way, door) | orthogonal | 2.85 | (366, 724, 576) → (256, 673, 576) → (256, 673, 412) |
+| c66 | Power | uSr1 Switch r (3-way, door) | uO6 Outlet Dormitório 2 (door) | orthogonal | 1.07 | (256, 673, 412) → (256, 673, 332) → (256, 700, 332) |
+| c67 | Power | uO6 Outlet Dormitório 2 (door) | uO7 Outlet Circ. | orthogonal | 5.01 | (256, 700, 332) → (256, 700, 576) → (244, 700, 576) → (244, 700, 332) |
+| c68 | Power | uLr Light r (Dormitório 2) | uO8 Outlet Dormitório 2 right | orthogonal | 3.92 | (366, 724, 576) → (475, 624, 576) → (475, 624, 332) |
+| c69 | Power | uLr Light r (Dormitório 2) | uO9 Outlet Dormitório 2 front | orthogonal | 4.01 | (366, 724, 576) → (415, 874, 576) → (415, 874, 332) |
+| c70 | Power | uO9 Outlet Dormitório 2 front | uSr2 Switch r (3-way) | orthogonal | 1.17 | (415, 874, 332) → (415, 874, 412) → (452, 874, 412) |
+| c71 | Lighting | uLr Light r (Dormitório 2) | uLw2 Light w 2 (stair top) | orthogonal | 2.52 | (366, 724, 576) → (226, 933, 576) |
+| c72 | Lighting | uLw2 Light w 2 (stair top) | uSeuv Switch e/u/v | orthogonal | 2.51 | (226, 933, 576) → (262, 854, 576) → (262, 854, 412) |
+| c73 | Lighting | uSeuv Switch e/u/v | uSw2 Switch w (3-way, stair) | orthogonal | 0.20 | (262, 854, 412) → (275, 869, 412) |
+| c74 | Lighting | uLw2 Light w 2 (stair top) | uSpo Switch p + o (3-way) | orthogonal | 2.36 | (226, 933, 576) → (159, 957, 576) → (159, 957, 412) |
+| c75 | Lighting | uLw2 Light w 2 (stair top) | uLp Light p (Suíte) | orthogonal | 1.37 | (226, 933, 576) → (121, 1021, 576) |
+| c76 | Lighting | uLw2 Light w 2 (stair top) | uLv1 Light v 1 (void) | orthogonal | 1.22 | (226, 933, 576) → (247, 1053, 576) |
+| c77 | Lighting | uLv1 Light v 1 (void) | uLv2 Light v 2 (void) | orthogonal | 1.07 | (247, 1053, 576) → (307, 1141, 576) |
+| c78 | Lighting | uLv2 Light v 2 (void) | uLu Light u (void) | orthogonal | 2.33 | (307, 1141, 576) → (389, 1359, 576) |
+| c79 | Power | uLp Light p (Suíte) | uO10 Outlet Suíte 1 | orthogonal | 3.44 | (121, 1021, 576) → (21, 1013, 576) → (21, 1013, 332) |
+| c80 | Power | uLp Light p (Suíte) | uO11 Outlet Suíte 2 | orthogonal | 3.45 | (121, 1021, 576) → (159, 1115, 576) → (159, 1115, 332) |
+| c81 | Lighting | uLp Light p (Suíte) | uLo Light o (Suíte) | orthogonal | 3.67 | (121, 1021, 576) → (155, 1386, 576) |
+| c82 | Power | uLo Light o (Suíte) | uO12 Outlet Suíte 3 | orthogonal | 4.33 | (155, 1386, 576) → (197, 1201, 576) → (197, 1201, 332) |
+| c83 | Power | uO12 Outlet Suíte 3 | uO13 Outlet Suíte 4 | orthogonal | 5.66 | (197, 1201, 332) → (197, 1201, 576) → (270, 1229, 576) → (270, 1229, 332) |
+| c84 | Lighting | uLo Light o (Suíte) | uLu Light u (void) | orthogonal | 2.36 | (155, 1386, 576) → (389, 1359, 576) |
+| c85 | Power | uLo Light o (Suíte) | uO16 Outlet Suíte 7 | orthogonal | 4.03 | (155, 1386, 576) → (289, 1472, 576) → (289, 1472, 332) |
+| c86 | Power | uLo Light o (Suíte) | uO15 Outlet Suíte 6 | orthogonal | 4.40 | (155, 1386, 576) → (21, 1529, 576) → (21, 1529, 332) |
+| c87 | Power | uO15 Outlet Suíte 6 | uSo Switch o (3-way) | orthogonal | 2.24 | (21, 1529, 332) → (21, 1529, 412) → (21, 1385, 412) |
+| c88 | Power | uSo Switch o (3-way) | uO14 Outlet Suíte 5 | orthogonal | 1.67 | (21, 1385, 412) → (21, 1385, 332) → (21, 1298, 332) |
+| c89 | Lighting | uLo Light o (Suíte) | uLq2 Light q 2 (Sacada) | orthogonal | 2.64 | (155, 1386, 576) → (241, 1636, 576) |
+| c90 | Lighting | uLq2 Light q 2 (Sacada) | uLq1 Light q 1 (Sacada) | orthogonal | 1.60 | (241, 1636, 576) → (81, 1636, 576) |
+| c91 | Lighting | uLq1 Light q 1 (Sacada) | uSq Switch q | orthogonal | 2.39 | (81, 1636, 576) → (60, 1564, 576) → (60, 1564, 412) |
+| c92 | Power | gQD1 QD1 | uQD2 QD2 | orthogonal | 5.77 | (358, 874, 150) → (358, 874, 284) → (244, 817, 576) → (244, 817, 452) |
+| c93 | Lighting | gSuve Switch u/v/e (riser up) | uLu Light u (void) | orthogonal | 4.89 | (475, 1441, 110) → (475, 1441, 284) → (389, 1359, 576) |
+| co8uyqu | Power | binmxjl Box 95 | gQD1 QD1 | orthogonal | 0.99 | (381, 874, 75) → (381, 874, 150) → (358, 874, 150) |
+| ca1 | Communication | aCam1 Camera (back yard) | aJ0 Alarm junction (rises to central) | orthogonal | 9.16 | (28, -1, 220) → (28, -1, 284) → (249, 821, 284) |
+| ca2 | Alarm | aS1 Sensor A.Serviço window | aS2 Sensor A.Serviço door | orthogonal | 2.98 | (127, 11, 220) → (127, 11, 284) → (170, 176, 284) → (170, 176, 220) |
+| ca3 | Alarm | aS2 Sensor A.Serviço door | aM1 Motion sensor Churrasqueira | orthogonal | 0.88 | (170, 176, 220) → (170, 264, 220) |
+| ca4 | Alarm | aM1 Motion sensor Churrasqueira | aJ0 Alarm junction (rises to central) | orthogonal | 6.27 | (170, 264, 220) → (170, 264, 284) → (249, 821, 284) |
+| ca5 | Alarm | aM1 Motion sensor Churrasqueira | aS3 Sensor Lavabo door | orthogonal | 2.15 | (170, 264, 220) → (170, 264, 284) → (156, 350, 284) → (156, 350, 220) |
+| ca6 | Alarm | aS3 Sensor Lavabo door | aS4 Sensor Estar (door side) | orthogonal | 3.75 | (156, 350, 220) → (156, 350, 284) → (254, 576, 284) → (254, 576, 220) |
+| ca7 | Alarm | aS4 Sensor Estar (door side) | aS5 Sensor Estar window | orthogonal | 0.23 | (254, 576, 220) → (277, 576, 220) |
+| ca8 | Alarm | aS5 Sensor Estar window | aJ0 Alarm junction (rises to central) | orthogonal | 3.10 | (277, 576, 220) → (277, 576, 284) → (249, 821, 284) |
+| ca9 | Communication | aJ0 Alarm junction (rises to central) | aVP Video intercom | orthogonal | 2.04 | (249, 821, 284) → (295, 874, 284) → (295, 874, 150) |
+| ca10 | Alarm | aJ0 Alarm junction (rises to central) | aM2 Motion sensor stair | orthogonal | 1.58 | (249, 821, 284) → (316, 886, 284) → (316, 886, 220) |
+| ca11 | Alarm | aJ0 Alarm junction (rises to central) | aS6 Sensor Garagem window | orthogonal | 4.57 | (249, 821, 284) → (124, 1194, 284) → (124, 1194, 220) |
+| ca12 | Alarm | aS6 Sensor Garagem window | aS7 Sensor entrance door | orthogonal | 4.39 | (124, 1194, 220) → (124, 1194, 284) → (324, 1482, 284) → (324, 1482, 260) |
+| ca13 | Alarm | aJ0 Alarm junction (rises to central) | aKey Alarm keypad | orthogonal | 7.66 | (249, 821, 284) → (301, 1451, 284) → (301, 1451, 150) |
+| ca14 | Communication | aJ0 Alarm junction (rises to central) | aCam2 Camera (entrance) | orthogonal | 7.84 | (249, 821, 284) → (475, 1505, 284) → (475, 1505, 220) |
+| ca15 | Alarm | aS8 Sensor Dormitório window | aS9 Sensor BWC window | orthogonal | 4.31 | (314, 11, 522) → (314, 11, 576) → (33, 171, 576) → (33, 171, 522) |
+| ca16 | Alarm | aS9 Sensor BWC window | aS10 Sensor BWC door | orthogonal | 3.23 | (33, 171, 522) → (33, 171, 576) → (156, 348, 576) → (156, 348, 522) |
+| ca17 | Alarm | aS10 Sensor BWC door | aS12 Sensor light well (BWC side) | orthogonal | 2.58 | (156, 348, 522) → (156, 348, 576) → (156, 498, 576) → (156, 498, 522) |
+| ca18 | Alarm | aS12 Sensor light well (BWC side) | aS13 Sensor BWC suíte window | orthogonal | 1.88 | (156, 498, 522) → (156, 498, 576) → (140, 576, 576) → (140, 576, 522) |
+| ca19 | Alarm | aS13 Sensor BWC suíte window | aCentral Alarm central | orthogonal | 4.06 | (140, 576, 522) → (140, 576, 576) → (244, 780, 576) → (244, 780, 452) |
+| ca20 | Alarm | aS11 Sensor light well (circulation) | aS12 Sensor light well (BWC side) | orthogonal | 2.03 | (234, 443, 522) → (234, 443, 576) → (156, 498, 576) → (156, 498, 522) |
+| ca21 | Alarm | aS13 Sensor BWC suíte window | aS14 Sensor Dormitório 2 window | orthogonal | 3.66 | (140, 576, 522) → (140, 576, 576) → (398, 576, 576) → (398, 576, 522) |
+| ca22 | Alarm | aCentral Alarm central | aS15 Sensor Sacada door | orthogonal | 9.62 | (244, 780, 452) → (244, 780, 576) → (255, 1564, 576) → (255, 1564, 522) |
+| ca23 | Communication | aCentral Alarm central | aD1 Phone/data Dormitório | orthogonal | 8.99 | (244, 780, 452) → (244, 780, 576) → (475, 302, 576) → (475, 302, 332) |
+| ca24 | Communication | aD1 Phone/data Dormitório | aTV1 TV Dormitório | orthogonal | 7.86 | (475, 302, 332) → (475, 302, 576) → (407, 11, 576) → (407, 11, 332) |
+| ca25 | Communication | aCentral Alarm central | aTV2 TV Dormitório 2 | orthogonal | 5.49 | (244, 780, 452) → (244, 780, 576) → (398, 874, 576) → (398, 874, 332) |
+| ca26 | Communication | aTV2 TV Dormitório 2 | aD2 Phone/data Dormitório 2 | orthogonal | 7.66 | (398, 874, 332) → (398, 874, 576) → (475, 606, 576) → (475, 606, 332) |
+| ca27 | Communication | aCentral Alarm central | aTV3 TV stair wall | orthogonal | 7.52 | (244, 780, 452) → (244, 780, 576) → (475, 1087, 576) → (475, 1087, 332) |
+| ca28 | Communication | aTV3 TV stair wall | aD3 Phone/data stair wall | orthogonal | 0.37 | (475, 1087, 332) → (475, 1124, 332) |
+| ca29 | Communication | aCentral Alarm central | aD4 Phone/data Suíte | orthogonal | 10.36 | (244, 780, 452) → (244, 780, 576) → (289, 1446, 576) → (289, 1446, 332) |
+| ca30 | Communication | aD4 Phone/data Suíte | aTV4 TV Suíte | orthogonal | 7.62 | (289, 1446, 332) → (289, 1446, 576) → (21, 1507, 576) → (21, 1507, 332) |
+| ca31 | Alarm | aJ0 Alarm junction (rises to central) | aCentral Alarm central | orthogonal | 4.19 | (249, 821, 284) → (244, 780, 576) → (244, 780, 452) |
+| cr6v05i | Power | bl403xe Sirene Garagem | gLj Light j (Cozinha) | custom | 15.02 | (135, 1684, 284) → (24, 1682, 284) → (21, 651, 284) → (373, 726, 284) |
 
 ## Not modelled
 
@@ -308,4 +373,4 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 
 ## Editing the model
 
-The full model lives in `house.json` next to this file; edit it directly (then use Data → Reload in the page) or through the page. This file is regenerated on every save. Schema: `floors[2]{name,height}`, `slab`, `walls[]{id,floor(0|1),name,x1,y1,x2,y2,t,h(null = floor height),type("wall"|"glass"),exterior,approx,openings[]{id,kind("door"|"window"),offset,width,height,sill}}`, `rooms[]{id,floor,name,area,x,y,bounds[x0,y0,x1,y1]}`, `boxes[]{id,label,kind,circuit,approx,mount("wall"|"ceiling"); wall: wallId,along,z,side(1 = Face A, -1 = Face B); ceiling: floor,x,y}`, `conduits[]{id,a,b,mode("orthogonal"|"straight")}`, plus `slabs{ground,upper,roof}{outer[[x,y]],holes[[[x,y]]]}` and `stair`.
+The full model lives in `house.json` next to this file; edit it directly (then use Data → Reload in the page) or through the page. This file is regenerated on every save. Schema: `floors[2]{name,height}`, `slab`, `walls[]{id,floor(0|1),name,x1,y1,x2,y2,t,h(null = floor height),type("wall"|"glass"),exterior,approx,openings[]{id,kind("door"|"window"),offset,width,height,sill}}`, `rooms[]{id,floor,name,area,x,y,bounds[x0,y0,x1,y1]}`, `boxes[]{id,label,kind,circuit,approx,mount("wall"|"ceiling"); wall: wallId,along,z,side(1 = Face A, -1 = Face B); ceiling: floor,x,y}`, `conduits[]{id,a,b,type("power"|"lighting"|"communication"|"alarm"),mode("orthogonal"|"straight"|"custom"),points[]{x,y,z(abs. elevation)}}`, plus `slabs{ground,upper,roof}{outer[[x,y]],holes[[[x,y]]]}` and `stair`.

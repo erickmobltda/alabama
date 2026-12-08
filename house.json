@@ -1099,6 +1099,33 @@
       "note": "Guard assumed at stair arrival",
       "openings": [],
       "exterior": false
+    },
+    {
+      "id": "wyioquh",
+      "floor": 0,
+      "name": "Wall 41",
+      "x1": 25,
+      "y1": 1690,
+      "x2": 285,
+      "y2": 1690,
+      "t": 10,
+      "h": null,
+      "type": "wall",
+      "approx": false,
+      "exterior": true,
+      "note": "",
+      "openings": [
+        {
+          "id": "oufat0r",
+          "kind": "door",
+          "offset": 0,
+          "width": 600,
+          "height": 280,
+          "sill": 0,
+          "approx": false,
+          "note": ""
+        }
+      ]
     }
   ],
   "boxes": [
@@ -2603,6 +2630,18 @@
       "along": 1507,
       "side": -1,
       "z": 30
+    },
+    {
+      "id": "bl403xe",
+      "label": "Sirene Garagem",
+      "mount": "wall",
+      "kind": "outlet",
+      "circuit": "",
+      "approx": false,
+      "wallId": "wyioquh",
+      "along": 109.7,
+      "z": 284,
+      "side": -1
     }
   ],
   "conduits": [
@@ -2610,565 +2649,753 @@
       "id": "c1",
       "a": "gLb",
       "b": "gA2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c2",
       "a": "gA2",
       "b": "gA1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c3",
       "a": "gLb",
       "b": "gA3",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c4",
       "a": "gLb",
       "b": "gA4",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c5",
       "a": "gLb",
       "b": "gLg",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c6",
       "a": "gLb",
       "b": "gLc",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c7",
       "a": "gLg",
       "b": "gSf",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c8",
       "a": "gSf",
       "b": "gLf",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c9",
       "a": "gLg",
       "b": "gC3",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c10",
       "a": "gC1",
       "b": "gC2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c11",
       "a": "gC2",
       "b": "gC3",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c12",
       "a": "gC3",
       "b": "gLh",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c13",
       "a": "gLg",
       "b": "gShgi",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c14",
       "a": "gLg",
       "b": "gLc",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c15",
       "a": "gLc",
       "b": "gSc",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c16",
       "a": "gLc",
       "b": "gLav",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c17",
       "a": "gLav",
       "b": "gLi",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c18",
       "a": "gLc",
       "b": "gLa",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c19",
       "a": "gLa",
       "b": "gK1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c20",
       "a": "gLa",
       "b": "gE1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c21",
       "a": "gE1",
       "b": "gE2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c22",
       "a": "gLa",
       "b": "gLj",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c23",
       "a": "gLa",
       "b": "gSak",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c24",
       "a": "gSak",
       "b": "gK5",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c25",
       "a": "gLa",
       "b": "gLk",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c26",
       "a": "gLj",
       "b": "gM",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c27",
       "a": "gLj",
       "b": "gK3",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c28",
       "a": "gK2",
       "b": "gK3",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c29",
       "a": "gK3",
       "b": "gK4",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c30",
       "a": "gLj",
       "b": "gQD1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c31",
       "a": "gLk",
       "b": "gE3",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c32",
       "a": "gLk",
       "b": "gLd1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c33",
       "a": "gLd1",
       "b": "gLd2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c34",
       "a": "gLd1",
       "b": "gG1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c35",
       "a": "gLd1",
       "b": "gH1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c36",
       "a": "gLe1",
       "b": "gS1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c37",
       "a": "gS1",
       "b": "gLe2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c38",
       "a": "gLe2",
       "b": "gS2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c39",
       "a": "gS2",
       "b": "gLe3",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c40",
       "a": "gLe3",
       "b": "gH1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c41",
       "a": "gH1",
       "b": "gSuve",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c42",
       "a": "gSuve",
       "b": "gSd",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c43",
       "a": "uLl",
       "b": "uO1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c44",
       "a": "uLl",
       "b": "uSl1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c45",
       "a": "uSl1",
       "b": "uO2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c46",
       "a": "uLl",
       "b": "uO3",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c47",
       "a": "uLl",
       "b": "uLm",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c48",
       "a": "uLl",
       "b": "uSmw",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c49",
       "a": "uLl",
       "b": "uSl2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c50",
       "a": "uLl",
       "b": "uLw1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c51",
       "a": "uLm",
       "b": "uSmw",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c52",
       "a": "uLm",
       "b": "uLmir1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c53",
       "a": "uLmir1",
       "b": "uO4",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c54",
       "a": "uLw1",
       "b": "uSw",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c55",
       "a": "uLw1",
       "b": "uLn",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c56",
       "a": "uLw1",
       "b": "uLr",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c57",
       "a": "uLw1",
       "b": "uLw2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c58",
       "a": "uLn",
       "b": "uSh",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c59",
       "a": "uLn",
       "b": "uLt",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c60",
       "a": "uLt",
       "b": "uO5",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c61",
       "a": "uLn",
       "b": "uStn",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c62",
       "a": "uLn",
       "b": "uQD2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c63",
       "a": "uQD2",
       "b": "uLw2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c64",
       "a": "uQD2",
       "b": "uLr",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c65",
       "a": "uLr",
       "b": "uSr1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c66",
       "a": "uSr1",
       "b": "uO6",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c67",
       "a": "uO6",
       "b": "uO7",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c68",
       "a": "uLr",
       "b": "uO8",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c69",
       "a": "uLr",
       "b": "uO9",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c70",
       "a": "uO9",
       "b": "uSr2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c71",
       "a": "uLr",
       "b": "uLw2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c72",
       "a": "uLw2",
       "b": "uSeuv",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c73",
       "a": "uSeuv",
       "b": "uSw2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c74",
       "a": "uLw2",
       "b": "uSpo",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c75",
       "a": "uLw2",
       "b": "uLp",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c76",
       "a": "uLw2",
       "b": "uLv1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c77",
       "a": "uLv1",
       "b": "uLv2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c78",
       "a": "uLv2",
       "b": "uLu",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c79",
       "a": "uLp",
       "b": "uO10",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c80",
       "a": "uLp",
       "b": "uO11",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c81",
       "a": "uLp",
       "b": "uLo",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c82",
       "a": "uLo",
       "b": "uO12",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c83",
       "a": "uO12",
       "b": "uO13",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c84",
       "a": "uLo",
       "b": "uLu",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c85",
       "a": "uLo",
       "b": "uO16",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c86",
       "a": "uLo",
       "b": "uO15",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c87",
       "a": "uO15",
       "b": "uSo",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c88",
       "a": "uSo",
       "b": "uO14",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c89",
       "a": "uLo",
       "b": "uLq2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c90",
       "a": "uLq2",
       "b": "uLq1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c91",
       "a": "uLq1",
       "b": "uSq",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "c92",
       "a": "gQD1",
       "b": "uQD2",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "c93",
       "a": "gSuve",
       "b": "uLu",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "lighting",
+      "points": []
     },
     {
       "id": "co8uyqu",
       "a": "binmxjl",
       "b": "gQD1",
-      "mode": "orthogonal"
+      "mode": "orthogonal",
+      "type": "power",
+      "points": []
     },
     {
       "id": "ca1",
@@ -3417,6 +3644,25 @@
       "mode": "orthogonal",
       "type": "alarm",
       "points": []
+    },
+    {
+      "id": "cr6v05i",
+      "a": "bl403xe",
+      "b": "gLj",
+      "mode": "custom",
+      "type": "power",
+      "points": [
+        {
+          "x": 24,
+          "y": 1682,
+          "z": 284
+        },
+        {
+          "x": 21,
+          "y": 651,
+          "z": 284
+        }
+      ]
     }
   ]
 }
