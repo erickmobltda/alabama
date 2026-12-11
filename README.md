@@ -73,13 +73,13 @@ The JSON is formatted with one property per line and coordinate pairs on one lin
 - Wall boxes (12 × 12 cm squares) on any wall face; drag them along a wall or onto another wall.
 - Ceiling boxes for light points, placed with the **Ceiling** tool on the active floor; drag them across the ceiling.
 - Each box has a type (outlet, switch, light point, AC outlet, shower, panel, other) and a circuit number. Panels (QD) are drawn 30 × 45 cm.
-- **Data → Electrical layout** replaces all boxes and conduits from a file, keeping walls and rooms.
+- **Data → Systems layout** replaces all boxes and conduits from a file, keeping walls and rooms.
 - Conduits between boxes; a box can have zero or many. Routing is *automatic* (on the wall face when both boxes share a wall face; otherwise up to the ceiling, straight through the slab, and down), *straight*, or *custom*.
 - Custom paths: double-click a conduit to add a joint where you click, or use **Add joint** in its inspector. Drag a joint to move it horizontally; hold Shift while dragging to change its height. Joints can also be typed in, removed, or reset to the automatic path. They are stored in absolute coordinates, so they stay put when a box moves.
-- Conduit types: **power**, **lighting**, **communication** and **alarm**, each with its own colour and a show/hide filter in the Electrical tab.
+- Conduit types: **power**, **lighting**, **communication**, **alarm**, **cold water**, **hot water** and **drain**, each with its own colour and a show/hide filter in the Systems tab.
 - Box types also cover the alarm and communication systems: door/window sensor, motion sensor, alarm keypad, alarm central, camera, video intercom, TV outlet, phone/data outlet, junction box.
 - Length per conduit and in total.
-- Picking a box or conduit in the Electrical tab flies the camera to it.
+- Picking a box or conduit in the Systems tab flies the camera to it.
 
 **Data**
 - Undo and redo for every change.
@@ -125,10 +125,11 @@ walls[]     {id, floor (0|1), name, x1, y1, x2, y2, t, h (null = floor height),
              type ("wall"|"glass"), exterior, approx, note,
              openings[] {id, kind ("door"|"window"), offset, width, height, sill, approx, note}}
 boxes[]     {id, label, kind ("outlet"|"switch"|"light"|"ac"|"shower"|"panel"|"sensor"|"motion"|"keypad"|"alarm_central"|
-             "camera"|"intercom"|"tv"|"data"|"junction"|"other"), circuit, approx,
+             "camera"|"intercom"|"tv"|"data"|"junction"|"water_cold"|"water_hot"|"drain"|"valve"|"flush_valve"|
+             "shower_mixer"|"shower_head"|"water_heater"|"pipe_end"|"other"), circuit, approx,
              mount "wall":    wallId, along, z, side (1 = Face A, -1 = Face B)
              mount "ceiling": floor, x, y}
-conduits[]  {id, a, b, type ("power"|"lighting"|"communication"|"alarm"),
+conduits[]  {id, a, b, type ("power"|"lighting"|"communication"|"alarm"|"water_cold"|"water_hot"|"sewer"),
              mode ("orthogonal"|"straight"|"custom"), points [{x, y, z}] (custom joints; z = elevation above the Térreo floor)}
 ```
 
@@ -141,7 +142,7 @@ conduits[]  {id, a, b, type ("power"|"lighting"|"communication"|"alarm"),
 - Door and window sizes come from the plan labels; their positions along each wall were scaled from the drawing (about ±10 cm).
 - Marked approximate: the service area walls (placed from the 3,53 m² area), the barbecue grill block, the glass panels around the light wells, the suite's chamfered walls and door, the balcony railings, the stair and the room bounding rectangles.
 - Not modelled: floor level steps (−0,70 / −0,65 / +0,60 / +0,65 m), roof parapet, rufo, marquise, façade cladding, door leaves and swing direction.
-- The three junction boxes labelled "(example)" are samples; remove them from the Electrical tab.
+- The three junction boxes labelled "(example)" are samples; remove them from the Systems tab.
 
 ## How it is built
 
@@ -181,3 +182,13 @@ Read from the sheet *016-13 Comunicação/Alarme*, plans "TIPO A · Pavimento T�
 - Heights given on the sheet: cameras 220, keypad 150. Defaults: opening sensors 10 cm above the opening (220, entrance 260), motion sensors 220, intercom and central 150, TV and phone/data 30. Those boxes are flagged approximate.
 - TV and phone/data points that fall on a power outlet were shifted 15–20 cm along the wall so the boxes don't overlap.
 - The TV and phone/data pair on the right wall at the stair ("Corre pela parede") is drawn on the Superior plan, over the stair void. It is placed there, 30 cm above the upper floor level; check whether it belongs on the Térreo instead.
+
+## Plumbing layout
+
+Read from twelve wall views titled "Casa 01 - esquerda" (one A4 sheet per wall: cozinha, churrasqueira, área de serviço ×2, lavabo, banho social ×2, banho suíte ×2, quarto do meio, quarto dos fundos ×2): 67 points and 44 pipes (24 cold water, 15 hot water, 5 drain), stored in `house.json`. Point IDs start with `h_`, pipe IDs with `ch`.
+
+- The views are elevations without a plan, so each one was matched to a wall by cross-checks: the kitchen risers line up with the riser in Dormitório 2 above; both bathroom sinks fall under the mirror lights of the electrical layout; the suíte shower sits by the electric shower point; the heater risers line up with the riser in the back Dormitório. Corrected by hand afterwards: both showers are on the left party wall with the sink and toilet, and the lavabo has its sink on the party wall opposite the door and its toilet on the wall with the área de serviço.
+- Horizontal positions are the dimensions on the views, measured from the corner each view shows. Heights are not dimensioned: they were measured on the drawings, which are close to scale, and every point is flagged approximate. The lavabo view is a perspective sketch, so its toilet flush valve (110 cm) and inlet (33 cm) use the heights of the other toilets.
+- Pipes that leave a room through the ceiling or floor end at a "Pipe through slab" point. Risers that run through both floors are joined across the slab.
+- Assumptions to check: the upstairs chimney face is taken at y ≈ 36 so the back-bedroom risers line up with the churrasqueira below; the washing machine drop runs from the back-bedroom wall across under the slab to the left party wall; the jacuzzi feeds are drawn on the kitchen face of the churrasqueira wall, as on the view.
+- Not modelled: drain lines beyond the outlet (only a short drop to the floor), toilet drains, the gas line to the heater and the roof tank.

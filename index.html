@@ -11,7 +11,7 @@
 :root{
   --bg:#e3e7e2; --scene:#dde2dc; --panel:#f6f7f4; --ink:#1c2320; --muted:#5b6560; --line:#d0d6d0;
   --accent:#c9561a; --accent-ink:#ffffff; --sel:#1d6aa8; --approx:#b97e0c; --wall:#f2f1ec; --slab:#c4cac2;
-  --conduit:#d4a017; --c-power:#b83a4b; --c-comm:#2f7f86; --c-alarm:#7048b8; --grid:#bcc3bb; --danger:#b3261e; --field:#ffffff;
+  --conduit:#d4a017; --c-power:#b83a4b; --c-comm:#2f7f86; --c-alarm:#7048b8; --c-cold:#2f6fd0; --c-hot:#d9480f; --c-sewer:#7a5a3a; --grid:#bcc3bb; --danger:#b3261e; --field:#ffffff;
   --font-d:'Saira Condensed','Arial Narrow',sans-serif;
   --font-b:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
   --font-m:'JetBrains Mono',ui-monospace,'SFMono-Regular',Menlo,monospace;
@@ -19,11 +19,11 @@
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
   --bg:#181c1a; --scene:#1c211f; --panel:#212624; --ink:#e5eae6; --muted:#9aa49e; --line:#343b37;
   --accent:#ee7a3a; --accent-ink:#1a0f08; --sel:#5aa6e6; --approx:#e2aa3c; --wall:#c7cac2; --slab:#48504b;
-  --conduit:#e9bd3c; --c-power:#ec7d8d; --c-comm:#57b8bf; --c-alarm:#b496f2; --grid:#323935; --danger:#f2867c; --field:#2a302d; color-scheme:dark } }
+  --conduit:#e9bd3c; --c-power:#ec7d8d; --c-comm:#57b8bf; --c-alarm:#b496f2; --c-cold:#6ea8ff; --c-hot:#ff8a4c; --c-sewer:#b89574; --grid:#323935; --danger:#f2867c; --field:#2a302d; color-scheme:dark } }
 :root[data-theme="dark"]{
   --bg:#181c1a; --scene:#1c211f; --panel:#212624; --ink:#e5eae6; --muted:#9aa49e; --line:#343b37;
   --accent:#ee7a3a; --accent-ink:#1a0f08; --sel:#5aa6e6; --approx:#e2aa3c; --wall:#c7cac2; --slab:#48504b;
-  --conduit:#e9bd3c; --c-power:#ec7d8d; --c-comm:#57b8bf; --c-alarm:#b496f2; --grid:#323935; --danger:#f2867c; --field:#2a302d; color-scheme:dark }
+  --conduit:#e9bd3c; --c-power:#ec7d8d; --c-comm:#57b8bf; --c-alarm:#b496f2; --c-cold:#6ea8ff; --c-hot:#ff8a4c; --c-sewer:#b89574; --grid:#323935; --danger:#f2867c; --field:#2a302d; color-scheme:dark }
 
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-b);font-size:14px;overflow:hidden}
@@ -173,12 +173,12 @@ ul.notes{margin:0;padding-left:18px;color:var(--muted);font-size:12.5px;line-hei
         <div class="slider"><label for="hG">Térreo walls</label><input type="range" id="hG" min="200" max="400" step="5"><output id="hGo"></output></div>
         <div class="slider"><label for="hU">Superior walls</label><input type="range" id="hU" min="200" max="400" step="5"><output id="hUo"></output></div>
         <div class="slider"><label for="hCut">Wall cut</label><input type="range" id="hCut" min="10" max="100" step="1"><output id="hCuto"></output></div>
-        <div class="legend"><span><i style="background:var(--wall);border:1px solid var(--line)"></i>Wall</span><span><i style="background:var(--approx)"></i>Approximate</span><span><i style="background:var(--sel)"></i>Selected</span><span><i style="background:var(--accent)"></i>Box</span><span><i style="background:var(--c-power)"></i>Power</span><span><i style="background:var(--conduit)"></i>Lighting</span><span><i style="background:var(--c-comm)"></i>Communication</span><span><i style="background:var(--c-alarm)"></i>Alarm</span></div>
+        <div class="legend"><span><i style="background:var(--wall);border:1px solid var(--line)"></i>Wall</span><span><i style="background:var(--approx)"></i>Approximate</span><span><i style="background:var(--sel)"></i>Selected</span><span><i style="background:var(--accent)"></i>Box</span><span><i style="background:var(--c-power)"></i>Power</span><span><i style="background:var(--conduit)"></i>Lighting</span><span><i style="background:var(--c-comm)"></i>Communication</span><span><i style="background:var(--c-alarm)"></i>Alarm</span><span><i style="background:var(--c-cold)"></i>Cold water</span><span><i style="background:var(--c-hot)"></i>Hot water</span><span><i style="background:var(--c-sewer)"></i>Drain</span></div>
       </section>
       <div class="tabs" role="tablist">
         <button class="tab" role="tab" data-tab="ins" aria-selected="true">Inspector</button>
         <button class="tab" role="tab" data-tab="rooms" aria-selected="false">Rooms</button>
-        <button class="tab" role="tab" data-tab="elec" aria-selected="false">Electrical</button>
+        <button class="tab" role="tab" data-tab="elec" aria-selected="false">Systems</button>
         <button class="tab" role="tab" data-tab="data" aria-selected="false">Data</button>
       </div>
       <div id="pane" class="pane"></div>
@@ -329,6 +329,10 @@ const M={
   conP:new THREE.MeshStandardMaterial({roughness:.5}),
   conC:new THREE.MeshStandardMaterial({roughness:.5}),
   conA:new THREE.MeshStandardMaterial({roughness:.5}),
+  conW:new THREE.MeshStandardMaterial({roughness:.4}),
+  conH:new THREE.MeshStandardMaterial({roughness:.4}),
+  conS:new THREE.MeshStandardMaterial({roughness:.6}),
+  boxPlumb:new THREE.MeshStandardMaterial({roughness:.5}),
   joint:new THREE.MeshBasicMaterial({depthTest:false,transparent:true}),
   conSel:new THREE.MeshStandardMaterial({roughness:.5}),
   edge:new THREE.LineBasicMaterial({transparent:true,opacity:.35}),
@@ -341,14 +345,14 @@ const M={
 let THEME={};
 function readTheme(){
   const cs=getComputedStyle(document.documentElement),g=n=>cs.getPropertyValue(n).trim()||'#888';
-  THEME={scene:g('--scene'),wall:g('--wall'),approx:g('--approx'),sel:g('--sel'),slab:g('--slab'),accent:g('--accent'),conduit:g('--conduit'),power:g('--c-power'),comm:g('--c-comm'),alarm:g('--c-alarm'),grid:g('--grid'),ink:g('--ink'),muted:g('--muted')};
+  THEME={scene:g('--scene'),wall:g('--wall'),approx:g('--approx'),sel:g('--sel'),slab:g('--slab'),accent:g('--accent'),conduit:g('--conduit'),power:g('--c-power'),comm:g('--c-comm'),alarm:g('--c-alarm'),cold:g('--c-cold'),hot:g('--c-hot'),sewer:g('--c-sewer'),grid:g('--grid'),ink:g('--ink'),muted:g('--muted')};
   scene.background=new THREE.Color(THEME.scene);
   M.wall.color.set(THEME.wall);
   M.approx.color.set(THEME.wall).lerp(new THREE.Color(THEME.approx),.55);
   M.sel.color.set(THEME.sel);M.glassSel.color.set(THEME.sel);M.glassApprox.color.set(THEME.approx);
   M.slab.color.set(THEME.slab);M.slabUp.color.set(THEME.slab).offsetHSL(0,0,.04);M.roof.color.set(THEME.slab).offsetHSL(0,0,-.05);
   M.box.color.set(THEME.accent);M.boxSel.color.set(THEME.sel);
-  M.con.color.set(THEME.conduit);M.conP.color.set(THEME.power);M.conC.color.set(THEME.comm);M.conA.color.set(THEME.alarm);M.conSel.color.set(THEME.sel);M.joint.color.set(THEME.sel);
+  M.con.color.set(THEME.conduit);M.conP.color.set(THEME.power);M.conC.color.set(THEME.comm);M.conA.color.set(THEME.alarm);M.conW.color.set(THEME.cold);M.conH.color.set(THEME.hot);M.conS.color.set(THEME.sewer);M.boxPlumb.color.set(THEME.cold);M.conSel.color.set(THEME.sel);M.joint.color.set(THEME.sel);
   M.edge.color.set(THEME.ink);M.edgeGhost.color.set(THEME.ink);M.ghost.color.set(THEME.wall);M.ghostSel.color.set(THEME.sel);M.preview.color.set(THEME.sel);M.snap.color.set(THEME.accent);
   if(grid){scene.remove(grid);grid.geometry.dispose();}
   grid=new THREE.GridHelper(4000,80,new THREE.Color(THEME.grid),new THREE.Color(THEME.grid));
@@ -427,6 +431,10 @@ const BOX_KINDS={outlet:'Outlet',switch:'Switch',light:'Light point',ac:'AC outl
   intercom:'Video intercom',tv:'TV outlet',data:'Phone/data outlet',junction:'Junction box',other:'Other'};
 const ALARM_KINDS=['sensor','motion','keypad','alarm_central'],COMM_KINDS=['camera','intercom','tv','data'];
 const BIG_KINDS=['panel','alarm_central'];
+Object.assign(BOX_KINDS,{water_cold:'Cold water point (AF)',water_hot:'Hot water point (AQ)',drain:'Drain point (esgoto)',valve:'Valve (registro)',
+  flush_valve:'Flush valve (descarga)',shower_mixer:'Shower mixer (monocomando)',shower_head:'Shower head (chuveiro)',water_heater:'Water heater (aquecedor)',pipe_end:'Pipe through slab'});
+const PLUMB_KINDS=['water_cold','water_hot','drain','valve','flush_valve','shower_mixer','shower_head','water_heater','pipe_end'];
+const boxMat=(b,selB)=>selB?M.boxSel:PLUMB_KINDS.includes(b.kind)?M.boxPlumb:M.box;
 const isCeil=b=>!!b&&b.mount==='ceiling';
 const ceilY=f=>base(f)+floorH(f);
 function boxFloor(b){if(isCeil(b))return b.floor;const w=wallById(b.wallId);return w?w.floor:0;}
@@ -434,10 +442,10 @@ function boxAttach(b){if(isCeil(b))return new THREE.Vector3(b.x,ceilY(b.floor)-C
 function boxRoute(b){if(isCeil(b))return boxAttach(b);const w=wallById(b.wallId);return facePt(w,b.along,Math.max(b.z,Math.min(wallH(w),floorH(w.floor))-CEIL_GAP),b.side);}
 function boxPlan(b){const p=boxAttach(b);return p?{x:p.x,y:p.z,elev:isCeil(b)?ceilY(b.floor):p.y}:null;}
 function buildBox(b){
-  const f=boxFloor(b),sz=BIG_KINDS.includes(b.kind)?30:12,selB=sel&&sel.kind==='box'&&sel.id===b.id;let m;
-  if(isCeil(b)){m=new THREE.Mesh(new THREE.BoxGeometry(sz,5,sz),selB?M.boxSel:M.box);m.position.set(b.x,ceilY(f)-2.5,b.y);}
+  const f=boxFloor(b),sz=BIG_KINDS.includes(b.kind)?30:PLUMB_KINDS.includes(b.kind)&&!['water_heater','shower_mixer','flush_valve'].includes(b.kind)?7:12,selB=sel&&sel.kind==='box'&&sel.id===b.id;let m;
+  if(isCeil(b)){m=new THREE.Mesh(new THREE.BoxGeometry(sz,5,sz),boxMat(b,selB));m.position.set(b.x,ceilY(f)-2.5,b.y);}
   else{const w=wallById(b.wallId);if(!w)return;const G=geom(w),off=(w.t/2+2.5)*b.side;
-    m=new THREE.Mesh(new THREE.BoxGeometry(sz,BIG_KINDS.includes(b.kind)?45:sz,5),selB?M.boxSel:M.box);
+    m=new THREE.Mesh(new THREE.BoxGeometry(sz,BIG_KINDS.includes(b.kind)?45:sz,5),boxMat(b,selB));
     m.position.set(w.x1+G.ux*b.along+G.nx*off,base(w.floor)+b.z,w.y1+G.uy*b.along+G.ny*off);m.rotation.y=G.theta;}
   m.castShadow=true;m.userData={kind:'box',id:b.id,floor:f};
   floorG[f].add(m);pickables.push(m);addEdges(m,floorG[f]);
@@ -447,10 +455,11 @@ function buildBox(b){
     floorG[f].add(sp);
   }
 }
-const ctVar=t=>t==='power'?'--c-power':t==='communication'?'--c-comm':t==='alarm'?'--c-alarm':'--conduit';
-const CTYPES={power:'Power',lighting:'Lighting',communication:'Communication',alarm:'Alarm'};
+const ctVar=t=>({power:'--c-power',communication:'--c-comm',alarm:'--c-alarm',water_cold:'--c-cold',water_hot:'--c-hot',sewer:'--c-sewer'})[t]||'--conduit';
+const CTYPES={power:'Power',lighting:'Lighting',communication:'Communication',alarm:'Alarm',water_cold:'Cold water',water_hot:'Hot water',sewer:'Drain'};
+const PIPE_R={water_cold:2.2,water_hot:2.2,sewer:3.5};
 const CMODES={orthogonal:'Automatic (on wall, then across the ceiling)',straight:'Straight line',custom:'Custom path (joints)'};
-const typeFromKinds=ks=>ks.some(k=>ALARM_KINDS.includes(k))?'alarm':ks.some(k=>COMM_KINDS.includes(k))?'communication':ks.every(k=>k==='light'||k==='switch')?'lighting':ks.every(k=>k==='junction')?'communication':'power';
+const typeFromKinds=ks=>ks.some(k=>k==='drain')?'sewer':ks.some(k=>k==='water_hot'||k==='shower_head')?'water_hot':ks.some(k=>PLUMB_KINDS.includes(k))?'water_cold':ks.some(k=>ALARM_KINDS.includes(k))?'alarm':ks.some(k=>COMM_KINDS.includes(k))?'communication':ks.every(k=>k==='light'||k==='switch')?'lighting':ks.every(k=>k==='junction')?'communication':'power';
 function inferType(c){return typeFromKinds([boxById(c.a),boxById(c.b)].map(b=>b&&b.kind));}
 const jointV=p=>new THREE.Vector3(p.x,p.z,p.y);
 function materialize(c){const pts=conduitPts(c)||[];c.points=pts.slice(1,-1).map(p=>({x:r1(p.x),y:r1(p.z),z:r1(p.y)}));c.mode='custom';}
@@ -470,14 +479,14 @@ function buildConduit(c){
   const fa=boxFloor(boxById(c.a)),fb=boxFloor(boxById(c.b));
   const grp=new THREE.Group();grp.visible=view.show[fa]&&view.show[fb];
   const isSel=sel&&sel.kind==='conduit'&&sel.id===c.id;
-  const mat=isSel?M.conSel:c.type==='power'?M.conP:c.type==='communication'?M.conC:c.type==='alarm'?M.conA:M.con,up=new THREE.Vector3(0,1,0);
+  const mat=isSel?M.conSel:c.type==='power'?M.conP:c.type==='communication'?M.conC:c.type==='alarm'?M.conA:c.type==='water_cold'?M.conW:c.type==='water_hot'?M.conH:c.type==='sewer'?M.conS:M.con,up=new THREE.Vector3(0,1,0);
   for(let i=1;i<pts.length;i++){
     const a=pts[i-1],b=pts[i],len=a.distanceTo(b),dir=b.clone().sub(a).normalize();
-    const m=new THREE.Mesh(new THREE.CylinderGeometry(1.4,1.4,len,10),mat);
+    const R=PIPE_R[c.type]||1.4,m=new THREE.Mesh(new THREE.CylinderGeometry(R,R,len,10),mat);
     m.position.copy(a).add(b).multiplyScalar(.5);m.quaternion.setFromUnitVectors(up,dir);
     m.userData={kind:'conduit',id:c.id,seg:i};grp.add(m);pickables.push(m);
   }
-  for(let i=1;i<pts.length-1;i++){const s=new THREE.Mesh(new THREE.SphereGeometry(1.6,10,8),mat);s.position.copy(pts[i]);grp.add(s);}
+  for(let i=1;i<pts.length-1;i++){const s=new THREE.Mesh(new THREE.SphereGeometry((PIPE_R[c.type]||1.4)*1.15,10,8),mat);s.position.copy(pts[i]);grp.add(s);}
   if(isSel&&c.mode==='custom')(c.points||[]).forEach((p,i)=>{
     const h=new THREE.Mesh(new THREE.SphereGeometry(5,16,12),M.joint);h.position.copy(jointV(p));h.renderOrder=20;
     h.userData={kind:'joint',id:c.id,idx:i};grp.add(h);pickables.push(h);
@@ -948,7 +957,7 @@ function buildMd(embed=true){
   S.conduits.forEach(c=>{const A=boxById(c.a),B=boxById(c.b),pts=conduitPts(c)||[];
     L.push(`| ${c.id} | ${CTYPES[c.type]} | ${A.id} ${cell(A.label)} | ${B.id} ${cell(B.label)} | ${c.mode} | ${(conLen(c)/100).toFixed(2)} | ${pts.map(p=>`(${R(p.x)}, ${R(p.z)}, ${R(p.y)})`).join(' → ')} |`);});
   L.push('','## Not modelled','','- Floor level steps (−0,70 / −0,65 / +0,60 / +0,65 m); every floor plate is flat.','- Roof parapet, rufo, marquise and façade cladding.','- Door leaves and swing direction.','');
-  L.push('## Editing the model','',(embed?'To change the house, edit the JSON below and paste it into Data → Import in the 3D model.':'The full model lives in `house.json` next to this file; edit it directly (then use Data → Reload in the page) or through the page. This file is regenerated on every save.')+' Schema: `floors[2]{name,height}`, `slab`, `walls[]{id,floor(0|1),name,x1,y1,x2,y2,t,h(null = floor height),type("wall"|"glass"),exterior,approx,openings[]{id,kind("door"|"window"),offset,width,height,sill}}`, `rooms[]{id,floor,name,area,x,y,bounds[x0,y0,x1,y1]}`, `boxes[]{id,label,kind,circuit,approx,mount("wall"|"ceiling"); wall: wallId,along,z,side(1 = Face A, -1 = Face B); ceiling: floor,x,y}`, `conduits[]{id,a,b,type("power"|"lighting"|"communication"|"alarm"),mode("orthogonal"|"straight"|"custom"),points[]{x,y,z(abs. elevation)}}`, plus `slabs{ground,upper,roof}{outer[[x,y]],holes[[[x,y]]]}` and `stair`.','');
+  L.push('## Editing the model','',(embed?'To change the house, edit the JSON below and paste it into Data → Import in the 3D model.':'The full model lives in `house.json` next to this file; edit it directly (then use Data → Reload in the page) or through the page. This file is regenerated on every save.')+' Schema: `floors[2]{name,height}`, `slab`, `walls[]{id,floor(0|1),name,x1,y1,x2,y2,t,h(null = floor height),type("wall"|"glass"),exterior,approx,openings[]{id,kind("door"|"window"),offset,width,height,sill}}`, `rooms[]{id,floor,name,area,x,y,bounds[x0,y0,x1,y1]}`, `boxes[]{id,label,kind,circuit,approx,mount("wall"|"ceiling"); wall: wallId,along,z,side(1 = Face A, -1 = Face B); ceiling: floor,x,y}`, `conduits[]{id,a,b,type("power"|"lighting"|"communication"|"alarm"|"water_cold"|"water_hot"|"sewer"),mode("orthogonal"|"straight"|"custom"),points[]{x,y,z(abs. elevation)}}`, plus `slabs{ground,upper,roof}{outer[[x,y]],holes[[[x,y]]]}` and `stair`.','');
   if(embed)L.push('```json',JSON.stringify(S),'```','');
   return L.join('\n');
 }
@@ -961,7 +970,7 @@ function renderData(){
       <p class="muted">Use reload after editing house.json by hand or after a git checkout.</p>`
     :`<p class="muted">${store.mode==='static'?'This is the published, read-only copy. It always shows the committed house.json; changes you make here disappear when you reload. To edit for real, run <b>node server.js</b> locally, edit at http://127.0.0.1:8000, then commit and push.':'house.json could not be loaded. Run <b>node server.js</b> in the repository folder and open <b>http://127.0.0.1:8000</b>.'}</p>
       ${store.mode==='static'?'<div class="btns"><button class="btn" data-act="download-json">Download these changes as house.json</button></div>':''}`}
-    <h3>Electrical layout</h3>
+    <h3>Systems layout</h3>
     <p class="muted">Replace all junction boxes and conduits, keeping walls and rooms. Accepts an electrical file (<b>boxes</b> + <b>conduits</b>) or a full model. Undo brings the previous layout back.</p>
     <div class="btns"><label class="btn" for="elecFile">Load from file…</label><input type="file" id="elecFile" accept=".json,application/json" hidden></div>
     <h3>For AI agents</h3>
@@ -984,7 +993,7 @@ function replaceElectrical(t){
   const nb=tmp.boxes.length,nc=tmp.conduits.length;
   pushUndo();S=normalize(tmp);sel=null;afterLoad();
   const lostB=nb-S.boxes.length,lostC=nc-S.conduits.length;
-  toast(`Electrical layout: ${S.boxes.length} boxes, ${S.conduits.length} conduits`+(lostB||lostC?` (skipped ${lostB} boxes on missing walls, ${lostC} conduits)`:''));
+  toast(`Systems layout: ${S.boxes.length} boxes, ${S.conduits.length} conduits`+(lostB||lostC?` (skipped ${lostB} boxes on missing walls, ${lostC} conduits)`:''));
 }
 function importText(t){
   let o;try{o=JSON.parse(t);}catch(e){toast('That is not valid JSON');return;}
@@ -1067,7 +1076,7 @@ pane.addEventListener('click',e=>{
   else if(a==='center-label'){const r=sel&&sel.kind==='room'&&roomById(sel.id);if(!r)return;pushUndo();r.x=r1((r.bounds[0]+r.bounds[2])/2);r.y=r1((r.bounds[1]+r.bounds[3])/2);save();refresh();}
   else if(a==='add-room'){pushUndo();const f=view.edit,r={id:rid('r'),floor:f,name:'New room',area:'',x:248,y:800,bounds:[198,750,298,850]};S.rooms.push(r);sel={kind:'room',id:r.id};ensureFloor(f);focusRoom(r.id);setTab('ins');save();refresh();}
   else if(a==='copy-md'){const t=$('#mdOut');try{navigator.clipboard.writeText(t.value).then(()=>toast('Markdown copied'),()=>{t.select();toast('Press Ctrl+C to copy');});}catch(err){t.select();toast('Press Ctrl+C to copy');}}
-  else if(a==='clear-elec'){if(!clearArm){clearArm=true;renderPanel();return;}clearArm=false;pushUndo();S.boxes=[];S.conduits=[];if(sel&&sel.kind!=='wall')sel=null;save();refresh();toast('Electrical layout cleared');}
+  else if(a==='clear-elec'){if(!clearArm){clearArm=true;renderPanel();return;}clearArm=false;pushUndo();S.boxes=[];S.conduits=[];if(sel&&sel.kind!=='wall')sel=null;save();refresh();toast('All boxes and conduits removed');}
   else if(a==='copy'){const t=$('#exp');const ok=()=>toast('JSON copied');
     try{navigator.clipboard.writeText(t.value).then(ok,()=>{t.select();toast('Press Ctrl+C to copy');});}catch(err){t.select();toast('Press Ctrl+C to copy');}}
   else if(a==='import'){importText($('#imp').value);}

@@ -1,6 +1,6 @@
 # Unidade 05 · house model
 
-Generated 2026-12-08 12:08 from the interactive 3D model. Source drawings: floor plans (térreo, superior) and sections Corte AA / Corte BB at 1:50. Two-floor attached townhouse.
+Generated 2026-12-11 12:13 from the interactive 3D model. Source drawings: floor plans (térreo, superior) and sections Corte AA / Corte BB at 1:50. Two-floor attached townhouse.
 
 ## How to read this file
 
@@ -99,7 +99,7 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 
 ## Junction boxes
 
-128 boxes: 106 on walls, 22 on ceilings. Boxes are 12 × 12 cm squares (panels and the alarm central 30 × 45). Ceiling boxes sit on the underside of the slab or roof above their floor.
+195 boxes: 173 on walls, 22 on ceilings. Boxes are 12 × 12 cm squares (panels and the alarm central 30 × 45). Ceiling boxes sit on the underside of the slab or roof above their floor.
 
 | ID | Label | Type | Circuit | Floor | Room | Mount | Wall | Along | z | Face | Faces | Plan x, y | Abs. elevation | Approx | Conduits |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -231,10 +231,77 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | aD4 | Phone/data Suíte | Phone/data outlet | — | Superior | Vazio (r16) | wall | u21 Suíte side (vazio) | 201 | 30 | A | −x (left) | 289, 1446 | 332 | yes | 2 |
 | aTV4 | TV Suíte | TV outlet | — | Superior | Suíte Casal (r12) | wall | u1 Party wall (left) | 1507 | 30 | B | +x (right) | 21, 1507 | 332 | yes | 1 |
 | bl403xe | Sirene Garagem | Outlet | — | Térreo | Garagem (r6) | wall | wyioquh Wall 41 | 110 | 284 | B | −y (toward back) | 135, 1684 | 284 | no | 1 |
+| h_k_top_q | Riser hot (to roof) · Dorm. 2 | Pipe through slab | — | Superior | Dormitório (r11) | wall | u2 Party wall (right) | 781 | 272 | A | −x (left) | 475, 631 | 574 | yes | 1 |
+| h_k_top_f | Riser cold (to roof) · Dorm. 2 | Pipe through slab | — | Superior | Dormitório (r11) | wall | u2 Party wall (right) | 792 | 272 | A | −x (left) | 475, 642 | 574 | yes | 1 |
+| h_k_vq | Kitchen valve hot | Valve (registro) | — | Térreo | Cozinha (r4) | wall | g2 Party wall (right) | 768 | 69 | A | −x (left) | 475, 618 | 69 | yes | 3 |
+| h_k_vf | Kitchen valve cold | Valve (registro) | — | Térreo | Cozinha (r4) | wall | g2 Party wall (right) | 784 | 69 | A | −x (left) | 475, 634 | 69 | yes | 3 |
+| h_k_aq | Kitchen sink AQ | Hot water point (AQ) | — | Térreo | Cozinha (r4) | wall | g2 Party wall (right) | 851 | 62 | A | −x (left) | 475, 701 | 62 | yes | 1 |
+| h_k_es | Kitchen sink drain | Drain point (esgoto) | — | Térreo | Cozinha (r4) | wall | g2 Party wall (right) | 859 | 62 | A | −x (left) | 475, 709 | 62 | yes | 1 |
+| h_k_es0 | Kitchen drain (floor) | Pipe through slab | — | Térreo | Cozinha (r4) | wall | g2 Party wall (right) | 859 | 8 | A | −x (left) | 475, 709 | 8 | yes | 1 |
+| h_k_af | Kitchen sink AF | Cold water point (AF) | — | Térreo | Cozinha (r4) | wall | g2 Party wall (right) | 871 | 62 | A | −x (left) | 475, 721 | 62 | yes | 1 |
+| h_k_jf | Jacuzzi AF (through wall) | Cold water point (AF) | — | Térreo | Cozinha (r4) | wall | g8 Churrasqueira / Estar | 407 | 42 | A | +y (toward street) | 427, 576 | 42 | yes | 1 |
+| h_k_jq | Jacuzzi AQ (through wall) | Hot water point (AQ) | — | Térreo | Cozinha (r4) | wall | g8 Churrasqueira / Estar | 395 | 33 | A | +y (toward street) | 415, 576 | 33 | yes | 1 |
+| h_c_top_q | Riser hot (to roof) · Dormitório | Pipe through slab | — | Superior | Dormitório (r7) | wall | u2 Party wall (right) | 271 | 272 | A | −x (left) | 475, 121 | 574 | yes | 1 |
+| h_c_top_f | Riser cold (to roof) · Dormitório | Pipe through slab | — | Superior | Dormitório (r7) | wall | u2 Party wall (right) | 287 | 272 | A | −x (left) | 475, 137 | 574 | yes | 1 |
+| h_c_vq | Churrasqueira valve hot | Valve (registro) | — | Térreo | Churrasqueira (r3) | wall | g2 Party wall (right) | 248 | 141 | A | −x (left) | 475, 98 | 141 | yes | 2 |
+| h_c_vf | Churrasqueira valve cold | Valve (registro) | — | Térreo | Churrasqueira (r3) | wall | g2 Party wall (right) | 273 | 141 | A | −x (left) | 475, 123 | 141 | yes | 2 |
+| h_c_aq | Churrasqueira sink AQ | Hot water point (AQ) | — | Térreo | Churrasqueira (r3) | wall | g2 Party wall (right) | 297 | 27 | A | −x (left) | 475, 147 | 27 | yes | 1 |
+| h_c_es | Churrasqueira sink drain | Drain point (esgoto) | — | Térreo | Churrasqueira (r3) | wall | g2 Party wall (right) | 305 | 27 | A | −x (left) | 475, 155 | 27 | yes | 1 |
+| h_c_es0 | Churrasqueira drain (floor) | Pipe through slab | — | Térreo | Churrasqueira (r3) | wall | g2 Party wall (right) | 305 | 8 | A | −x (left) | 475, 155 | 8 | yes | 1 |
+| h_c_af | Churrasqueira AF (capped) | Cold water point (AF) | — | Térreo | Churrasqueira (r3) | wall | g2 Party wall (right) | 273 | 14 | A | −x (left) | 475, 123 | 14 | yes | 1 |
+| h_c_ext | Back yard AF | Cold water point (AF) | — | Térreo | — | wall | g2 Party wall (right) | 93 | 18 | A | −x (left) | 475, -57 | 18 | yes | 1 |
+| h_c_ext0 | Back yard AF (ground) | Pipe through slab | — | Térreo | — | wall | g2 Party wall (right) | 93 | 8 | A | −x (left) | 475, -57 | 8 | yes | 1 |
+| h_a_top_q | Riser hot (to roof) · Dormitório | Pipe through slab | — | Superior | Dormitório (r7) | wall | u4 BWC / Dormitório | 30 | 272 | B | +x (right) | 156, 30 | 574 | yes | 1 |
+| h_a_top_f | Riser cold (to roof) · Dormitório | Pipe through slab | — | Superior | Dormitório (r7) | wall | u4 BWC / Dormitório | 45 | 272 | B | +x (right) | 156, 45 | 574 | yes | 1 |
+| h_a_vq | Heater valve hot | Valve (registro) | — | Térreo | Lavanderia (r1) | wall | g4 A.Serviço side | 30 | 162 | A | −x (left) | 158, 30 | 162 | yes | 2 |
+| h_a_vf | Heater valve cold | Valve (registro) | — | Térreo | Lavanderia (r1) | wall | g4 A.Serviço side | 45 | 162 | A | −x (left) | 158, 45 | 162 | yes | 2 |
+| h_a_hq | Heater (aquecedor) hot | Water heater (aquecedor) | — | Térreo | Lavanderia (r1) | wall | g4 A.Serviço side | 30 | 132 | A | −x (left) | 158, 30 | 132 | yes | 1 |
+| h_a_hf | Heater (aquecedor) cold | Water heater (aquecedor) | — | Térreo | Lavanderia (r1) | wall | g4 A.Serviço side | 45 | 132 | A | −x (left) | 158, 45 | 132 | yes | 1 |
+| h_m_top | Drop for washing machine (to roof) | Pipe through slab | — | Superior | Dormitório (r7) | wall | u4 BWC / Dormitório | 70 | 272 | B | +x (right) | 156, 70 | 574 | yes | 1 |
+| h_m_mlr | Washing machine AF | Cold water point (AF) | — | Térreo | Lavanderia (r1) | wall | g1 Party wall (left) | 178 | 118 | B | +x (right) | 21, 95 | 118 | yes | 2 |
+| h_m_tq | Tanque AF | Cold water point (AF) | — | Térreo | Lavanderia (r1) | wall | g1 Party wall (left) | 244 | 118 | B | +x (right) | 21, 161 | 118 | yes | 1 |
+| h_l_top | Lavabo riser cold | Pipe through slab | — | Térreo | Lavabo (r2) | wall | g5 A.Serviço / Lavabo | 21 | 282 | A | +y (toward street) | 41, 277 | 282 | yes | 2 |
+| h_l_fv | Lavabo flush valve | Flush valve (descarga) | — | Térreo | Lavabo (r2) | wall | g5 A.Serviço / Lavabo | 21 | 110 | A | +y (toward street) | 41, 277 | 110 | yes | 2 |
+| h_l_wc | Lavabo toilet | Cold water point (AF) | — | Térreo | Lavabo (r2) | wall | g5 A.Serviço / Lavabo | 21 | 33 | A | +y (toward street) | 41, 277 | 33 | yes | 1 |
+| h_l_es | Lavabo sink drain | Drain point (esgoto) | — | Térreo | Lavabo (r2) | wall | g1 Party wall (left) | 474 | 27 | B | +x (right) | 21, 391 | 27 | yes | 1 |
+| h_l_es0 | Lavabo drain (floor) | Pipe through slab | — | Térreo | Lavabo (r2) | wall | g1 Party wall (left) | 474 | 8 | B | +x (right) | 21, 391 | 8 | yes | 1 |
+| h_l_af | Lavabo sink AF | Cold water point (AF) | — | Térreo | Lavabo (r2) | wall | g1 Party wall (left) | 461 | 27 | B | +x (right) | 21, 378 | 27 | yes | 1 |
+| h_s_top_q | BWC riser hot | Pipe through slab | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 403 | 272 | B | +x (right) | 21, 403 | 574 | yes | 1 |
+| h_s_top_f | BWC riser cold | Pipe through slab | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 353 | 272 | B | +x (right) | 21, 353 | 574 | yes | 1 |
+| h_s_vq | BWC valve hot | Valve (registro) | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 403 | 32 | B | +x (right) | 21, 403 | 334 | yes | 2 |
+| h_s_vf | BWC valve cold | Valve (registro) | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 353 | 32 | B | +x (right) | 21, 353 | 334 | yes | 2 |
+| h_s_aq | BWC sink AQ | Hot water point (AQ) | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 384 | 47 | B | +x (right) | 21, 384 | 349 | yes | 1 |
+| h_s_es | BWC sink drain | Drain point (esgoto) | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 375 | 26 | B | +x (right) | 21, 375 | 328 | yes | 1 |
+| h_s_es0 | BWC drain (floor) | Pipe through slab | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 375 | 8 | B | +x (right) | 21, 375 | 310 | yes | 1 |
+| h_s_af | BWC sink AF | Cold water point (AF) | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 366 | 47 | B | +x (right) | 21, 366 | 349 | yes | 1 |
+| h_s_50t | BWC Ø50 mm cold riser (top) | Pipe through slab | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 293 | 272 | B | +x (right) | 21, 293 | 574 | yes | 1 |
+| h_s_50b | BWC Ø50 mm cold riser (floor) | Pipe through slab | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 293 | 8 | B | +x (right) | 21, 293 | 310 | yes | 1 |
+| h_s_wct | BWC toilet riser | Pipe through slab | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 280 | 272 | B | +x (right) | 21, 280 | 574 | yes | 1 |
+| h_s_fv | BWC flush valve | Flush valve (descarga) | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 264 | 110 | B | +x (right) | 21, 264 | 412 | yes | 2 |
+| h_s_wc | BWC toilet | Cold water point (AF) | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 264 | 33 | B | +x (right) | 21, 264 | 335 | yes | 1 |
+| h_s_sq0 | BWC shower hot (floor) | Pipe through slab | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 203 | 8 | B | +x (right) | 21, 203 | 310 | yes | 1 |
+| h_s_sf0 | BWC shower cold (floor) | Pipe through slab | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 220 | 8 | B | +x (right) | 21, 220 | 310 | yes | 1 |
+| h_s_mix | BWC shower mixer | Shower mixer (monocomando) | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 211 | 111 | B | +x (right) | 21, 211 | 413 | yes | 3 |
+| h_s_ch | BWC shower head | Shower head (chuveiro) | — | Superior | BWC (r8) | wall | u1 Party wall (left) | 209 | 220 | B | +x (right) | 21, 209 | 522 | yes | 1 |
+| h_t_top_q | Suíte BWC riser hot | Pipe through slab | — | Superior | BWC (r9) | wall | u1 Party wall (left) | 811 | 272 | B | +x (right) | 21, 811 | 574 | yes | 1 |
+| h_t_top_f | Suíte BWC riser cold | Pipe through slab | — | Superior | BWC (r9) | wall | u1 Party wall (left) | 773 | 272 | B | +x (right) | 21, 773 | 574 | yes | 1 |
+| h_t_vq | Suíte BWC valve hot | Valve (registro) | — | Superior | BWC (r9) | wall | u1 Party wall (left) | 811 | 31 | B | +x (right) | 21, 811 | 333 | yes | 2 |
+| h_t_vf | Suíte BWC valve cold | Valve (registro) | — | Superior | BWC (r9) | wall | u1 Party wall (left) | 773 | 31 | B | +x (right) | 21, 773 | 333 | yes | 2 |
+| h_t_aq | Suíte BWC sink AQ | Hot water point (AQ) | — | Superior | BWC (r9) | wall | u1 Party wall (left) | 795 | 46 | B | +x (right) | 21, 795 | 348 | yes | 1 |
+| h_t_es | Suíte BWC sink drain | Drain point (esgoto) | — | Superior | BWC (r9) | wall | u1 Party wall (left) | 789 | 26 | B | +x (right) | 21, 789 | 328 | yes | 1 |
+| h_t_es0 | Suíte BWC drain (floor) | Pipe through slab | — | Superior | BWC (r9) | wall | u1 Party wall (left) | 789 | 8 | B | +x (right) | 21, 789 | 310 | yes | 1 |
+| h_t_af | Suíte BWC sink AF | Cold water point (AF) | — | Superior | BWC (r9) | wall | u1 Party wall (left) | 779 | 46 | B | +x (right) | 21, 779 | 348 | yes | 1 |
+| h_t_wct | Suíte BWC toilet riser | Pipe through slab | — | Superior | BWC (r9) | wall | u1 Party wall (left) | 720 | 272 | B | +x (right) | 21, 720 | 574 | yes | 1 |
+| h_t_fv | Suíte BWC flush valve | Flush valve (descarga) | — | Superior | BWC (r9) | wall | u1 Party wall (left) | 702 | 110 | B | +x (right) | 21, 702 | 412 | yes | 2 |
+| h_t_wc | Suíte BWC toilet | Cold water point (AF) | — | Superior | BWC (r9) | wall | u1 Party wall (left) | 702 | 33 | B | +x (right) | 21, 702 | 335 | yes | 1 |
+| h_t_sq0 | Suíte shower hot (floor) | Pipe through slab | — | Superior | BWC (r9) | wall | u1 Party wall (left) | 605 | 8 | B | +x (right) | 21, 605 | 310 | yes | 1 |
+| h_t_sf0 | Suíte shower cold (floor) | Pipe through slab | — | Superior | BWC (r9) | wall | u1 Party wall (left) | 625 | 8 | B | +x (right) | 21, 625 | 310 | yes | 1 |
+| h_t_mix | Suíte shower mixer | Shower mixer (monocomando) | — | Superior | BWC (r9) | wall | u1 Party wall (left) | 615 | 111 | B | +x (right) | 21, 615 | 413 | yes | 3 |
+| h_t_ch | Suíte shower head | Shower head (chuveiro) | — | Superior | BWC (r9) | wall | u1 Party wall (left) | 613 | 220 | B | +x (right) | 21, 613 | 522 | yes | 1 |
 
 ## Conduits
 
-126 conduits, 416.58 m in total. Orthogonal routing runs on the wall face; otherwise it rises to 6 cm below the ceiling, runs straight through the ceiling/slab to the other box (ceiling boxes connect directly at that level) and drops to it. Straight routing is a direct line. Custom routing passes through the listed joints.
+170 conduits, 493.80 m in total. Orthogonal routing runs on the wall face; otherwise it rises to 6 cm below the ceiling, runs straight through the ceiling/slab to the other box (ceiling boxes connect directly at that level) and drops to it. Straight routing is a direct line. Custom routing passes through the listed joints.
 
 | ID | Type | From | To | Routing | Length (m) | Path points (x, y, abs. elevation) |
 |---|---|---|---|---|---|---|
@@ -364,6 +431,50 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | ca30 | Communication | aD4 Phone/data Suíte | aTV4 TV Suíte | orthogonal | 7.62 | (289, 1446, 332) → (289, 1446, 576) → (21, 1507, 576) → (21, 1507, 332) |
 | ca31 | Alarm | aJ0 Alarm junction (rises to central) | aCentral Alarm central | orthogonal | 4.19 | (249, 821, 284) → (244, 780, 576) → (244, 780, 452) |
 | cr6v05i | Power | bl403xe Sirene Garagem | gLj Light j (Cozinha) | custom | 15.02 | (135, 1684, 284) → (24, 1682, 284) → (21, 651, 284) → (373, 726, 284) |
+| ch1 | Hot water | h_k_top_q Riser hot (to roof) · Dorm. 2 | h_k_vq Kitchen valve hot | custom | 5.06 | (475, 631, 574) → (475, 624, 304) → (475, 618, 288) → (475, 618, 69) |
+| ch2 | Cold water | h_k_top_f Riser cold (to roof) · Dorm. 2 | h_k_vf Kitchen valve cold | custom | 5.06 | (475, 642, 574) → (475, 640, 304) → (475, 634, 288) → (475, 634, 69) |
+| ch3 | Hot water | h_k_vq Kitchen valve hot | h_k_aq Kitchen sink AQ | custom | 1.72 | (475, 618, 69) → (475, 618, 21) → (475, 701, 21) → (475, 701, 62) |
+| ch4 | Cold water | h_k_vf Kitchen valve cold | h_k_af Kitchen sink AF | custom | 1.36 | (475, 634, 69) → (475, 634, 41) → (475, 721, 41) → (475, 721, 62) |
+| ch5 | Drain | h_k_es Kitchen sink drain | h_k_es0 Kitchen drain (floor) | orthogonal | 0.54 | (475, 709, 62) → (475, 709, 8) |
+| ch6 | Cold water | h_k_vf Kitchen valve cold | h_k_jf Jacuzzi AF (through wall) | custom | 1.34 | (475, 634, 69) → (475, 634, 41) → (475, 576, 41) → (427, 576, 41) → (427, 576, 42) |
+| ch7 | Hot water | h_k_vq Kitchen valve hot | h_k_jq Jacuzzi AQ (through wall) | custom | 1.61 | (475, 618, 69) → (475, 618, 21) → (475, 576, 21) → (415, 576, 21) → (415, 576, 33) |
+| ch8 | Hot water | h_c_top_q Riser hot (to roof) · Dormitório | h_c_vq Churrasqueira valve hot | custom | 4.40 | (475, 121, 574) → (475, 121, 304) → (475, 121, 288) → (475, 121, 241) → (475, 98, 204) → (475, 98, 141) |
+| ch9 | Cold water | h_c_top_f Riser cold (to roof) · Dormitório | h_c_vf Churrasqueira valve cold | custom | 4.36 | (475, 137, 574) → (475, 137, 304) → (475, 137, 288) → (475, 137, 241) → (475, 123, 204) → (475, 123, 141) |
+| ch10 | Hot water | h_c_vq Churrasqueira valve hot | h_c_aq Churrasqueira sink AQ | custom | 1.67 | (475, 98, 141) → (475, 98, 25) → (475, 147, 25) → (475, 147, 27) |
+| ch11 | Cold water | h_c_vf Churrasqueira valve cold | h_c_af Churrasqueira AF (capped) | orthogonal | 1.27 | (475, 123, 141) → (475, 123, 14) |
+| ch12 | Drain | h_c_es Churrasqueira sink drain | h_c_es0 Churrasqueira drain (floor) | orthogonal | 0.19 | (475, 155, 27) → (475, 155, 8) |
+| ch13 | Cold water | h_c_ext0 Back yard AF (ground) | h_c_ext Back yard AF | orthogonal | 0.10 | (475, -57, 8) → (475, -57, 18) |
+| ch14 | Hot water | h_a_hq Heater (aquecedor) hot | h_a_vq Heater valve hot | orthogonal | 0.30 | (158, 30, 132) → (158, 30, 162) |
+| ch15 | Cold water | h_a_hf Heater (aquecedor) cold | h_a_vf Heater valve cold | orthogonal | 0.30 | (158, 45, 132) → (158, 45, 162) |
+| ch16 | Hot water | h_a_vq Heater valve hot | h_a_top_q Riser hot (to roof) · Dormitório | custom | 4.12 | (158, 30, 162) → (158, 30, 288) → (156, 30, 304) → (156, 30, 574) |
+| ch17 | Cold water | h_a_vf Heater valve cold | h_a_top_f Riser cold (to roof) · Dormitório | custom | 4.12 | (158, 45, 162) → (158, 45, 288) → (156, 45, 304) → (156, 45, 574) |
+| ch18 | Cold water | h_m_top Drop for washing machine (to roof) | h_m_mlr Washing machine AF | custom | 5.99 | (156, 70, 574) → (156, 70, 304) → (156, 70, 286) → (21, 88, 286) → (21, 88, 118) → (21, 95, 118) |
+| ch19 | Cold water | h_m_mlr Washing machine AF | h_m_tq Tanque AF | orthogonal | 0.66 | (21, 95, 118) → (21, 161, 118) |
+| ch20 | Cold water | h_l_top Lavabo riser cold | h_l_fv Lavabo flush valve | orthogonal | 1.72 | (41, 277, 282) → (41, 277, 110) |
+| ch21 | Cold water | h_l_fv Lavabo flush valve | h_l_wc Lavabo toilet | orthogonal | 0.77 | (41, 277, 110) → (41, 277, 33) |
+| ch22 | Cold water | h_l_top Lavabo riser cold | h_l_af Lavabo sink AF | custom | 4.11 | (41, 277, 282) → (41, 277, 253) → (24, 277, 236) → (24, 277, 3) → (21, 281, 3) → (21, 378, 3) → (21, 378, 27) |
+| ch23 | Drain | h_l_es Lavabo sink drain | h_l_es0 Lavabo drain (floor) | orthogonal | 0.19 | (21, 391, 27) → (21, 391, 8) |
+| ch24 | Hot water | h_s_top_q BWC riser hot | h_s_vq BWC valve hot | orthogonal | 2.40 | (21, 403, 574) → (21, 403, 334) |
+| ch25 | Cold water | h_s_top_f BWC riser cold | h_s_vf BWC valve cold | orthogonal | 2.40 | (21, 353, 574) → (21, 353, 334) |
+| ch26 | Hot water | h_s_vq BWC valve hot | h_s_aq BWC sink AQ | custom | 0.58 | (21, 403, 334) → (21, 403, 322) → (21, 384, 322) → (21, 384, 349) |
+| ch27 | Cold water | h_s_vf BWC valve cold | h_s_af BWC sink AF | custom | 0.52 | (21, 353, 334) → (21, 353, 322) → (21, 366, 322) → (21, 366, 349) |
+| ch28 | Drain | h_s_es BWC sink drain | h_s_es0 BWC drain (floor) | orthogonal | 0.18 | (21, 375, 328) → (21, 375, 310) |
+| ch29 | Cold water | h_s_50t BWC Ø50 mm cold riser (top) | h_s_50b BWC Ø50 mm cold riser (floor) | orthogonal | 2.64 | (21, 293, 574) → (21, 293, 310) |
+| ch30 | Cold water | h_s_wct BWC toilet riser | h_s_fv BWC flush valve | custom | 1.67 | (21, 280, 574) → (21, 280, 479) → (21, 264, 453) → (21, 264, 412) |
+| ch31 | Cold water | h_s_fv BWC flush valve | h_s_wc BWC toilet | orthogonal | 0.77 | (21, 264, 412) → (21, 264, 335) |
+| ch32 | Hot water | h_s_sq0 BWC shower hot (floor) | h_s_mix BWC shower mixer | custom | 1.11 | (21, 203, 310) → (21, 203, 413) → (21, 211, 413) |
+| ch33 | Cold water | h_s_sf0 BWC shower cold (floor) | h_s_mix BWC shower mixer | custom | 1.12 | (21, 220, 310) → (21, 220, 413) → (21, 211, 413) |
+| ch34 | Hot water | h_s_mix BWC shower mixer | h_s_ch BWC shower head | orthogonal | 1.11 | (21, 211, 413) → (21, 211, 522) → (21, 209, 522) |
+| ch35 | Hot water | h_t_top_q Suíte BWC riser hot | h_t_vq Suíte BWC valve hot | orthogonal | 2.41 | (21, 811, 574) → (21, 811, 333) |
+| ch36 | Cold water | h_t_top_f Suíte BWC riser cold | h_t_vf Suíte BWC valve cold | orthogonal | 2.41 | (21, 773, 574) → (21, 773, 333) |
+| ch37 | Hot water | h_t_vq Suíte BWC valve hot | h_t_aq Suíte BWC sink AQ | custom | 0.53 | (21, 811, 333) → (21, 811, 322) → (21, 795, 322) → (21, 795, 348) |
+| ch38 | Cold water | h_t_vf Suíte BWC valve cold | h_t_af Suíte BWC sink AF | custom | 0.43 | (21, 773, 333) → (21, 773, 322) → (21, 779, 322) → (21, 779, 348) |
+| ch39 | Drain | h_t_es Suíte BWC sink drain | h_t_es0 Suíte BWC drain (floor) | orthogonal | 0.18 | (21, 789, 328) → (21, 789, 310) |
+| ch40 | Cold water | h_t_wct Suíte BWC toilet riser | h_t_fv Suíte BWC flush valve | custom | 1.66 | (21, 720, 574) → (21, 720, 505) → (21, 702, 464) → (21, 702, 412) |
+| ch41 | Cold water | h_t_fv Suíte BWC flush valve | h_t_wc Suíte BWC toilet | orthogonal | 0.77 | (21, 702, 412) → (21, 702, 335) |
+| ch42 | Hot water | h_t_sq0 Suíte shower hot (floor) | h_t_mix Suíte shower mixer | custom | 1.13 | (21, 605, 310) → (21, 605, 413) → (21, 615, 413) |
+| ch43 | Cold water | h_t_sf0 Suíte shower cold (floor) | h_t_mix Suíte shower mixer | custom | 1.13 | (21, 625, 310) → (21, 625, 413) → (21, 615, 413) |
+| ch44 | Hot water | h_t_mix Suíte shower mixer | h_t_ch Suíte shower head | orthogonal | 1.11 | (21, 615, 413) → (21, 615, 522) → (21, 613, 522) |
 
 ## Not modelled
 
@@ -373,4 +484,4 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 
 ## Editing the model
 
-The full model lives in `house.json` next to this file; edit it directly (then use Data → Reload in the page) or through the page. This file is regenerated on every save. Schema: `floors[2]{name,height}`, `slab`, `walls[]{id,floor(0|1),name,x1,y1,x2,y2,t,h(null = floor height),type("wall"|"glass"),exterior,approx,openings[]{id,kind("door"|"window"),offset,width,height,sill}}`, `rooms[]{id,floor,name,area,x,y,bounds[x0,y0,x1,y1]}`, `boxes[]{id,label,kind,circuit,approx,mount("wall"|"ceiling"); wall: wallId,along,z,side(1 = Face A, -1 = Face B); ceiling: floor,x,y}`, `conduits[]{id,a,b,type("power"|"lighting"|"communication"|"alarm"),mode("orthogonal"|"straight"|"custom"),points[]{x,y,z(abs. elevation)}}`, plus `slabs{ground,upper,roof}{outer[[x,y]],holes[[[x,y]]]}` and `stair`.
+The full model lives in `house.json` next to this file; edit it directly (then use Data → Reload in the page) or through the page. This file is regenerated on every save. Schema: `floors[2]{name,height}`, `slab`, `walls[]{id,floor(0|1),name,x1,y1,x2,y2,t,h(null = floor height),type("wall"|"glass"),exterior,approx,openings[]{id,kind("door"|"window"),offset,width,height,sill}}`, `rooms[]{id,floor,name,area,x,y,bounds[x0,y0,x1,y1]}`, `boxes[]{id,label,kind,circuit,approx,mount("wall"|"ceiling"); wall: wallId,along,z,side(1 = Face A, -1 = Face B); ceiling: floor,x,y}`, `conduits[]{id,a,b,type("power"|"lighting"|"communication"|"alarm"|"water_cold"|"water_hot"|"sewer"),mode("orthogonal"|"straight"|"custom"),points[]{x,y,z(abs. elevation)}}`, plus `slabs{ground,upper,roof}{outer[[x,y]],holes[[[x,y]]]}` and `stair`.
