@@ -2642,6 +2642,810 @@
       "along": 109.7,
       "z": 284,
       "side": -1
+    },
+    {
+      "id": "h_k_top_q",
+      "label": "Riser hot (to roof) · Dorm. 2",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u2",
+      "along": 781,
+      "side": 1,
+      "z": 272
+    },
+    {
+      "id": "h_k_top_f",
+      "label": "Riser cold (to roof) · Dorm. 2",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u2",
+      "along": 792,
+      "side": 1,
+      "z": 272
+    },
+    {
+      "id": "h_k_vq",
+      "label": "Kitchen valve hot",
+      "mount": "wall",
+      "kind": "valve",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g2",
+      "along": 768,
+      "side": 1,
+      "z": 69
+    },
+    {
+      "id": "h_k_vf",
+      "label": "Kitchen valve cold",
+      "mount": "wall",
+      "kind": "valve",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g2",
+      "along": 784,
+      "side": 1,
+      "z": 69
+    },
+    {
+      "id": "h_k_aq",
+      "label": "Kitchen sink AQ",
+      "mount": "wall",
+      "kind": "water_hot",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g2",
+      "along": 851,
+      "side": 1,
+      "z": 62
+    },
+    {
+      "id": "h_k_es",
+      "label": "Kitchen sink drain",
+      "mount": "wall",
+      "kind": "drain",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g2",
+      "along": 859,
+      "side": 1,
+      "z": 62
+    },
+    {
+      "id": "h_k_es0",
+      "label": "Kitchen drain (floor)",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g2",
+      "along": 859,
+      "side": 1,
+      "z": 8
+    },
+    {
+      "id": "h_k_af",
+      "label": "Kitchen sink AF",
+      "mount": "wall",
+      "kind": "water_cold",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g2",
+      "along": 871,
+      "side": 1,
+      "z": 62
+    },
+    {
+      "id": "h_k_jf",
+      "label": "Jacuzzi AF (through wall)",
+      "mount": "wall",
+      "kind": "water_cold",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g8",
+      "along": 407,
+      "side": 1,
+      "z": 42
+    },
+    {
+      "id": "h_k_jq",
+      "label": "Jacuzzi AQ (through wall)",
+      "mount": "wall",
+      "kind": "water_hot",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g8",
+      "along": 395,
+      "side": 1,
+      "z": 33
+    },
+    {
+      "id": "h_c_top_q",
+      "label": "Riser hot (to roof) · Dormitório",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u2",
+      "along": 271,
+      "side": 1,
+      "z": 272
+    },
+    {
+      "id": "h_c_top_f",
+      "label": "Riser cold (to roof) · Dormitório",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u2",
+      "along": 287,
+      "side": 1,
+      "z": 272
+    },
+    {
+      "id": "h_c_vq",
+      "label": "Churrasqueira valve hot",
+      "mount": "wall",
+      "kind": "valve",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g2",
+      "along": 248,
+      "side": 1,
+      "z": 141
+    },
+    {
+      "id": "h_c_vf",
+      "label": "Churrasqueira valve cold",
+      "mount": "wall",
+      "kind": "valve",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g2",
+      "along": 273,
+      "side": 1,
+      "z": 141
+    },
+    {
+      "id": "h_c_aq",
+      "label": "Churrasqueira sink AQ",
+      "mount": "wall",
+      "kind": "water_hot",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g2",
+      "along": 297,
+      "side": 1,
+      "z": 27
+    },
+    {
+      "id": "h_c_es",
+      "label": "Churrasqueira sink drain",
+      "mount": "wall",
+      "kind": "drain",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g2",
+      "along": 305,
+      "side": 1,
+      "z": 27
+    },
+    {
+      "id": "h_c_es0",
+      "label": "Churrasqueira drain (floor)",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g2",
+      "along": 305,
+      "side": 1,
+      "z": 8
+    },
+    {
+      "id": "h_c_af",
+      "label": "Churrasqueira AF (capped)",
+      "mount": "wall",
+      "kind": "water_cold",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g2",
+      "along": 273,
+      "side": 1,
+      "z": 14
+    },
+    {
+      "id": "h_c_ext",
+      "label": "Back yard AF",
+      "mount": "wall",
+      "kind": "water_cold",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g2",
+      "along": 93,
+      "side": 1,
+      "z": 18
+    },
+    {
+      "id": "h_c_ext0",
+      "label": "Back yard AF (ground)",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g2",
+      "along": 93,
+      "side": 1,
+      "z": 8
+    },
+    {
+      "id": "h_a_top_q",
+      "label": "Riser hot (to roof) · Dormitório",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u4",
+      "along": 30,
+      "side": -1,
+      "z": 272
+    },
+    {
+      "id": "h_a_top_f",
+      "label": "Riser cold (to roof) · Dormitório",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u4",
+      "along": 45,
+      "side": -1,
+      "z": 272
+    },
+    {
+      "id": "h_a_vq",
+      "label": "Heater valve hot",
+      "mount": "wall",
+      "kind": "valve",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g4",
+      "along": 30,
+      "side": 1,
+      "z": 162
+    },
+    {
+      "id": "h_a_vf",
+      "label": "Heater valve cold",
+      "mount": "wall",
+      "kind": "valve",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g4",
+      "along": 45,
+      "side": 1,
+      "z": 162
+    },
+    {
+      "id": "h_a_hq",
+      "label": "Heater (aquecedor) hot",
+      "mount": "wall",
+      "kind": "water_heater",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g4",
+      "along": 30,
+      "side": 1,
+      "z": 132
+    },
+    {
+      "id": "h_a_hf",
+      "label": "Heater (aquecedor) cold",
+      "mount": "wall",
+      "kind": "water_heater",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g4",
+      "along": 45,
+      "side": 1,
+      "z": 132
+    },
+    {
+      "id": "h_m_top",
+      "label": "Drop for washing machine (to roof)",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u4",
+      "along": 70,
+      "side": -1,
+      "z": 272
+    },
+    {
+      "id": "h_m_mlr",
+      "label": "Washing machine AF",
+      "mount": "wall",
+      "kind": "water_cold",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g1",
+      "along": 178,
+      "side": -1,
+      "z": 118
+    },
+    {
+      "id": "h_m_tq",
+      "label": "Tanque AF",
+      "mount": "wall",
+      "kind": "water_cold",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g1",
+      "along": 244,
+      "side": -1,
+      "z": 118
+    },
+    {
+      "id": "h_l_top",
+      "label": "Lavabo riser cold",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g5",
+      "along": 21,
+      "side": 1,
+      "z": 282
+    },
+    {
+      "id": "h_l_fv",
+      "label": "Lavabo flush valve",
+      "mount": "wall",
+      "kind": "flush_valve",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g5",
+      "along": 21,
+      "side": 1,
+      "z": 110
+    },
+    {
+      "id": "h_l_wc",
+      "label": "Lavabo toilet",
+      "mount": "wall",
+      "kind": "water_cold",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g5",
+      "along": 21,
+      "side": 1,
+      "z": 33
+    },
+    {
+      "id": "h_l_es",
+      "label": "Lavabo sink drain",
+      "mount": "wall",
+      "kind": "drain",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g1",
+      "along": 474,
+      "side": -1,
+      "z": 27
+    },
+    {
+      "id": "h_l_es0",
+      "label": "Lavabo drain (floor)",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g1",
+      "along": 474,
+      "side": -1,
+      "z": 8
+    },
+    {
+      "id": "h_l_af",
+      "label": "Lavabo sink AF",
+      "mount": "wall",
+      "kind": "water_cold",
+      "circuit": "",
+      "approx": true,
+      "wallId": "g1",
+      "along": 461,
+      "side": -1,
+      "z": 27
+    },
+    {
+      "id": "h_s_top_q",
+      "label": "BWC riser hot",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 403,
+      "side": -1,
+      "z": 272
+    },
+    {
+      "id": "h_s_top_f",
+      "label": "BWC riser cold",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 353,
+      "side": -1,
+      "z": 272
+    },
+    {
+      "id": "h_s_vq",
+      "label": "BWC valve hot",
+      "mount": "wall",
+      "kind": "valve",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 403,
+      "side": -1,
+      "z": 32
+    },
+    {
+      "id": "h_s_vf",
+      "label": "BWC valve cold",
+      "mount": "wall",
+      "kind": "valve",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 353,
+      "side": -1,
+      "z": 32
+    },
+    {
+      "id": "h_s_aq",
+      "label": "BWC sink AQ",
+      "mount": "wall",
+      "kind": "water_hot",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 384,
+      "side": -1,
+      "z": 47
+    },
+    {
+      "id": "h_s_es",
+      "label": "BWC sink drain",
+      "mount": "wall",
+      "kind": "drain",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 375,
+      "side": -1,
+      "z": 26
+    },
+    {
+      "id": "h_s_es0",
+      "label": "BWC drain (floor)",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 375,
+      "side": -1,
+      "z": 8
+    },
+    {
+      "id": "h_s_af",
+      "label": "BWC sink AF",
+      "mount": "wall",
+      "kind": "water_cold",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 366,
+      "side": -1,
+      "z": 47
+    },
+    {
+      "id": "h_s_50t",
+      "label": "BWC Ø50 mm cold riser (top)",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 293,
+      "side": -1,
+      "z": 272
+    },
+    {
+      "id": "h_s_50b",
+      "label": "BWC Ø50 mm cold riser (floor)",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 293,
+      "side": -1,
+      "z": 8
+    },
+    {
+      "id": "h_s_wct",
+      "label": "BWC toilet riser",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 280,
+      "side": -1,
+      "z": 272
+    },
+    {
+      "id": "h_s_fv",
+      "label": "BWC flush valve",
+      "mount": "wall",
+      "kind": "flush_valve",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 264,
+      "side": -1,
+      "z": 110
+    },
+    {
+      "id": "h_s_wc",
+      "label": "BWC toilet",
+      "mount": "wall",
+      "kind": "water_cold",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 264,
+      "side": -1,
+      "z": 33
+    },
+    {
+      "id": "h_s_sq0",
+      "label": "BWC shower hot (floor)",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 203,
+      "side": -1,
+      "z": 8
+    },
+    {
+      "id": "h_s_sf0",
+      "label": "BWC shower cold (floor)",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 220,
+      "side": -1,
+      "z": 8
+    },
+    {
+      "id": "h_s_mix",
+      "label": "BWC shower mixer",
+      "mount": "wall",
+      "kind": "shower_mixer",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 211,
+      "side": -1,
+      "z": 111
+    },
+    {
+      "id": "h_s_ch",
+      "label": "BWC shower head",
+      "mount": "wall",
+      "kind": "shower_head",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 209,
+      "side": -1,
+      "z": 220
+    },
+    {
+      "id": "h_t_top_q",
+      "label": "Suíte BWC riser hot",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 811,
+      "side": -1,
+      "z": 272
+    },
+    {
+      "id": "h_t_top_f",
+      "label": "Suíte BWC riser cold",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 773,
+      "side": -1,
+      "z": 272
+    },
+    {
+      "id": "h_t_vq",
+      "label": "Suíte BWC valve hot",
+      "mount": "wall",
+      "kind": "valve",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 811,
+      "side": -1,
+      "z": 31
+    },
+    {
+      "id": "h_t_vf",
+      "label": "Suíte BWC valve cold",
+      "mount": "wall",
+      "kind": "valve",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 773,
+      "side": -1,
+      "z": 31
+    },
+    {
+      "id": "h_t_aq",
+      "label": "Suíte BWC sink AQ",
+      "mount": "wall",
+      "kind": "water_hot",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 795,
+      "side": -1,
+      "z": 46
+    },
+    {
+      "id": "h_t_es",
+      "label": "Suíte BWC sink drain",
+      "mount": "wall",
+      "kind": "drain",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 789,
+      "side": -1,
+      "z": 26
+    },
+    {
+      "id": "h_t_es0",
+      "label": "Suíte BWC drain (floor)",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 789,
+      "side": -1,
+      "z": 8
+    },
+    {
+      "id": "h_t_af",
+      "label": "Suíte BWC sink AF",
+      "mount": "wall",
+      "kind": "water_cold",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 779,
+      "side": -1,
+      "z": 46
+    },
+    {
+      "id": "h_t_wct",
+      "label": "Suíte BWC toilet riser",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 720,
+      "side": -1,
+      "z": 272
+    },
+    {
+      "id": "h_t_fv",
+      "label": "Suíte BWC flush valve",
+      "mount": "wall",
+      "kind": "flush_valve",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 702,
+      "side": -1,
+      "z": 110
+    },
+    {
+      "id": "h_t_wc",
+      "label": "Suíte BWC toilet",
+      "mount": "wall",
+      "kind": "water_cold",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 702,
+      "side": -1,
+      "z": 33
+    },
+    {
+      "id": "h_t_sq0",
+      "label": "Suíte shower hot (floor)",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 605,
+      "side": -1,
+      "z": 8
+    },
+    {
+      "id": "h_t_sf0",
+      "label": "Suíte shower cold (floor)",
+      "mount": "wall",
+      "kind": "pipe_end",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 625,
+      "side": -1,
+      "z": 8
+    },
+    {
+      "id": "h_t_mix",
+      "label": "Suíte shower mixer",
+      "mount": "wall",
+      "kind": "shower_mixer",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 615,
+      "side": -1,
+      "z": 111
+    },
+    {
+      "id": "h_t_ch",
+      "label": "Suíte shower head",
+      "mount": "wall",
+      "kind": "shower_head",
+      "circuit": "",
+      "approx": true,
+      "wallId": "u1",
+      "along": 613,
+      "side": -1,
+      "z": 220
     }
   ],
   "conduits": [
@@ -3663,6 +4467,646 @@
           "z": 284
         }
       ]
+    },
+    {
+      "id": "ch1",
+      "a": "h_k_top_q",
+      "b": "h_k_vq",
+      "type": "water_hot",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 474.6,
+          "y": 624,
+          "z": 304
+        },
+        {
+          "x": 474.6,
+          "y": 618,
+          "z": 288
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "a": "h_k_top_f",
+      "b": "h_k_vf",
+      "type": "water_cold",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 474.6,
+          "y": 640,
+          "z": 304
+        },
+        {
+          "x": 474.6,
+          "y": 634,
+          "z": 288
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "a": "h_k_vq",
+      "b": "h_k_aq",
+      "type": "water_hot",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 474.6,
+          "y": 618,
+          "z": 21
+        },
+        {
+          "x": 474.6,
+          "y": 701,
+          "z": 21
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "a": "h_k_vf",
+      "b": "h_k_af",
+      "type": "water_cold",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 474.6,
+          "y": 634,
+          "z": 41
+        },
+        {
+          "x": 474.6,
+          "y": 721,
+          "z": 41
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "a": "h_k_es",
+      "b": "h_k_es0",
+      "type": "sewer",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch6",
+      "a": "h_k_vf",
+      "b": "h_k_jf",
+      "type": "water_cold",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 474.6,
+          "y": 634,
+          "z": 41
+        },
+        {
+          "x": 474.6,
+          "y": 576.4,
+          "z": 41
+        },
+        {
+          "x": 427,
+          "y": 576.4,
+          "z": 41
+        }
+      ]
+    },
+    {
+      "id": "ch7",
+      "a": "h_k_vq",
+      "b": "h_k_jq",
+      "type": "water_hot",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 474.6,
+          "y": 618,
+          "z": 21
+        },
+        {
+          "x": 474.6,
+          "y": 576.4,
+          "z": 21
+        },
+        {
+          "x": 415,
+          "y": 576.4,
+          "z": 21
+        }
+      ]
+    },
+    {
+      "id": "ch8",
+      "a": "h_c_top_q",
+      "b": "h_c_vq",
+      "type": "water_hot",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 474.6,
+          "y": 121,
+          "z": 304
+        },
+        {
+          "x": 474.6,
+          "y": 121,
+          "z": 288
+        },
+        {
+          "x": 474.6,
+          "y": 121,
+          "z": 241
+        },
+        {
+          "x": 474.6,
+          "y": 98,
+          "z": 204
+        }
+      ]
+    },
+    {
+      "id": "ch9",
+      "a": "h_c_top_f",
+      "b": "h_c_vf",
+      "type": "water_cold",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 474.6,
+          "y": 137,
+          "z": 304
+        },
+        {
+          "x": 474.6,
+          "y": 137,
+          "z": 288
+        },
+        {
+          "x": 474.6,
+          "y": 137,
+          "z": 241
+        },
+        {
+          "x": 474.6,
+          "y": 123,
+          "z": 204
+        }
+      ]
+    },
+    {
+      "id": "ch10",
+      "a": "h_c_vq",
+      "b": "h_c_aq",
+      "type": "water_hot",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 474.6,
+          "y": 98,
+          "z": 25
+        },
+        {
+          "x": 474.6,
+          "y": 147,
+          "z": 25
+        }
+      ]
+    },
+    {
+      "id": "ch11",
+      "a": "h_c_vf",
+      "b": "h_c_af",
+      "type": "water_cold",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch12",
+      "a": "h_c_es",
+      "b": "h_c_es0",
+      "type": "sewer",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch13",
+      "a": "h_c_ext0",
+      "b": "h_c_ext",
+      "type": "water_cold",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch14",
+      "a": "h_a_hq",
+      "b": "h_a_vq",
+      "type": "water_hot",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch15",
+      "a": "h_a_hf",
+      "b": "h_a_vf",
+      "type": "water_cold",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch16",
+      "a": "h_a_vq",
+      "b": "h_a_top_q",
+      "type": "water_hot",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 157.6,
+          "y": 30,
+          "z": 288
+        },
+        {
+          "x": 156.4,
+          "y": 30,
+          "z": 304
+        }
+      ]
+    },
+    {
+      "id": "ch17",
+      "a": "h_a_vf",
+      "b": "h_a_top_f",
+      "type": "water_cold",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 157.6,
+          "y": 45,
+          "z": 288
+        },
+        {
+          "x": 156.4,
+          "y": 45,
+          "z": 304
+        }
+      ]
+    },
+    {
+      "id": "ch18",
+      "a": "h_m_top",
+      "b": "h_m_mlr",
+      "type": "water_cold",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 156.4,
+          "y": 70,
+          "z": 304
+        },
+        {
+          "x": 156.4,
+          "y": 70,
+          "z": 286
+        },
+        {
+          "x": 21.4,
+          "y": 88,
+          "z": 286
+        },
+        {
+          "x": 21.4,
+          "y": 88,
+          "z": 118
+        }
+      ]
+    },
+    {
+      "id": "ch19",
+      "a": "h_m_mlr",
+      "b": "h_m_tq",
+      "type": "water_cold",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch20",
+      "a": "h_l_top",
+      "b": "h_l_fv",
+      "type": "water_cold",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch21",
+      "a": "h_l_fv",
+      "b": "h_l_wc",
+      "type": "water_cold",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch22",
+      "a": "h_l_top",
+      "b": "h_l_af",
+      "type": "water_cold",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 41,
+          "y": 277.4,
+          "z": 253
+        },
+        {
+          "x": 24,
+          "y": 277.4,
+          "z": 236
+        },
+        {
+          "x": 24,
+          "y": 277.4,
+          "z": 3
+        },
+        {
+          "x": 21.4,
+          "y": 281,
+          "z": 3
+        },
+        {
+          "x": 21.4,
+          "y": 378,
+          "z": 3
+        }
+      ]
+    },
+    {
+      "id": "ch23",
+      "a": "h_l_es",
+      "b": "h_l_es0",
+      "type": "sewer",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch24",
+      "a": "h_s_top_q",
+      "b": "h_s_vq",
+      "type": "water_hot",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch25",
+      "a": "h_s_top_f",
+      "b": "h_s_vf",
+      "type": "water_cold",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch26",
+      "a": "h_s_vq",
+      "b": "h_s_aq",
+      "type": "water_hot",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 21.4,
+          "y": 403,
+          "z": 322
+        },
+        {
+          "x": 21.4,
+          "y": 384,
+          "z": 322
+        }
+      ]
+    },
+    {
+      "id": "ch27",
+      "a": "h_s_vf",
+      "b": "h_s_af",
+      "type": "water_cold",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 21.4,
+          "y": 353,
+          "z": 322
+        },
+        {
+          "x": 21.4,
+          "y": 366,
+          "z": 322
+        }
+      ]
+    },
+    {
+      "id": "ch28",
+      "a": "h_s_es",
+      "b": "h_s_es0",
+      "type": "sewer",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch29",
+      "a": "h_s_50t",
+      "b": "h_s_50b",
+      "type": "water_cold",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch30",
+      "a": "h_s_wct",
+      "b": "h_s_fv",
+      "type": "water_cold",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 21.4,
+          "y": 280,
+          "z": 479
+        },
+        {
+          "x": 21.4,
+          "y": 264,
+          "z": 453
+        }
+      ]
+    },
+    {
+      "id": "ch31",
+      "a": "h_s_fv",
+      "b": "h_s_wc",
+      "type": "water_cold",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch32",
+      "a": "h_s_sq0",
+      "b": "h_s_mix",
+      "type": "water_hot",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 21.4,
+          "y": 203,
+          "z": 413
+        }
+      ]
+    },
+    {
+      "id": "ch33",
+      "a": "h_s_sf0",
+      "b": "h_s_mix",
+      "type": "water_cold",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 21.4,
+          "y": 220,
+          "z": 413
+        }
+      ]
+    },
+    {
+      "id": "ch34",
+      "a": "h_s_mix",
+      "b": "h_s_ch",
+      "type": "water_hot",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch35",
+      "a": "h_t_top_q",
+      "b": "h_t_vq",
+      "type": "water_hot",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch36",
+      "a": "h_t_top_f",
+      "b": "h_t_vf",
+      "type": "water_cold",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch37",
+      "a": "h_t_vq",
+      "b": "h_t_aq",
+      "type": "water_hot",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 21.4,
+          "y": 811,
+          "z": 322
+        },
+        {
+          "x": 21.4,
+          "y": 795,
+          "z": 322
+        }
+      ]
+    },
+    {
+      "id": "ch38",
+      "a": "h_t_vf",
+      "b": "h_t_af",
+      "type": "water_cold",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 21.4,
+          "y": 773,
+          "z": 322
+        },
+        {
+          "x": 21.4,
+          "y": 779,
+          "z": 322
+        }
+      ]
+    },
+    {
+      "id": "ch39",
+      "a": "h_t_es",
+      "b": "h_t_es0",
+      "type": "sewer",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch40",
+      "a": "h_t_wct",
+      "b": "h_t_fv",
+      "type": "water_cold",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 21.4,
+          "y": 720,
+          "z": 505
+        },
+        {
+          "x": 21.4,
+          "y": 702,
+          "z": 464
+        }
+      ]
+    },
+    {
+      "id": "ch41",
+      "a": "h_t_fv",
+      "b": "h_t_wc",
+      "type": "water_cold",
+      "mode": "orthogonal",
+      "points": []
+    },
+    {
+      "id": "ch42",
+      "a": "h_t_sq0",
+      "b": "h_t_mix",
+      "type": "water_hot",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 21.4,
+          "y": 605,
+          "z": 413
+        }
+      ]
+    },
+    {
+      "id": "ch43",
+      "a": "h_t_sf0",
+      "b": "h_t_mix",
+      "type": "water_cold",
+      "mode": "custom",
+      "points": [
+        {
+          "x": 21.4,
+          "y": 625,
+          "z": 413
+        }
+      ]
+    },
+    {
+      "id": "ch44",
+      "a": "h_t_mix",
+      "b": "h_t_ch",
+      "type": "water_hot",
+      "mode": "orthogonal",
+      "points": []
     }
   ]
 }
