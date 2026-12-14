@@ -1,6 +1,6 @@
 # Unidade 05 · house model
 
-Generated 2026-12-11 12:13 from the interactive 3D model. Source drawings: floor plans (térreo, superior) and sections Corte AA / Corte BB at 1:50. Two-floor attached townhouse.
+Generated 2026-12-14 15:47 from the interactive 3D model. Source drawings: floor plans (térreo, superior) and sections Corte AA / Corte BB at 1:50. Two-floor attached townhouse.
 
 ## How to read this file
 
@@ -122,7 +122,7 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | gLh | Wall light h | Light point | 1 | Térreo | Churrasqueira (r3) | wall | g2 Party wall (right) | 596 | 200 | A | −x (left) | 475, 446 | 200 | yes | 1 |
 | gM | Spa motor (hidromassagem) | Other | 5 | Térreo | Churrasqueira (r3) | wall | g8 Churrasqueira / Estar | 437 | 30 | B | −y (toward back) | 457, 564 | 30 | yes | 1 |
 | gLa | Light a (Estar) | Light point | 1 | Térreo | Estar/Jantar (r5) | ceiling | — | — | — | — | down (ceiling) | 146, 726 | 290 | no | 6 |
-| gLj | Light j (Cozinha) | Light point | 1 | Térreo | Cozinha (r4) | ceiling | — | — | — | — | down (ceiling) | 373, 726 | 290 | no | 5 |
+| gLj | Light j (Cozinha) | Light point | 1 | Térreo | Cozinha (r4) | ceiling | — | — | — | — | down (ceiling) | 373, 726 | 290 | no | 4 |
 | gLk | Light k (Jantar) | Light point | 1 | Térreo | Estar/Jantar (r5) | ceiling | — | — | — | — | down (ceiling) | 94, 1037 | 290 | no | 3 |
 | gK1 | Outlet Cozinha (under window) | Outlet | 3 | Térreo | Cozinha (r4) | wall | g8 Churrasqueira / Estar | 293 | 100 | A | +y (toward street) | 313, 576 | 100 | yes | 1 |
 | gK2 | Outlet Cozinha 1 | Outlet | 3 | Térreo | Cozinha (r4) | wall | g2 Party wall (right) | 784 | 110 | A | −x (left) | 475, 634 | 110 | yes | 1 |
@@ -135,7 +135,7 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | gE2 | Outlet Estar 2 | Outlet | 4 | Térreo | Estar/Jantar (r5) | wall | g1 Party wall (left) | 998 | 30 | B | +x (right) | 21, 915 | 30 | yes | 1 |
 | gE3 | Outlet Jantar | Outlet | 4 | Térreo | Estar/Jantar (r5) | wall | g1 Party wall (left) | 1261 | 30 | B | +x (right) | 21, 1178 | 30 | yes | 1 |
 | gLe1 | Stair light e 1 | Light point | 1 | Térreo | Estar/Jantar (r5) | wall | g2 Party wall (right) | 1080 | 200 | A | −x (left) | 475, 930 | 200 | yes | 1 |
-| gS1 | Double outlet stair 1 | Outlet | 4 | Térreo | Estar/Jantar (r5) | wall | g2 Party wall (right) | 1216 | 30 | A | −x (left) | 475, 1066 | 30 | yes | 2 |
+| gS1 | Double outlet stair 1 | Outlet | 4 | Térreo | Estar/Jantar (r5) | wall | g2 Party wall (right) | 1216 | 30 | A | −x (left) | 475, 1066 | 30 | yes | 3 |
 | gLe2 | Stair light e 2 | Light point | 1 | Térreo | Estar/Jantar (r5) | wall | g2 Party wall (right) | 1246 | 200 | A | −x (left) | 475, 1096 | 200 | yes | 2 |
 | gS2 | Double outlet stair 2 | Outlet | 4 | Térreo | Estar/Jantar (r5) | wall | g2 Party wall (right) | 1289 | 30 | A | −x (left) | 475, 1139 | 30 | yes | 2 |
 | gLe3 | Stair light e 3 | Light point | 1 | Térreo | — | wall | g2 Party wall (right) | 1431 | 200 | A | −x (left) | 475, 1281 | 200 | yes | 2 |
@@ -301,7 +301,7 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 
 ## Conduits
 
-170 conduits, 493.80 m in total. Orthogonal routing runs on the wall face; otherwise it rises to 6 cm below the ceiling, runs straight through the ceiling/slab to the other box (ceiling boxes connect directly at that level) and drops to it. Straight routing is a direct line. Custom routing passes through the listed joints.
+170 conduits, 502.06 m in total. Orthogonal routing runs on the wall face; otherwise it rises to 6 cm below the ceiling, runs straight through the ceiling/slab to the other box (ceiling boxes connect directly at that level) and drops to it. Straight routing is a direct line. Custom routing passes through the listed joints.
 
 | ID | Type | From | To | Routing | Length (m) | Path points (x, y, abs. elevation) |
 |---|---|---|---|---|---|---|
@@ -430,7 +430,6 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | ca29 | Communication | aCentral Alarm central | aD4 Phone/data Suíte | orthogonal | 10.36 | (244, 780, 452) → (244, 780, 576) → (289, 1446, 576) → (289, 1446, 332) |
 | ca30 | Communication | aD4 Phone/data Suíte | aTV4 TV Suíte | orthogonal | 7.62 | (289, 1446, 332) → (289, 1446, 576) → (21, 1507, 576) → (21, 1507, 332) |
 | ca31 | Alarm | aJ0 Alarm junction (rises to central) | aCentral Alarm central | orthogonal | 4.19 | (249, 821, 284) → (244, 780, 576) → (244, 780, 452) |
-| cr6v05i | Power | bl403xe Sirene Garagem | gLj Light j (Cozinha) | custom | 15.02 | (135, 1684, 284) → (24, 1682, 284) → (21, 651, 284) → (373, 726, 284) |
 | ch1 | Hot water | h_k_top_q Riser hot (to roof) · Dorm. 2 | h_k_vq Kitchen valve hot | custom | 5.06 | (475, 631, 574) → (475, 624, 304) → (475, 618, 288) → (475, 618, 69) |
 | ch2 | Cold water | h_k_top_f Riser cold (to roof) · Dorm. 2 | h_k_vf Kitchen valve cold | custom | 5.06 | (475, 642, 574) → (475, 640, 304) → (475, 634, 288) → (475, 634, 69) |
 | ch3 | Hot water | h_k_vq Kitchen valve hot | h_k_aq Kitchen sink AQ | custom | 1.72 | (475, 618, 69) → (475, 618, 21) → (475, 701, 21) → (475, 701, 62) |
@@ -475,6 +474,7 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | ch42 | Hot water | h_t_sq0 Suíte shower hot (floor) | h_t_mix Suíte shower mixer | custom | 1.13 | (21, 605, 310) → (21, 605, 413) → (21, 615, 413) |
 | ch43 | Cold water | h_t_sf0 Suíte shower cold (floor) | h_t_mix Suíte shower mixer | custom | 1.13 | (21, 625, 310) → (21, 625, 413) → (21, 615, 413) |
 | ch44 | Hot water | h_t_mix Suíte shower mixer | h_t_ch Suíte shower head | orthogonal | 1.11 | (21, 615, 413) → (21, 615, 522) → (21, 613, 522) |
+| ccaugnm | Alarm | bl403xe Sirene Garagem | gS1 Double outlet stair 1 | custom | 23.28 | (135, 1684, 284) → (36, 1681, 284) → (84, 679, 284) → (322, 646, 284) → (350, 880, 284) → (359, 880, 180) → (359, 877, 284) → (457, 882, 284) → (467, 880, 60) → (467, 1068, 60) → (475, 1066, 30) |
 
 ## Not modelled
 
