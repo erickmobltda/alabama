@@ -23,7 +23,7 @@ Use another port with `PORT=9000 node server.js`.
 | File | What it is |
 |---|---|
 | `index.html` | The whole app: HTML, CSS and JavaScript. Contains no house data. |
-| `house.json` | The whole model, electrical layout included: floors, slabs, stair, rooms, walls with openings, junction boxes, conduits. Source of truth. |
+| `house.json` | The whole model, electrical layout and structure included: floors, slabs, stair, rooms, walls with openings, junction boxes, conduits. Source of truth. |
 | `house.md` | Generated brief for AI agents, rewritten on every save. Created on the first edit. |
 | `server.js` | Zero-dependency local server: serves the folder and saves `house.json` / `house.md`. |
 | `package.json` | Only provides `npm start`. |
@@ -57,6 +57,7 @@ The JSON is formatted with one property per line and coordinate pairs on one lin
 - Wall-height sliders per floor. Raising the ground floor lifts the whole upper floor.
 - "Wall cut" slider to lower all walls and look inside.
 - Approximate measurements are tinted amber.
+- **Structure** (checkbox, on by default): pillars, grade beams and footings in a muted red. Pillars show as a red band across the wall they sit in, from the footing to the roof slab. With X-ray on, the ground slab turns see-through so the foundation shows.
 - See past walls: Alt/Option-click a wall to make it see-through, Alt/Option+Shift-click to hide it, or use **See-through** / **Hide wall** in its inspector. **X-ray walls** (key X) makes every wall see-through. See-through walls let clicks pass, so you can select, drag and edit boxes, conduits and joints behind them. **Show all walls** restores everything. This is a view setting and is not saved to `house.json`.
 
 **Walls and openings**
@@ -131,6 +132,12 @@ boxes[]     {id, label, kind ("outlet"|"switch"|"light"|"ac"|"shower"|"panel"|"s
              mount "ceiling": floor, x, y}
 conduits[]  {id, a, b, type ("power"|"lighting"|"communication"|"alarm"|"water_cold"|"water_hot"|"sewer"),
              mode ("orthogonal"|"straight"|"custom"), points [{x, y, z}] (custom joints; z = elevation above the Térreo floor)}
+structure   {source, locked, notes[],
+             pillars[]  {id, section, x0, y0, x1, y1, bottom, top ("roof"|z), footing, note},
+             beams[]    {id, section, b, h, x1, y1, x2, y2, level (m, project datum), top (z), note},
+             footings[] {id, pillar, x0, y0, x1, y1, height, bottom, note},
+             joists[]   {id, label, x0, y0, x1, y1, dir ("x"|"y"), spacing, width, approx, note},
+             rooftop[]  {id, label, x0, y0, x1, y1, height, approx, note}}
 ```
 
 `offset` on an opening is the distance from the wall start to the opening centre; `along` on a box is the distance from the wall start. Slabs and the stair are only editable in `house.json`.
@@ -192,3 +199,20 @@ Read from twelve wall views titled "Casa 01 - esquerda" (one A4 sheet per wall: 
 - Pipes that leave a room through the ceiling or floor end at a "Pipe through slab" point. Risers that run through both floors are joined across the slab.
 - Assumptions to check: the upstairs chimney face is taken at y ≈ 36 so the back-bedroom risers line up with the churrasqueira below; the washing machine drop runs from the back-bedroom wall across under the slab to the left party wall; the jacuzzi feeds are drawn on the kitchen face of the churrasqueira wall, as on the view.
 - Not modelled: drain lines beyond the outlet (only a short drop to the floor), toilet drains, the gas line to the heater and the roof tank.
+
+## Structure (locked)
+
+From the builder's structural set (`Est01-04` "Forma do pavimento Baldrame", 1:50, and the beam details `Est02–04`), measured on the vector PDF: 15 pillars, 13 grade beams (vigas baldrame) and 14 footings (sapatas) of Unidade 05. Unidade 05 is the last unit from left to right; its party wall with Unidade 04 is at X = 1914 of 2400 cm on the sheet.
+
+- The builder's set only covers the foundation. There are no upper-floor or roof beam layouts and no pillar heights, so pillars are drawn from the footing to the roof slab.
+- Memorial: reinforced-concrete pillars and beams, hollow-brick infill walls, precast slab. Pillars and beams must not be cut, drilled or removed.
+- Grade beams are −0.50 / −0.55 m in the structural datum; −0.50 is placed at the unit subfloor. Footing depth comes from the unlabeled last column of the footing table (1.20 / 1.50 m).
+- P11, P17, P30, P52, their footings and beam VB136 sit on the party wall and are shared with Unidade 04.
+- P7: the plan says 10×40 and the table 10×35; per the structural plan it projects ~30 cm into the área de serviço, which the architectural plan does not show.
+- Roof slab over Dormitório 2 (`LJ-D2`): precast joists (vigotas) with ceramic lajotas. The direction, from the corridor wall to the external wall, was seen on site through the light-fixture opening. The ~42 cm spacing is an estimate.
+- Water tank housing (`CX-AGUA`): position and height estimated from a drone photo and the facade, with an error that can exceed 50 cm. Shown as a translucent volume on the roof.
+- In the editor, structure is locked: click an element to see its data; it cannot be moved or deleted. Edit `house.json` to change it.
+
+## Builder documents check (Dec 2026)
+
+All builder PDFs were compared with this model. The hydraulic views and the alarm/communication sheet are the same files used before; `Elétrica-2` is the same drawing, rotated. Re-measured on the vector architectural plans and corrected: the Churrasqueira/Estar sliding door (x 159–249), the entrance door (x 323–453), the glass beside the stair void (x 255), the social bathroom walls (y 172 and 431.5), the Dormitório 2 chamfer (≈25×25 cm) and the suite corner (bathroom wall to y 867, 15×15 chamfer, sliding suite door at y 882–967). Ceiling lights match the electrical plan within 5 cm, wall boxes within about 8 cm.
