@@ -27,6 +27,7 @@ Use another port with `PORT=9000 node server.js`.
 | `house.md` | Generated brief for AI agents, rewritten on every save. Created on the first edit. |
 | `server.js` | Zero-dependency local server: serves the folder and saves `house.json` / `house.md`. |
 | `package.json` | Only provides `npm start`. |
+| `render/` | Photo-style renders of the model for the Home Assistant floor plan. See [Home Assistant floor plan](#home-assistant-floor-plan). |
 
 ## Where the page saves
 
@@ -216,3 +217,36 @@ From the builder's structural set (`Est01-04` "Forma do pavimento Baldrame", 1:5
 ## Builder documents check (Dec 2026)
 
 All builder PDFs were compared with this model. The hydraulic views and the alarm/communication sheet are the same files used before; `Elétrica-2` is the same drawing, rotated. Re-measured on the vector architectural plans and corrected: the Churrasqueira/Estar sliding door (x 159–249), the entrance door (x 323–453), the glass beside the stair void (x 255), the social bathroom walls (y 172 and 431.5), the Dormitório 2 chamfer (≈25×25 cm) and the suite corner (bathroom wall to y 867, 15×15 chamfer, sliding suite door at y 882–967). Ceiling lights match the electrical plan within 5 cm, wall boxes within about 8 cm.
+
+## Home Assistant floor plan
+
+`render/` turns `house.json` into the interactive floor plan on the Home Assistant dashboard **Casa** (`/casa-3d`): a cutaway of both floors at dusk, where each light, AC and the TV lights up on the picture when it is on, and tapping its icon toggles it (hold for details).
+
+| File | What it is |
+|---|---|
+| `render/elements.json` | What the plan shows: each light/AC/TV, its Home Assistant entity, fixture type and position (cm, model coordinates). Positions marked *guess* in `note` were not on the drawings. |
+| `render/fetch_assets.py` | Downloads the CC0 [Poly Haven](https://polyhaven.com) textures, dusk sky and models into `render/assets/` (gitignored). |
+| `render/scene.py` | Blender script: builds the house (walls with openings, floors, slabs, stair, furniture, lamps) and renders each floor with every light off (`base`) and once per element with only that element on. |
+| `render/compose.py` | Stacks the floors, crops each element's render to the area it lights, and writes the dashboard config. |
+| `render/deploy.py` | Copies the images to `/config/www/floorplan` and saves the dashboard. |
+
+```bash
+brew install --cask blender                                              # once
+python3 render/fetch_assets.py                                           # once
+blender -b -P render/scene.py -- --preview                               # quick 1000 px check (~2 min)
+blender -b -P render/scene.py                                            # final 2400 px (~30-40 min on an M5)
+uv run --with pillow python render/compose.py
+source ~/.zshrc && uv run --with websockets python render/deploy.py      # needs HA_URL, HA_TOKEN and `ssh ha`
+```
+
+`--floors 0` and `--only base,kitchen_ceiling` re-render just part of it; `compose.py` reuses the other images.
+
+How it looks real:
+- **Cycles** path tracing on the GPU (Metal), denoised, AgX colour management.
+- Walls are **cut at 1.60 m** (the party wall facing the camera at 0.30 m). Everything above the cut, the ceilings and the upper floor are **invisible to the camera but still there for the light**, so each lamp lights only its own room, as in the real house.
+- A soft blue-hour light from above ignores those hidden ceilings (light linking), so the house reads even with every lamp off.
+- Overlays are blended with `mix-blend-mode: lighten`, so any combination of lights on looks right.
+- Wall-mounted items above the cut (AC units, sconces on the near wall) are hidden. Their light still shows.
+
+To change a fixture, edit `render/elements.json` and run again from `scene.py` (with `--only <id>` for just that one). Furniture positions are in `build_furniture()` in `scene.py`.
+
