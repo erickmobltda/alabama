@@ -1,6 +1,6 @@
 # Unidade 05 · house model
 
-Generated 2026-12-14 15:47 from the interactive 3D model. Source drawings: floor plans (térreo, superior) and sections Corte AA / Corte BB at 1:50. Two-floor attached townhouse.
+Generated 2026-12-16 13:49 from the interactive 3D model. Source drawings: floor plans (térreo, superior) and sections Corte AA / Corte BB at 1:50. Two-floor attached townhouse.
 
 ## How to read this file
 
@@ -57,13 +57,13 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | g5 | A.Serviço / Lavabo | 20, 271 | 164, 271 | 144 | 10 | 290 | masonry | no | yes | — |
 | g6 | Lavabo side | 150, 276 | 150, 436 | 160 | 10 | 290 | masonry | no | no | door 70×210 @115 (approx) |
 | g7 | Lavabo back | 20, 436 | 155, 436 | 135 | 10 | 290 | masonry | no | no | window 100×50/170 @58 |
-| g8 | Churrasqueira / Estar | 20, 570 | 476, 570 | 456 | 10 | 290 | masonry | no | no | door 90×210 @100 (approx); window 130×100/110 @315 |
+| g8 | Churrasqueira / Estar | 20, 570 | 476, 570 | 456 | 10 | 290 | masonry | no | no | door 90×210 @184; window 130×100/110 @315 |
 | g9 | Churrasqueira (grill) | 416, 41 | 476, 41 | 60 | 82 | 220 | masonry | no | yes | — |
 | g10 | Cozinha / Estar | 268, 880 | 476, 880 | 208 | 10 | 290 | masonry | no | no | — |
 | g11 | Garagem / Estar | 20, 1200 | 242, 1200 | 222 | 10 | 290 | masonry | no | no | window 150×120/90 @105 |
 | g12 | Garagem chamfer | 242, 1200 | 295, 1253 | 75 | 10 | 290 | masonry | no | no | — |
 | g13 | Garagem side | 295, 1253 | 295, 1695 | 442 | 10 | 290 | masonry | no | no | door 142×210 @311 (approx) |
-| g14 | Entrance | 300, 1488 | 476, 1488 | 176 | 10 | 290 | masonry | yes | no | door 130×250 @106 |
+| g14 | Entrance | 300, 1488 | 476, 1488 | 176 | 10 | 290 | masonry | yes | no | door 130×250 @88 |
 | wyioquh | Wall 41 | 25, 1690 | 285, 1690 | 260 | 10 | 290 | masonry | yes | no | door 600×280 @0 |
 
 ### Superior
@@ -73,21 +73,21 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | u1 | Party wall (left) | 10, 0 | 10, 1695 | 1695 | 20 | 280 | masonry | yes | no | — |
 | u2 | Party wall (right) | 486, -150 | 486, 1695 | 1845 | 20 | 280 | masonry | yes | no | — |
 | u3 | Dormitório back | 150, 5 | 476, 5 | 326 | 10 | 280 | masonry | yes | no | window 150×120/90 @165 |
-| u4 | BWC / Dormitório | 150, 0 | 150, 428 | 428 | 10 | 280 | masonry | no | no | door 70×210 @383 (approx) |
-| u5 | BWC window wall | 20, 165 | 150, 165 | 130 | 10 | 280 | masonry | no | yes | window 100×50/160 @63 |
-| u6 | BWC / Vazio | 20, 423 | 150, 423 | 130 | 10 | 280 | masonry | no | yes | — |
+| u4 | BWC / Dormitório | 150, 0 | 150, 437 | 437 | 10 | 280 | masonry | no | no | door 70×210 @386 |
+| u5 | BWC window wall | 20, 172 | 150, 172 | 130 | 10 | 280 | masonry | no | no | window 100×50/160 @63 |
+| u6 | BWC / Vazio | 20, 432 | 150, 432 | 130 | 10 | 280 | masonry | no | no | — |
 | u7 | Dormitório front | 155, 320 | 476, 320 | 321 | 10 | 280 | masonry | no | no | door 80×210 @42 (approx) |
-| u8 | Vazio glass (circulation) | 240, 325 | 240, 565 | 240 | 10 | 280 | glass | no | yes | — |
-| u9 | Vazio glass (light well) | 150, 428 | 150, 565 | 137 | 10 | 280 | glass | no | yes | — |
+| u8 | Vazio glass (circulation) | 255, 327 | 255, 567 | 240 | 10 | 280 | glass | no | no | — |
+| u9 | Vazio glass (light well) | 150, 437 | 150, 565 | 128 | 10 | 280 | glass | no | no | — |
 | u10 | BWC 2 back | 20, 570 | 150, 570 | 130 | 10 | 280 | masonry | no | no | window 100×50/160 @63 |
 | u11 | Dormitório 2 back | 240, 570 | 476, 570 | 236 | 10 | 280 | masonry | no | no | window 130×120/90 @155 |
-| u12 | BWC 2 side | 150, 570 | 150, 830 | 260 | 10 | 280 | masonry | no | no | — |
-| u13 | Dormitório 2 side | 250, 575 | 250, 831 | 256 | 10 | 280 | masonry | no | no | door 80×210 @45 (approx) |
-| u14 | Dormitório 2 chamfer | 250, 831 | 294, 880 | 66 | 10 | 280 | masonry | no | no | — |
-| u15 | Dormitório 2 front | 294, 880 | 476, 880 | 182 | 10 | 280 | masonry | no | no | — |
+| u12 | BWC 2 side | 150, 570 | 150, 867 | 297 | 10 | 280 | masonry | no | no | — |
+| u13 | Dormitório 2 side | 250, 575 | 250, 856 | 281 | 10 | 280 | masonry | no | no | door 80×210 @52 |
+| u14 | Dormitório 2 chamfer | 250, 856 | 275, 881 | 35 | 10 | 280 | masonry | no | no | — |
+| u15 | Dormitório 2 front | 275, 881 | 476, 881 | 201 | 10 | 280 | masonry | no | no | — |
 | u16 | BWC 2 / Suíte | 20, 830 | 150, 830 | 130 | 10 | 280 | masonry | no | no | door 70×210 @85 |
-| u17 | Suíte chamfer (BWC) | 150, 830 | 165, 845 | 21 | 10 | 280 | masonry | no | yes | — |
-| u18 | Suíte side (circulation) | 165, 845 | 165, 1195 | 350 | 10 | 280 | masonry | no | yes | door 80×210 @65 (approx) |
+| u17 | Suíte chamfer (BWC) | 150, 867 | 165, 882 | 21 | 10 | 280 | masonry | no | no | — |
+| u18 | Suíte side (circulation) | 165, 882 | 165, 1195 | 313 | 10 | 280 | masonry | no | no | door 80×210 @44 |
 | u19 | Suíte step | 165, 1195 | 245, 1195 | 80 | 10 | 280 | masonry | no | yes | — |
 | u20 | Suíte chamfer (vazio) | 245, 1195 | 295, 1245 | 71 | 10 | 280 | masonry | no | yes | — |
 | u21 | Suíte side (vazio) | 295, 1245 | 295, 1570 | 325 | 10 | 280 | masonry | no | no | — |
@@ -99,7 +99,7 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 
 ## Junction boxes
 
-195 boxes: 173 on walls, 22 on ceilings. Boxes are 12 × 12 cm squares (panels and the alarm central 30 × 45). Ceiling boxes sit on the underside of the slab or roof above their floor.
+189 boxes: 167 on walls, 22 on ceilings. Boxes are 12 × 12 cm squares (panels and the alarm central 30 × 45). Ceiling boxes sit on the underside of the slab or roof above their floor.
 
 | ID | Label | Type | Circuit | Floor | Room | Mount | Wall | Along | z | Face | Faces | Plan x, y | Abs. elevation | Approx | Conduits |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -156,10 +156,10 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | uLmir1 | Wall light (BWC mirror) | Light point | 8 | Superior | BWC (r8) | wall | u1 Party wall (left) | 372 | 200 | B | +x (right) | 21, 372 | 502 | yes | 2 |
 | uO4 | Outlet BWC | Outlet | 10 | Superior | BWC (r8) | wall | u1 Party wall (left) | 407 | 220 | B | +x (right) | 21, 407 | 522 | yes | 1 |
 | uLw1 | Light w 1 (Circ.) | Light point | 8 | Superior | Circ. (r10) | ceiling | — | — | — | — | down (ceiling) | 204, 595 | 582 | no | 5 |
-| uSw | Switch w (3-way) | Switch | 8 | Superior | Circ. (r10) | wall | u8 Vazio glass (circulation) | 232 | 110 | A | −x (left) | 234, 557 | 412 | yes | 1 |
+| uSw | Switch w (3-way) | Switch | 8 | Superior | Circ. (r10) | wall | u13 Dormitório 2 side | 6 | 110 | A | −x (left) | 244, 581 | 412 | yes | 1 |
 | uLw2 | Light w 2 (stair top) | Light point | 8 | Superior | Circ. (r10) | ceiling | — | — | — | — | down (ceiling) | 226, 933 | 582 | no | 7 |
-| uSeuv | Switch e/u/v | Switch | 1/8 | Superior | Dormitório (r11) | wall | u14 Dormitório 2 chamfer | 25 | 110 | A | −x (left) | 262, 854 | 412 | yes | 2 |
-| uSw2 | Switch w (3-way, stair) | Switch | 8 | Superior | Dormitório (r11) | wall | u14 Dormitório 2 chamfer | 45 | 110 | A | −x (left) | 275, 869 | 412 | yes | 1 |
+| uSeuv | Switch e/u/v | Switch | 1/8 | Superior | Dormitório (r11) | wall | u14 Dormitório 2 chamfer | 8 | 110 | A | +y (toward street) | 251, 866 | 412 | yes | 2 |
+| uSw2 | Switch w (3-way, stair) | Switch | 8 | Superior | Dormitório (r11) | wall | u14 Dormitório 2 chamfer | 26 | 110 | A | +y (toward street) | 264, 879 | 412 | yes | 1 |
 | uQD2 | QD2 | Panel (QD) | QD2 | Superior | Circ. (r10) | wall | u13 Dormitório 2 side | 242 | 150 | A | −x (left) | 244, 817 | 452 | yes | 4 |
 | uLn | Light n (BWC suíte) | Light point | 8 | Superior | BWC (r9) | ceiling | — | — | — | — | down (ceiling) | 82, 696 | 582 | no | 5 |
 | uSh | Shower | Shower | 11 | Superior | BWC (r9) | wall | u1 Party wall (left) | 600 | 220 | B | +x (right) | 21, 600 | 522 | yes | 1 |
@@ -171,13 +171,13 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | uO6 | Outlet Dormitório 2 (door) | Outlet | 10 | Superior | Dormitório (r11) | wall | u13 Dormitório 2 side | 125 | 30 | B | +x (right) | 256, 700 | 332 | yes | 2 |
 | uO7 | Outlet Circ. | Outlet | 10 | Superior | Circ. (r10) | wall | u13 Dormitório 2 side | 125 | 30 | A | −x (left) | 244, 700 | 332 | yes | 1 |
 | uO8 | Outlet Dormitório 2 right | Outlet | 10 | Superior | Dormitório (r11) | wall | u2 Party wall (right) | 774 | 30 | A | −x (left) | 475, 624 | 332 | yes | 1 |
-| uO9 | Outlet Dormitório 2 front | Outlet | 10 | Superior | Dormitório (r11) | wall | u15 Dormitório 2 front | 121 | 30 | B | −y (toward back) | 415, 874 | 332 | yes | 2 |
-| uSr2 | Switch r (3-way) | Switch | 8 | Superior | Dormitório (r11) | wall | u15 Dormitório 2 front | 158 | 110 | B | −y (toward back) | 452, 874 | 412 | yes | 1 |
+| uO9 | Outlet Dormitório 2 front | Outlet | 10 | Superior | Dormitório (r11) | wall | u15 Dormitório 2 front | 140 | 30 | B | −y (toward back) | 415, 875 | 332 | yes | 2 |
+| uSr2 | Switch r (3-way) | Switch | 8 | Superior | Dormitório (r11) | wall | u15 Dormitório 2 front | 177 | 110 | B | −y (toward back) | 452, 875 | 412 | yes | 1 |
 | uLp | Light p (Suíte) | Light point | 8 | Superior | Suíte Casal (r12) | ceiling | — | — | — | — | down (ceiling) | 121, 1021 | 582 | no | 4 |
 | uLo | Light o (Suíte) | Light point | 8 | Superior | Suíte Casal (r12) | ceiling | — | — | — | — | down (ceiling) | 155, 1386 | 582 | no | 6 |
-| uSpo | Switch p + o (3-way) | Switch | 8 | Superior | Circ. (r10) | wall | u18 Suíte side (circulation) | 112 | 110 | A | −x (left) | 159, 957 | 412 | yes | 1 |
+| uSpo | Switch p + o (3-way) | Switch | 8 | Superior | Circ. (r10) | wall | u17 Suíte chamfer (BWC) | 13 | 110 | A | +y (toward street) | 155, 881 | 412 | yes | 1 |
 | uO10 | Outlet Suíte 1 | Outlet | 9 | Superior | Suíte Casal (r12) | wall | u1 Party wall (left) | 1013 | 30 | B | +x (right) | 21, 1013 | 332 | yes | 1 |
-| uO11 | Outlet Suíte 2 | Outlet | 9 | Superior | Suíte Casal (r12) | wall | u18 Suíte side (circulation) | 270 | 30 | A | −x (left) | 159, 1115 | 332 | yes | 1 |
+| uO11 | Outlet Suíte 2 | Outlet | 9 | Superior | Suíte Casal (r12) | wall | u18 Suíte side (circulation) | 233 | 30 | A | −x (left) | 159, 1115 | 332 | yes | 1 |
 | uO12 | Outlet Suíte 3 | Outlet | 9 | Superior | Vazio (r16) | wall | u19 Suíte step | 32 | 30 | A | +y (toward street) | 197, 1201 | 332 | yes | 2 |
 | uO13 | Outlet Suíte 4 | Outlet | 9 | Superior | Vazio (r16) | wall | u20 Suíte chamfer (vazio) | 42 | 30 | A | +y (toward street) | 270, 1229 | 332 | yes | 1 |
 | uO14 | Outlet Suíte 5 | Outlet | 9 | Superior | Suíte Casal (r12) | wall | u1 Party wall (left) | 1298 | 30 | B | +x (right) | 21, 1298 | 332 | yes | 1 |
@@ -190,13 +190,7 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | uSq | Switch q | Switch | 8 | Superior | Suíte Casal (r12) | wall | u22 Suíte / Sacada | 40 | 110 | B | −y (toward back) | 60, 1564 | 412 | yes | 1 |
 | uLq1 | Light q 1 (Sacada) | Light point | 8 | Superior | Sacada (r13) | ceiling | — | — | — | — | down (ceiling) | 81, 1636 | 582 | no | 2 |
 | uLq2 | Light q 2 (Sacada) | Light point | 8 | Superior | Sacada (r13) | ceiling | — | — | — | — | down (ceiling) | 241, 1636 | 582 | no | 2 |
-| b0yzsqn | Box 88 | Outlet | — | Térreo | Churrasqueira (r3) | wall | g8 Churrasqueira / Estar | 212 | 122 | B | −y (toward back) | 232, 564 | 122 | no | 0 |
-| bak1g7n | Box 89 | Outlet | — | Térreo | Churrasqueira (r3) | wall | g8 Churrasqueira / Estar | 212 | 122 | B | −y (toward back) | 232, 564 | 122 | no | 0 |
-| by4pa3s | Box 90 | Outlet | — | Térreo | Churrasqueira (r3) | wall | g8 Churrasqueira / Estar | 212 | 122 | B | −y (toward back) | 232, 564 | 122 | no | 0 |
-| bug5pk0 | Box 91 | Outlet | — | Térreo | Churrasqueira (r3) | wall | g8 Churrasqueira / Estar | 212 | 122 | B | −y (toward back) | 232, 564 | 122 | no | 0 |
-| bny7whz | Box 92 | Outlet | — | Térreo | Churrasqueira (r3) | wall | g8 Churrasqueira / Estar | 212 | 122 | B | −y (toward back) | 232, 564 | 122 | no | 0 |
-| b9yyvga | Box 93 | Outlet | — | Térreo | Churrasqueira (r3) | wall | g8 Churrasqueira / Estar | 212 | 122 | B | −y (toward back) | 232, 564 | 122 | no | 0 |
-| by3a9gz | Box 94 | Outlet | — | Térreo | Churrasqueira (r3) | wall | g8 Churrasqueira / Estar | 212 | 122 | B | −y (toward back) | 232, 564 | 122 | no | 0 |
+| b0yzsqn | Box 88 | Outlet | — | Térreo | Churrasqueira (r3) | wall | g8 Churrasqueira / Estar | 239 | 122 | B | −y (toward back) | 259, 564 | 122 | no | 0 |
 | binmxjl | Box 95 | Outlet | — | Térreo | Cozinha (r4) | wall | g10 Cozinha / Estar | 113 | 75 | B | −y (toward back) | 381, 874 | 75 | no | 1 |
 | bhl7tz3 | Box 96 | Outlet | — | Térreo | Cozinha (r4) | wall | g10 Cozinha / Estar | 113 | 75 | B | −y (toward back) | 381, 874 | 75 | no | 0 |
 | aJ0 | Alarm junction (rises to central) | Junction box | — | Térreo | Estar/Jantar (r5) | ceiling | — | — | — | — | down (ceiling) | 249, 821 | 290 | yes | 9 |
@@ -215,16 +209,16 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | aCam2 | Camera (entrance) | Camera | — | Térreo | — | wall | g2 Party wall (right) | 1655 | 220 | A | −x (left) | 475, 1505 | 220 | no | 1 |
 | aCentral | Alarm central | Alarm central | — | Superior | Circ. (r10) | wall | u13 Dormitório 2 side | 205 | 150 | A | −x (left) | 244, 780 | 452 | yes | 7 |
 | aS8 | Sensor Dormitório window | Alarm sensor (door/window) | — | Superior | Dormitório (r7) | wall | u3 Dormitório back | 164 | 220 | A | +y (toward street) | 314, 11 | 522 | yes | 1 |
-| aS9 | Sensor BWC window | Alarm sensor (door/window) | — | Superior | BWC (r8) | wall | u5 BWC window wall | 13 | 220 | A | +y (toward street) | 33, 171 | 522 | yes | 2 |
+| aS9 | Sensor BWC window | Alarm sensor (door/window) | — | Superior | BWC (r8) | wall | u5 BWC window wall | 13 | 220 | A | +y (toward street) | 33, 178 | 522 | yes | 2 |
 | aS10 | Sensor BWC door | Alarm sensor (door/window) | — | Superior | Circ. (r10) | wall | u4 BWC / Dormitório | 348 | 220 | B | +x (right) | 156, 348 | 522 | yes | 2 |
-| aS11 | Sensor light well (circulation) | Alarm sensor (door/window) | — | Superior | Circ. (r10) | wall | u8 Vazio glass (circulation) | 118 | 220 | A | −x (left) | 234, 443 | 522 | yes | 1 |
-| aS12 | Sensor light well (BWC side) | Alarm sensor (door/window) | — | Superior | Circ. (r10) | wall | u9 Vazio glass (light well) | 70 | 220 | B | +x (right) | 156, 498 | 522 | yes | 3 |
+| aS11 | Sensor light well (circulation) | Alarm sensor (door/window) | — | Superior | Vazio (r14) | wall | u8 Vazio glass (circulation) | 127 | 220 | A | −x (left) | 249, 454 | 522 | yes | 1 |
+| aS12 | Sensor light well (BWC side) | Alarm sensor (door/window) | — | Superior | Circ. (r10) | wall | u9 Vazio glass (light well) | 70 | 220 | B | +x (right) | 156, 507 | 522 | yes | 3 |
 | aS13 | Sensor BWC suíte window | Alarm sensor (door/window) | — | Superior | BWC (r9) | wall | u10 BWC 2 back | 120 | 220 | A | +y (toward street) | 140, 576 | 522 | yes | 3 |
 | aS14 | Sensor Dormitório 2 window | Alarm sensor (door/window) | — | Superior | Dormitório (r11) | wall | u11 Dormitório 2 back | 158 | 220 | A | +y (toward street) | 398, 576 | 522 | yes | 1 |
 | aS15 | Sensor Sacada door | Alarm sensor (door/window) | — | Superior | Suíte Casal (r12) | wall | u22 Suíte / Sacada | 235 | 220 | B | −y (toward back) | 255, 1564 | 522 | yes | 1 |
 | aTV1 | TV Dormitório | TV outlet | — | Superior | Dormitório (r7) | wall | u3 Dormitório back | 257 | 30 | A | +y (toward street) | 407, 11 | 332 | yes | 1 |
 | aD1 | Phone/data Dormitório | Phone/data outlet | — | Superior | Dormitório (r7) | wall | u2 Party wall (right) | 452 | 30 | A | −x (left) | 475, 302 | 332 | yes | 2 |
-| aTV2 | TV Dormitório 2 | TV outlet | — | Superior | Dormitório (r11) | wall | u15 Dormitório 2 front | 104 | 30 | B | −y (toward back) | 398, 874 | 332 | yes | 2 |
+| aTV2 | TV Dormitório 2 | TV outlet | — | Superior | Dormitório (r11) | wall | u15 Dormitório 2 front | 123 | 30 | B | −y (toward back) | 398, 875 | 332 | yes | 2 |
 | aD2 | Phone/data Dormitório 2 | Phone/data outlet | — | Superior | Dormitório (r11) | wall | u2 Party wall (right) | 756 | 30 | A | −x (left) | 475, 606 | 332 | yes | 1 |
 | aTV3 | TV stair wall | TV outlet | — | Superior | Vazio (r16) | wall | u2 Party wall (right) | 1237 | 30 | A | −x (left) | 475, 1087 | 332 | yes | 2 |
 | aD3 | Phone/data stair wall | Phone/data outlet | — | Superior | Vazio (r16) | wall | u2 Party wall (right) | 1274 | 30 | A | −x (left) | 475, 1124 | 332 | yes | 1 |
@@ -301,7 +295,7 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 
 ## Conduits
 
-170 conduits, 502.06 m in total. Orthogonal routing runs on the wall face; otherwise it rises to 6 cm below the ceiling, runs straight through the ceiling/slab to the other box (ceiling boxes connect directly at that level) and drops to it. Straight routing is a direct line. Custom routing passes through the listed joints.
+170 conduits, 502.12 m in total. Orthogonal routing runs on the wall face; otherwise it rises to 6 cm below the ceiling, runs straight through the ceiling/slab to the other box (ceiling boxes connect directly at that level) and drops to it. Straight routing is a direct line. Custom routing passes through the listed joints.
 
 | ID | Type | From | To | Routing | Length (m) | Path points (x, y, abs. elevation) |
 |---|---|---|---|---|---|---|
@@ -358,7 +352,7 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | c51 | Lighting | uLm Light m (BWC) | uSmw Switch m + w (3-way) | orthogonal | 2.48 | (82, 300, 576) → (156, 340, 576) → (156, 340, 412) |
 | c52 | Lighting | uLm Light m (BWC) | uLmir1 Wall light (BWC mirror) | orthogonal | 1.68 | (82, 300, 576) → (21, 372, 576) → (21, 372, 502) |
 | c53 | Power | uLmir1 Wall light (BWC mirror) | uO4 Outlet BWC | orthogonal | 0.55 | (21, 372, 502) → (21, 372, 522) → (21, 407, 522) |
-| c54 | Lighting | uLw1 Light w 1 (Circ.) | uSw Switch w (3-way) | orthogonal | 2.12 | (204, 595, 576) → (234, 557, 576) → (234, 557, 412) |
+| c54 | Lighting | uLw1 Light w 1 (Circ.) | uSw Switch w (3-way) | orthogonal | 2.06 | (204, 595, 576) → (244, 581, 576) → (244, 581, 412) |
 | c55 | Lighting | uLw1 Light w 1 (Circ.) | uLn Light n (BWC suíte) | orthogonal | 1.58 | (204, 595, 576) → (82, 696, 576) |
 | c56 | Lighting | uLw1 Light w 1 (Circ.) | uLr Light r (Dormitório 2) | orthogonal | 2.07 | (204, 595, 576) → (366, 724, 576) |
 | c57 | Lighting | uLw1 Light w 1 (Circ.) | uLw2 Light w 2 (stair top) | orthogonal | 3.39 | (204, 595, 576) → (226, 933, 576) |
@@ -373,12 +367,12 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | c66 | Power | uSr1 Switch r (3-way, door) | uO6 Outlet Dormitório 2 (door) | orthogonal | 1.07 | (256, 673, 412) → (256, 673, 332) → (256, 700, 332) |
 | c67 | Power | uO6 Outlet Dormitório 2 (door) | uO7 Outlet Circ. | orthogonal | 5.01 | (256, 700, 332) → (256, 700, 576) → (244, 700, 576) → (244, 700, 332) |
 | c68 | Power | uLr Light r (Dormitório 2) | uO8 Outlet Dormitório 2 right | orthogonal | 3.92 | (366, 724, 576) → (475, 624, 576) → (475, 624, 332) |
-| c69 | Power | uLr Light r (Dormitório 2) | uO9 Outlet Dormitório 2 front | orthogonal | 4.01 | (366, 724, 576) → (415, 874, 576) → (415, 874, 332) |
-| c70 | Power | uO9 Outlet Dormitório 2 front | uSr2 Switch r (3-way) | orthogonal | 1.17 | (415, 874, 332) → (415, 874, 412) → (452, 874, 412) |
+| c69 | Power | uLr Light r (Dormitório 2) | uO9 Outlet Dormitório 2 front | orthogonal | 4.02 | (366, 724, 576) → (415, 875, 576) → (415, 875, 332) |
+| c70 | Power | uO9 Outlet Dormitório 2 front | uSr2 Switch r (3-way) | orthogonal | 1.17 | (415, 875, 332) → (415, 875, 412) → (452, 875, 412) |
 | c71 | Lighting | uLr Light r (Dormitório 2) | uLw2 Light w 2 (stair top) | orthogonal | 2.52 | (366, 724, 576) → (226, 933, 576) |
-| c72 | Lighting | uLw2 Light w 2 (stair top) | uSeuv Switch e/u/v | orthogonal | 2.51 | (226, 933, 576) → (262, 854, 576) → (262, 854, 412) |
-| c73 | Lighting | uSeuv Switch e/u/v | uSw2 Switch w (3-way, stair) | orthogonal | 0.20 | (262, 854, 412) → (275, 869, 412) |
-| c74 | Lighting | uLw2 Light w 2 (stair top) | uSpo Switch p + o (3-way) | orthogonal | 2.36 | (226, 933, 576) → (159, 957, 576) → (159, 957, 412) |
+| c72 | Lighting | uLw2 Light w 2 (stair top) | uSeuv Switch e/u/v | orthogonal | 2.35 | (226, 933, 576) → (251, 866, 576) → (251, 866, 412) |
+| c73 | Lighting | uSeuv Switch e/u/v | uSw2 Switch w (3-way, stair) | orthogonal | 0.18 | (251, 866, 412) → (264, 879, 412) |
+| c74 | Lighting | uLw2 Light w 2 (stair top) | uSpo Switch p + o (3-way) | orthogonal | 2.52 | (226, 933, 576) → (155, 881, 576) → (155, 881, 412) |
 | c75 | Lighting | uLw2 Light w 2 (stair top) | uLp Light p (Suíte) | orthogonal | 1.37 | (226, 933, 576) → (121, 1021, 576) |
 | c76 | Lighting | uLw2 Light w 2 (stair top) | uLv1 Light v 1 (void) | orthogonal | 1.22 | (226, 933, 576) → (247, 1053, 576) |
 | c77 | Lighting | uLv1 Light v 1 (void) | uLv2 Light v 2 (void) | orthogonal | 1.07 | (247, 1053, 576) → (307, 1141, 576) |
@@ -413,18 +407,18 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | ca12 | Alarm | aS6 Sensor Garagem window | aS7 Sensor entrance door | orthogonal | 4.39 | (124, 1194, 220) → (124, 1194, 284) → (324, 1482, 284) → (324, 1482, 260) |
 | ca13 | Alarm | aJ0 Alarm junction (rises to central) | aKey Alarm keypad | orthogonal | 7.66 | (249, 821, 284) → (301, 1451, 284) → (301, 1451, 150) |
 | ca14 | Communication | aJ0 Alarm junction (rises to central) | aCam2 Camera (entrance) | orthogonal | 7.84 | (249, 821, 284) → (475, 1505, 284) → (475, 1505, 220) |
-| ca15 | Alarm | aS8 Sensor Dormitório window | aS9 Sensor BWC window | orthogonal | 4.31 | (314, 11, 522) → (314, 11, 576) → (33, 171, 576) → (33, 171, 522) |
-| ca16 | Alarm | aS9 Sensor BWC window | aS10 Sensor BWC door | orthogonal | 3.23 | (33, 171, 522) → (33, 171, 576) → (156, 348, 576) → (156, 348, 522) |
-| ca17 | Alarm | aS10 Sensor BWC door | aS12 Sensor light well (BWC side) | orthogonal | 2.58 | (156, 348, 522) → (156, 348, 576) → (156, 498, 576) → (156, 498, 522) |
-| ca18 | Alarm | aS12 Sensor light well (BWC side) | aS13 Sensor BWC suíte window | orthogonal | 1.88 | (156, 498, 522) → (156, 498, 576) → (140, 576, 576) → (140, 576, 522) |
+| ca15 | Alarm | aS8 Sensor Dormitório window | aS9 Sensor BWC window | orthogonal | 4.35 | (314, 11, 522) → (314, 11, 576) → (33, 178, 576) → (33, 178, 522) |
+| ca16 | Alarm | aS9 Sensor BWC window | aS10 Sensor BWC door | orthogonal | 3.18 | (33, 178, 522) → (33, 178, 576) → (156, 348, 576) → (156, 348, 522) |
+| ca17 | Alarm | aS10 Sensor BWC door | aS12 Sensor light well (BWC side) | orthogonal | 2.67 | (156, 348, 522) → (156, 348, 576) → (156, 507, 576) → (156, 507, 522) |
+| ca18 | Alarm | aS12 Sensor light well (BWC side) | aS13 Sensor BWC suíte window | orthogonal | 1.79 | (156, 507, 522) → (156, 507, 576) → (140, 576, 576) → (140, 576, 522) |
 | ca19 | Alarm | aS13 Sensor BWC suíte window | aCentral Alarm central | orthogonal | 4.06 | (140, 576, 522) → (140, 576, 576) → (244, 780, 576) → (244, 780, 452) |
-| ca20 | Alarm | aS11 Sensor light well (circulation) | aS12 Sensor light well (BWC side) | orthogonal | 2.03 | (234, 443, 522) → (234, 443, 576) → (156, 498, 576) → (156, 498, 522) |
+| ca20 | Alarm | aS11 Sensor light well (circulation) | aS12 Sensor light well (BWC side) | orthogonal | 2.14 | (249, 454, 522) → (249, 454, 576) → (156, 507, 576) → (156, 507, 522) |
 | ca21 | Alarm | aS13 Sensor BWC suíte window | aS14 Sensor Dormitório 2 window | orthogonal | 3.66 | (140, 576, 522) → (140, 576, 576) → (398, 576, 576) → (398, 576, 522) |
 | ca22 | Alarm | aCentral Alarm central | aS15 Sensor Sacada door | orthogonal | 9.62 | (244, 780, 452) → (244, 780, 576) → (255, 1564, 576) → (255, 1564, 522) |
 | ca23 | Communication | aCentral Alarm central | aD1 Phone/data Dormitório | orthogonal | 8.99 | (244, 780, 452) → (244, 780, 576) → (475, 302, 576) → (475, 302, 332) |
 | ca24 | Communication | aD1 Phone/data Dormitório | aTV1 TV Dormitório | orthogonal | 7.86 | (475, 302, 332) → (475, 302, 576) → (407, 11, 576) → (407, 11, 332) |
-| ca25 | Communication | aCentral Alarm central | aTV2 TV Dormitório 2 | orthogonal | 5.49 | (244, 780, 452) → (244, 780, 576) → (398, 874, 576) → (398, 874, 332) |
-| ca26 | Communication | aTV2 TV Dormitório 2 | aD2 Phone/data Dormitório 2 | orthogonal | 7.66 | (398, 874, 332) → (398, 874, 576) → (475, 606, 576) → (475, 606, 332) |
+| ca25 | Communication | aCentral Alarm central | aTV2 TV Dormitório 2 | orthogonal | 5.49 | (244, 780, 452) → (244, 780, 576) → (398, 875, 576) → (398, 875, 332) |
+| ca26 | Communication | aTV2 TV Dormitório 2 | aD2 Phone/data Dormitório 2 | orthogonal | 7.67 | (398, 875, 332) → (398, 875, 576) → (475, 606, 576) → (475, 606, 332) |
 | ca27 | Communication | aCentral Alarm central | aTV3 TV stair wall | orthogonal | 7.52 | (244, 780, 452) → (244, 780, 576) → (475, 1087, 576) → (475, 1087, 332) |
 | ca28 | Communication | aTV3 TV stair wall | aD3 Phone/data stair wall | orthogonal | 0.37 | (475, 1087, 332) → (475, 1124, 332) |
 | ca29 | Communication | aCentral Alarm central | aD4 Phone/data Suíte | orthogonal | 10.36 | (244, 780, 452) → (244, 780, 576) → (289, 1446, 576) → (289, 1446, 332) |
@@ -476,6 +470,80 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 | ch44 | Hot water | h_t_mix Suíte shower mixer | h_t_ch Suíte shower head | orthogonal | 1.11 | (21, 615, 413) → (21, 615, 522) → (21, 613, 522) |
 | ccaugnm | Alarm | bl403xe Sirene Garagem | gS1 Double outlet stair 1 | custom | 23.28 | (135, 1684, 284) → (36, 1681, 284) → (84, 679, 284) → (322, 646, 284) → (350, 880, 284) → (359, 880, 180) → (359, 877, 284) → (457, 882, 284) → (467, 880, 60) → (467, 1068, 60) → (475, 1066, 30) |
 
+## Structure (do not alter)
+
+Reinforced-concrete elements from the builder's structural set. Do not cut, drill or remove them; route conduits and pipes around them. z is cm relative to the Térreo floor.
+
+- Only the foundation level is in the builder's structural set: grade beams (VB), pillar locations and footings. No upper floor or roof beams.
+- Memorial: reinforced concrete pillars and beams, hollow-brick infill walls, precast slab. Pillars and beams must not be cut, drilled or removed.
+- Pillar heights are not given; pillars are drawn from the footing to the roof slab.
+- Grade-beam levels: −0.50 m in the structural datum is taken as the unit subfloor; −0.55 sits 5 cm lower.
+- Roof slab over Dormitório 2: joist direction seen on site; joist spacing and the water tank housing position are estimates (see LJ-D2 and CX-AGUA).
+
+### Pillars
+
+| ID | Section (cm) | Plan x | Plan y | From z | To z | Footing | Note |
+|---|---|---|---|---|---|---|---|
+| P7 | 10x40 | 145–155 | 0–40 | -90 | 594 | S7 | Plan says 10x40, table says 10x35. Per the structural plan it projects ~30 cm into the área de serviço; the architectural plan does not show it — check on site. Height not given in the project: drawn from the footing to the roof slab. |
+| P8 | 14x35 | 482–496 | 0–35 | -90 | 594 | S8 | Height not given in the project: drawn from the footing to the roof slab. |
+| P11 | 14x40 | 3–17 | 165–205 | -50 | 594 | S11 | Shared with Unidade 04 (party wall) Height not given in the project: drawn from the footing to the roof slab. |
+| P14 | 14x35 | 482–496 | 360–395 | -90 | 594 | S14 | Height not given in the project: drawn from the footing to the roof slab. |
+| P17 | 14x40 | 3–17 | 565–605 | -40 | 594 | S17 | Shared with Unidade 04 (party wall) Height not given in the project: drawn from the footing to the roof slab. |
+| P20 | 14x35 | 482–496 | 730–765 | -90 | 594 | S20 | Height not given in the project: drawn from the footing to the roof slab. |
+| P25 | 10x40 | 270–310 | 875–885 | -60 | 594 | S25 | Height not given in the project: drawn from the footing to the roof slab. |
+| P30 | 14x40 | 3–17 | 1050–1090 | -50 | 594 | S30 | Shared with Unidade 04 (party wall) Height not given in the project: drawn from the footing to the roof slab. |
+| P31 | 14x35 | 482–496 | 1090–1125 | -90 | 594 | S31 | Height not given in the project: drawn from the footing to the roof slab. |
+| P36 | 10x30 | 214–244 | 1195–1205 | -60 | 594 | S36 | Height not given in the project: drawn from the footing to the roof slab. |
+| P41 | 10x30 | 290–300 | 1251–1281 | -60 | 594 | S41 | Height not given in the project: drawn from the footing to the roof slab. |
+| P48 | 10x20 | 290–310 | 1475–1485 | -35 | 594 | — | "NASCE": starts on beam VB120, no footing. Height not given in the project: drawn from the footing to the roof slab. |
+| P49 | 14x35 | 482–496 | 1450–1485 | -90 | 594 | S49 | Height not given in the project: drawn from the footing to the roof slab. |
+| P52 | 14x40 | 3–17 | 1535–1575 | -60 | 594 | S52 | Shared with Unidade 04 (party wall) Height not given in the project: drawn from the footing to the roof slab. |
+| P57 | 10x60 | 290–300 | 1635–1695 | -90 | 594 | S57 | Height not given in the project: drawn from the footing to the roof slab. |
+
+### Grade beams (baldrame)
+
+| ID | Section b×h (cm) | Axis from (x,y) | Axis to (x,y) | Top z | Bottom z | Level in project (m) |
+|---|---|---|---|---|---|---|
+| VB101 | 14x30 | 3, 7 | 496, 7 | -5 | -35 | -0.55 |
+| VB104 | 10x30 | 10, 268 | 150, 268 | -5 | -35 | -0.55 |
+| VB107 | 10x30 | 10, 433 | 150, 433 | -5 | -35 | -0.55 |
+| VB109 | 10x35 | 10, 570 | 489, 570 | 0 | -35 | -0.50 |
+| VB113 | 10x35 | 270, 880 | 489, 880 | 0 | -35 | -0.50 |
+| VB116 | 10x35 | 10, 1200 | 244, 1200 | 0 | -35 | -0.50 |
+| VB142 | 10x35 | 244, 1200 | 295, 1251 | 0 | -35 | -0.50 |
+| VB120 | 10x30 | 295, 1480 | 489, 1480 | -5 | -35 | -0.55 |
+| VB123 | 14x30 | 10, 1688 | 295, 1688 | -5 | -35 | -0.55 |
+| VB136 | 14x35 | 10, 0 | 10, 1695 | 0 | -35 | -0.50 |
+| VB137 | 10x30 | 150, 0 | 150, 570 | -5 | -35 | -0.55 |
+| VB138 | 10x30 | 295, 1251 | 295, 1695 | -5 | -35 | -0.55 |
+| VB139 | 14x35 | 489, 0 | 489, 1635 | 0 | -35 | -0.50 |
+
+### Footings (sapatas)
+
+| ID | Pillar | Plan x | Plan y | Base z | Height | Note |
+|---|---|---|---|---|---|---|
+| S7 | P7 | 100–200 | -40–80 | -150 | 60 | Depth from the unlabeled last column of the footing table (1.50 m), taken below the unit floor. |
+| S8 | P8 | 406–496 | -38–72 | -150 | 60 | Depth from the unlabeled last column of the footing table (1.50 m), taken below the unit floor. |
+| S11 | P11 | -50–70 | 115–255 | -120 | 70 | Shared with Unidade 04 (party wall). Depth from the unlabeled last column of the footing table (1.20 m), taken below the unit floor. |
+| S14 | P14 | 406–496 | 322–432 | -150 | 60 | Depth from the unlabeled last column of the footing table (1.50 m), taken below the unit floor. |
+| S17 | P17 | -65–85 | 500–670 | -120 | 80 | Shared with Unidade 04 (party wall). Depth from the unlabeled last column of the footing table (1.20 m), taken below the unit floor. |
+| S20 | P20 | 406–496 | 692–802 | -150 | 60 | Depth from the unlabeled last column of the footing table (1.50 m), taken below the unit floor. |
+| S25 | P25 | 235–345 | 834–924 | -120 | 60 | Depth from the unlabeled last column of the footing table (1.20 m), taken below the unit floor. |
+| S30 | P30 | -50–70 | 1000–1140 | -120 | 70 | Shared with Unidade 04 (party wall). Depth from the unlabeled last column of the footing table (1.20 m), taken below the unit floor. |
+| S31 | P31 | 406–496 | 1052–1162 | -150 | 60 | Depth from the unlabeled last column of the footing table (1.50 m), taken below the unit floor. |
+| S36 | P36 | 194–264 | 1170–1230 | -120 | 60 | Depth from the unlabeled last column of the footing table (1.20 m), taken below the unit floor. |
+| S41 | P41 | 264–324 | 1231–1301 | -120 | 60 | Depth from the unlabeled last column of the footing table (1.20 m), taken below the unit floor. |
+| S49 | P49 | 406–496 | 1412–1522 | -150 | 60 | Depth from the unlabeled last column of the footing table (1.50 m), taken below the unit floor. |
+| S52 | P52 | -40–60 | 1490–1620 | -120 | 60 | Shared with Unidade 04 (party wall). Depth from the unlabeled last column of the footing table (1.20 m), taken below the unit floor. |
+| S57 | P57 | 264–324 | 1610–1720 | -150 | 60 | Depth from the unlabeled last column of the footing table (1.50 m), taken below the unit floor. |
+
+### Roof slab and rooftop (estimates)
+
+| ID | What | Plan x | Plan y | Details | Note |
+|---|---|---|---|---|---|
+| LJ-D2 | Roof slab joists over Dormitório 2 | 255–476 | 576–876 | joists run along x, spacing ≈42 cm, under the roof slab (z 582) | Precast slab (vigotas + ceramic lajotas). Direction confirmed on site through the light-fixture opening (Dec 2026): joists run from the corridor wall to the external wall. Spacing ~42 cm estimated from the lajota marking (30 cm) plus a ~12 cm joist; position of each joist not measured. |
+| CX-AGUA | Water tank housing (casinha) | 255–476 | 900–1150 | 180 cm above the roof slab (z 594) | Estimated from a drone photo and the facade (Dec 2026): external half of the unit, around the Dormitório 2 front wall and the corridor. Error can exceed 50 cm; height ~1.8 m above the roof slab from the facade. Measure on the roof to confirm. |
+
 ## Not modelled
 
 - Floor level steps (−0,70 / −0,65 / +0,60 / +0,65 m); every floor plate is flat.
@@ -484,4 +552,4 @@ Stair (approximate): 90 wide, 17 risers of 17.8 cm, 28 cm treads. First flight: 
 
 ## Editing the model
 
-The full model lives in `house.json` next to this file; edit it directly (then use Data → Reload in the page) or through the page. This file is regenerated on every save. Schema: `floors[2]{name,height}`, `slab`, `walls[]{id,floor(0|1),name,x1,y1,x2,y2,t,h(null = floor height),type("wall"|"glass"),exterior,approx,openings[]{id,kind("door"|"window"),offset,width,height,sill}}`, `rooms[]{id,floor,name,area,x,y,bounds[x0,y0,x1,y1]}`, `boxes[]{id,label,kind,circuit,approx,mount("wall"|"ceiling"); wall: wallId,along,z,side(1 = Face A, -1 = Face B); ceiling: floor,x,y}`, `conduits[]{id,a,b,type("power"|"lighting"|"communication"|"alarm"|"water_cold"|"water_hot"|"sewer"),mode("orthogonal"|"straight"|"custom"),points[]{x,y,z(abs. elevation)}}`, plus `slabs{ground,upper,roof}{outer[[x,y]],holes[[[x,y]]]}` and `stair`.
+The full model lives in `house.json` next to this file; edit it directly (then use Data → Reload in the page) or through the page. This file is regenerated on every save. Schema: `floors[2]{name,height}`, `slab`, `walls[]{id,floor(0|1),name,x1,y1,x2,y2,t,h(null = floor height),type("wall"|"glass"),exterior,approx,openings[]{id,kind("door"|"window"),offset,width,height,sill}}`, `rooms[]{id,floor,name,area,x,y,bounds[x0,y0,x1,y1]}`, `boxes[]{id,label,kind,circuit,approx,mount("wall"|"ceiling"); wall: wallId,along,z,side(1 = Face A, -1 = Face B); ceiling: floor,x,y}`, `structure{source,locked,notes[],pillars[]{id,section,x0,y0,x1,y1,bottom,top("roof"|z),footing,note},beams[]{id,section,b,h,x1,y1,x2,y2,level,top,note},footings[]{id,pillar,x0,y0,x1,y1,height,bottom,note},joists[]{id,label,x0,y0,x1,y1,dir("x"|"y"),spacing,width,approx,note},rooftop[]{id,label,x0,y0,x1,y1,height,approx,note}}` (locked in the editor), `conduits[]{id,a,b,type("power"|"lighting"|"communication"|"alarm"|"water_cold"|"water_hot"|"sewer"),mode("orthogonal"|"straight"|"custom"),points[]{x,y,z(abs. elevation)}}`, plus `slabs{ground,upper,roof}{outer[[x,y]],holes[[[x,y]]]}` and `stair`.

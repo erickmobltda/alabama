@@ -11,7 +11,7 @@
 :root{
   --bg:#e3e7e2; --scene:#dde2dc; --panel:#f6f7f4; --ink:#1c2320; --muted:#5b6560; --line:#d0d6d0;
   --accent:#c9561a; --accent-ink:#ffffff; --sel:#1d6aa8; --approx:#b97e0c; --wall:#f2f1ec; --slab:#c4cac2;
-  --conduit:#d4a017; --c-power:#b83a4b; --c-comm:#2f7f86; --c-alarm:#7048b8; --c-cold:#2f6fd0; --c-hot:#d9480f; --c-sewer:#7a5a3a; --grid:#bcc3bb; --danger:#b3261e; --field:#ffffff;
+  --conduit:#d4a017; --c-power:#b83a4b; --c-comm:#2f7f86; --c-alarm:#7048b8; --c-cold:#2f6fd0; --c-hot:#d9480f; --c-sewer:#7a5a3a; --struct:#b5544c; --grid:#bcc3bb; --danger:#b3261e; --field:#ffffff;
   --font-d:'Saira Condensed','Arial Narrow',sans-serif;
   --font-b:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
   --font-m:'JetBrains Mono',ui-monospace,'SFMono-Regular',Menlo,monospace;
@@ -19,11 +19,11 @@
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
   --bg:#181c1a; --scene:#1c211f; --panel:#212624; --ink:#e5eae6; --muted:#9aa49e; --line:#343b37;
   --accent:#ee7a3a; --accent-ink:#1a0f08; --sel:#5aa6e6; --approx:#e2aa3c; --wall:#c7cac2; --slab:#48504b;
-  --conduit:#e9bd3c; --c-power:#ec7d8d; --c-comm:#57b8bf; --c-alarm:#b496f2; --c-cold:#6ea8ff; --c-hot:#ff8a4c; --c-sewer:#b89574; --grid:#323935; --danger:#f2867c; --field:#2a302d; color-scheme:dark } }
+  --conduit:#e9bd3c; --c-power:#ec7d8d; --c-comm:#57b8bf; --c-alarm:#b496f2; --c-cold:#6ea8ff; --c-hot:#ff8a4c; --c-sewer:#b89574; --struct:#c9695f; --grid:#323935; --danger:#f2867c; --field:#2a302d; color-scheme:dark } }
 :root[data-theme="dark"]{
   --bg:#181c1a; --scene:#1c211f; --panel:#212624; --ink:#e5eae6; --muted:#9aa49e; --line:#343b37;
   --accent:#ee7a3a; --accent-ink:#1a0f08; --sel:#5aa6e6; --approx:#e2aa3c; --wall:#c7cac2; --slab:#48504b;
-  --conduit:#e9bd3c; --c-power:#ec7d8d; --c-comm:#57b8bf; --c-alarm:#b496f2; --c-cold:#6ea8ff; --c-hot:#ff8a4c; --c-sewer:#b89574; --grid:#323935; --danger:#f2867c; --field:#2a302d; color-scheme:dark }
+  --conduit:#e9bd3c; --c-power:#ec7d8d; --c-comm:#57b8bf; --c-alarm:#b496f2; --c-cold:#6ea8ff; --c-hot:#ff8a4c; --c-sewer:#b89574; --struct:#c9695f; --grid:#323935; --danger:#f2867c; --field:#2a302d; color-scheme:dark }
 
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-b);font-size:14px;overflow:hidden}
@@ -168,12 +168,13 @@ ul.notes{margin:0;padding-left:18px;color:var(--muted);font-size:12.5px;line-hei
           <label><input type="checkbox" id="vLabels" checked> Labels</label>
           <label><input type="checkbox" id="vApprox" checked> Mark approximate</label>
           <label><input type="checkbox" id="vXray"> X-ray walls</label>
+          <label><input type="checkbox" id="vStruct" checked> Structure</label>
         </div>
         <div id="wvis" class="wvis" hidden><span id="wvisTxt"></span><button class="btn sm" id="wvisAll">Show all walls</button></div>
         <div class="slider"><label for="hG">Térreo walls</label><input type="range" id="hG" min="200" max="400" step="5"><output id="hGo"></output></div>
         <div class="slider"><label for="hU">Superior walls</label><input type="range" id="hU" min="200" max="400" step="5"><output id="hUo"></output></div>
         <div class="slider"><label for="hCut">Wall cut</label><input type="range" id="hCut" min="10" max="100" step="1"><output id="hCuto"></output></div>
-        <div class="legend"><span><i style="background:var(--wall);border:1px solid var(--line)"></i>Wall</span><span><i style="background:var(--approx)"></i>Approximate</span><span><i style="background:var(--sel)"></i>Selected</span><span><i style="background:var(--accent)"></i>Box</span><span><i style="background:var(--c-power)"></i>Power</span><span><i style="background:var(--conduit)"></i>Lighting</span><span><i style="background:var(--c-comm)"></i>Communication</span><span><i style="background:var(--c-alarm)"></i>Alarm</span><span><i style="background:var(--c-cold)"></i>Cold water</span><span><i style="background:var(--c-hot)"></i>Hot water</span><span><i style="background:var(--c-sewer)"></i>Drain</span></div>
+        <div class="legend"><span><i style="background:var(--wall);border:1px solid var(--line)"></i>Wall</span><span><i style="background:var(--approx)"></i>Approximate</span><span><i style="background:var(--sel)"></i>Selected</span><span><i style="background:var(--accent)"></i>Box</span><span><i style="background:var(--c-power)"></i>Power</span><span><i style="background:var(--conduit)"></i>Lighting</span><span><i style="background:var(--c-comm)"></i>Communication</span><span><i style="background:var(--c-alarm)"></i>Alarm</span><span><i style="background:var(--c-cold)"></i>Cold water</span><span><i style="background:var(--c-hot)"></i>Hot water</span><span><i style="background:var(--c-sewer)"></i>Drain</span><span><i style="background:var(--struct)"></i>Structure (locked)</span></div>
       </section>
       <div class="tabs" role="tablist">
         <button class="tab" role="tab" data-tab="ins" aria-selected="true">Inspector</button>
@@ -200,13 +201,13 @@ const r1=v=>Math.round(v*10)/10;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 /* ---------- State ---------- */
-function emptyModel(){return {version:2,floors:[{name:'Térreo',height:290},{name:'Superior',height:280}],slab:12,slabs:{},stair:null,rooms:[],walls:[],boxes:[],conduits:[]};}
+function emptyModel(){return {version:2,floors:[{name:'Térreo',height:290},{name:'Superior',height:280}],slab:12,slabs:{},stair:null,structure:{pillars:[],beams:[],footings:[]},rooms:[],walls:[],boxes:[],conduits:[]};}
 let S=emptyModel();
 const DATA_FILE='house.json';
 // Used only to migrate files saved before walls had an "exterior" flag: party walls and front/back façades
 const DEFAULT_EXTERIOR=['g1','g2','g3','g14','u1','u2','u3','u22','u23','u24','u25'];
 const store={mode:'none',state:'',msg:'',timer:null,lastSaved:'',local:false};
-const view={wallVis:{},xray:false,ctype:{power:true,lighting:true,communication:true},show:[true,true],exterior:true,roof:false,labels:true,approx:true,cut:1,edit:0,tool:'select',gizmo:null,tab:'ins'};
+const view={wallVis:{},xray:false,struct:true,ctype:{power:true,lighting:true,communication:true},show:[true,true],exterior:true,roof:false,labels:true,approx:true,cut:1,edit:0,tool:'select',gizmo:null,tab:'ins'};
 let sel=null; // {kind,id}
 const undoStack=[],redoStack=[];
 function pushUndo(){undoStack.push(JSON.stringify(S));if(undoStack.length>120)undoStack.shift();redoStack.length=0;syncHistory();}
@@ -257,6 +258,8 @@ async function boot(){
 }
 function valid(o){return o&&Array.isArray(o.walls)&&Array.isArray(o.floors)&&o.floors.length===2;}
 function normalize(o){
+  if(!o.structure||typeof o.structure!=='object')o.structure={pillars:[],beams:[],footings:[]};
+  ['pillars','beams','footings','joists','rooftop'].forEach(k=>{if(!Array.isArray(o.structure[k]))o.structure[k]=[];});
   if(!Array.isArray(o.rooms))o.rooms=[];
   if(!o.slabs||typeof o.slabs!=='object')o.slabs=(S&&S.slabs)||{};
   if(o.stair===undefined)o.stair=(S&&S.stair)||null;
@@ -285,7 +288,7 @@ const wallById=id=>S.walls.find(w=>w.id===id);
 const boxById=id=>S.boxes.find(b=>b.id===id);
 const conById=id=>S.conduits.find(c=>c.id===id);
 const roomById=id=>S.rooms.find(r=>r.id===id);
-function getSel(){if(!sel)return null;return sel.kind==='wall'?wallById(sel.id):sel.kind==='box'?boxById(sel.id):sel.kind==='room'?roomById(sel.id):conById(sel.id);}
+function getSel(){if(!sel)return null;if(sel.kind==='struct')return structById(sel.id);return sel.kind==='wall'?wallById(sel.id):sel.kind==='box'?boxById(sel.id):sel.kind==='room'?roomById(sel.id):conById(sel.id);}
 const base=f=>f===0?0:S.floors[0].height+S.slab;
 const floorH=f=>S.floors[f].height;
 const wallH=w=>w.h!=null?w.h:floorH(w.floor);
@@ -322,6 +325,10 @@ const M={
   slab:new THREE.MeshStandardMaterial({roughness:.95}),
   slabUp:new THREE.MeshStandardMaterial({roughness:.95}),
   roof:new THREE.MeshStandardMaterial({roughness:.95,transparent:true,opacity:.9}),
+  struct:new THREE.MeshStandardMaterial({roughness:.85}),
+  structF:new THREE.MeshStandardMaterial({roughness:.9}),
+  structSel:new THREE.MeshStandardMaterial({roughness:.7}),
+  structGhost:new THREE.MeshStandardMaterial({roughness:.9,transparent:true,opacity:.32,depthWrite:false}),
   stair:new THREE.MeshStandardMaterial({roughness:.85,color:0xb9b4a8}),
   box:new THREE.MeshStandardMaterial({roughness:.6}),
   boxSel:new THREE.MeshStandardMaterial({roughness:.6}),
@@ -345,12 +352,12 @@ const M={
 let THEME={};
 function readTheme(){
   const cs=getComputedStyle(document.documentElement),g=n=>cs.getPropertyValue(n).trim()||'#888';
-  THEME={scene:g('--scene'),wall:g('--wall'),approx:g('--approx'),sel:g('--sel'),slab:g('--slab'),accent:g('--accent'),conduit:g('--conduit'),power:g('--c-power'),comm:g('--c-comm'),alarm:g('--c-alarm'),cold:g('--c-cold'),hot:g('--c-hot'),sewer:g('--c-sewer'),grid:g('--grid'),ink:g('--ink'),muted:g('--muted')};
+  THEME={struct:g('--struct'),scene:g('--scene'),wall:g('--wall'),approx:g('--approx'),sel:g('--sel'),slab:g('--slab'),accent:g('--accent'),conduit:g('--conduit'),power:g('--c-power'),comm:g('--c-comm'),alarm:g('--c-alarm'),cold:g('--c-cold'),hot:g('--c-hot'),sewer:g('--c-sewer'),grid:g('--grid'),ink:g('--ink'),muted:g('--muted')};
   scene.background=new THREE.Color(THEME.scene);
   M.wall.color.set(THEME.wall);
   M.approx.color.set(THEME.wall).lerp(new THREE.Color(THEME.approx),.55);
   M.sel.color.set(THEME.sel);M.glassSel.color.set(THEME.sel);M.glassApprox.color.set(THEME.approx);
-  M.slab.color.set(THEME.slab);M.slabUp.color.set(THEME.slab).offsetHSL(0,0,.04);M.roof.color.set(THEME.slab).offsetHSL(0,0,-.05);
+  M.slab.color.set(THEME.slab);M.slabUp.color.set(THEME.slab).offsetHSL(0,0,.04);M.roof.color.set(THEME.slab).offsetHSL(0,0,-.05);M.struct.color.set(THEME.struct);M.structF.color.set(THEME.struct).offsetHSL(0,-.15,.1);M.structSel.color.set(THEME.sel);M.structGhost.color.set(THEME.struct);
   M.box.color.set(THEME.accent);M.boxSel.color.set(THEME.sel);
   M.con.color.set(THEME.conduit);M.conP.color.set(THEME.power);M.conC.color.set(THEME.comm);M.conA.color.set(THEME.alarm);M.conW.color.set(THEME.cold);M.conH.color.set(THEME.hot);M.conS.color.set(THEME.sewer);M.boxPlumb.color.set(THEME.cold);M.conSel.color.set(THEME.sel);M.joint.color.set(THEME.sel);
   M.edge.color.set(THEME.ink);M.edgeGhost.color.set(THEME.ink);M.ghost.color.set(THEME.wall);M.ghostSel.color.set(THEME.sel);M.preview.color.set(THEME.sel);M.snap.color.set(THEME.accent);
@@ -493,16 +500,70 @@ function buildConduit(c){
   });
   world.add(grp);
 }
+/* ---------- Structure (locked: pillars, grade beams, footings from the builder's structural set) ---------- */
+const STRUCT_TYPES={pillar:'Pillar',beam:'Grade beam (baldrame)',footing:'Footing (sapata)',joists:'Slab joists (vigotas)',rooftop:'Rooftop structure'};
+function structById(id){const st=S.structure||{};for(const [k,t] of [['pillars','pillar'],['beams','beam'],['footings','footing'],['joists','joists'],['rooftop','rooftop']]){const e=(st[k]||[]).find(e=>e.id===id);if(e)return Object.assign({type:t},e);}return null;}
+const roofTop=()=>base(1)+floorH(1)+S.slab;
+function pillarTop(p){return p.top==='roof'||p.top==null?roofTop():+p.top;}
+function buildStructure(){
+  const st=S.structure;if(!view.struct||!st)return;
+  const g=new THREE.Group();world.add(g);
+  const mat=(id,f)=>sel&&sel.kind==='struct'&&sel.id===id?M.structSel:f?M.structF:M.struct;
+  const add=(geo,pos,rotY,m,ud)=>{const me=new THREE.Mesh(geo,m);me.position.copy(pos);if(rotY)me.rotation.y=rotY;me.castShadow=true;me.receiveShadow=true;me.userData=ud;g.add(me);pickables.push(me);
+    const e=new THREE.LineSegments(new THREE.EdgesGeometry(geo),M.edge);e.position.copy(pos);if(rotY)e.rotation.y=rotY;g.add(e);};
+  const block=(x0,x1,y0,y1,z0,z1,m,ud)=>{if(z1-z0<.5)return;add(new THREE.BoxGeometry(x1-x0,z1-z0,y1-y0),new THREE.Vector3((x0+x1)/2,(z0+z1)/2,(y0+y1)/2),0,m,ud);};
+  const H0=floorH(0),B1=base(1),T=roofTop();
+  for(const p of st.pillars||[]){
+    const ud={kind:'struct',id:p.id};
+    const top=pillarTop(p),bot=+p.bottom||0;
+    const segs=[[bot,0,-1,0],[0,H0,0,0],[H0,B1,-1,0],[B1,B1+floorH(1),1,1],[B1+floorH(1),T,-1,1]];
+    for(const [a,b,fl,vis] of segs){
+      const z0=Math.max(a,bot),z1=Math.min(b,top);if(z1<=z0)continue;
+      if(!view.show[vis]&&!(fl===-1&&view.show[0]&&vis===0))continue;
+      let x0=p.x0,x1=p.x1,y0=p.y0,y1=p.y1;
+      if(fl>=0) for(const w of S.walls){ // show the pillar as a band across the wall it sits in
+        if(w.floor!==fl||w.type==='glass'||view.wallVis[w.id]==='hidden')continue;
+        const ht=w.t/2+.6;
+        if(Math.abs(w.x1-w.x2)<1&&w.x1>p.x0-1&&w.x1<p.x1+1&&Math.max(p.y0,Math.min(w.y1,w.y2))<Math.min(p.y1,Math.max(w.y1,w.y2))){x0=Math.min(x0,w.x1-ht);x1=Math.max(x1,w.x1+ht);}
+        if(Math.abs(w.y1-w.y2)<1&&w.y1>p.y0-1&&w.y1<p.y1+1&&Math.max(p.x0,Math.min(w.x1,w.x2))<Math.min(p.x1,Math.max(w.x1,w.x2))){y0=Math.min(y0,w.y1-ht);y1=Math.max(y1,w.y1+ht);}
+      }
+      block(x0,x1,y0,y1,z0,z1,mat(p.id),ud);
+    }
+    if(view.labels&&view.show[0]){const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:labelTex(p.id,p.section,THEME.struct),transparent:true,depthWrite:false}));
+      sp.material.userData.own=true;sp.scale.set(60,19.7,1);sp.position.set((p.x0+p.x1)/2,H0-30,(p.y0+p.y1)/2);g.add(sp);}
+  }
+  if(view.show[0]){
+    for(const b of st.beams||[]){
+      const dx=b.x2-b.x1,dy=b.y2-b.y1,L=Math.hypot(dx,dy);if(L<1)continue;
+      add(new THREE.BoxGeometry(L,b.h,b.b),new THREE.Vector3((b.x1+b.x2)/2,(+b.top||0)-b.h/2,(b.y1+b.y2)/2),Math.atan2(-dy,dx),mat(b.id),{kind:'struct',id:b.id});
+    }
+    for(const f of st.footings||[]) block(f.x0,f.x1,f.y0,f.y1,f.bottom,f.bottom+f.height,mat(f.id,true),{kind:'struct',id:f.id});
+  }
+  if(view.show[1]){
+    const ceil=B1+floorH(1);
+    for(const j of st.joists||[]){ // strips on the underside of the roof slab
+      const ud={kind:'struct',id:j.id},m=mat(j.id),hw=(j.width||12)/2;
+      if(j.dir==='x') for(let y=j.y0+j.spacing/2;y<j.y1;y+=j.spacing) block(j.x0,j.x1,y-hw,y+hw,ceil-3,ceil,m,ud);
+      else for(let x=j.x0+j.spacing/2;x<j.x1;x+=j.spacing) block(x-hw,x+hw,j.y0,j.y1,ceil-3,ceil,m,ud);
+    }
+    for(const r of st.rooftop||[]){
+      const isS=sel&&sel.kind==='struct'&&sel.id===r.id;
+      block(r.x0,r.x1,r.y0,r.y1,T,T+r.height,isS?M.structSel:M.structGhost,{kind:'struct',id:r.id});
+    }
+  }
+}
 function rebuild3D(){
   disposeTree(world);world.clear();pickables.length=0;
   for(const f of [0,1]){floorG[f]=new THREE.Group();floorG[f].visible=view.show[f];world.add(floorG[f]);}
   const sl=S.slabs||{};
+  M.slab.transparent=view.xray;M.slab.opacity=view.xray?.3:1;M.slab.depthWrite=!view.xray;M.slab.needsUpdate=true;
   if(sl.ground&&sl.ground.outer){const th=sl.ground.thickness||4;floorG[0].add(slabMesh(sl.ground,(sl.ground.top||0)-th,th,M.slab));}
   if(sl.upper&&sl.upper.outer)floorG[1].add(slabMesh(sl.upper,base(1)-S.slab,S.slab,M.slabUp));
   if(sl.roof&&sl.roof.outer&&view.roof&&view.show[1])world.add(slabMesh(sl.roof,base(1)+floorH(1),S.slab,M.roof));
   buildStairs();
   const shown=w=>w&&(view.exterior||!w.exterior);
   S.walls.filter(w=>shown(w)&&view.wallVis[w.id]!=='hidden').forEach(buildWall);
+  buildStructure();
   S.rooms.forEach(r=>{
     const isSel=sel&&sel.kind==='room'&&sel.id===r.id;
     if(view.labels||isSel){
@@ -693,7 +754,9 @@ function connect(a,b){
 
 /* ---------- Mutations ---------- */
 function deleteSel(){
-  if(!sel)return;pushUndo();
+  if(!sel)return;
+  if(sel.kind==='struct'){toast('Structural elements are locked. Edit them only in house.json.');return;}
+  pushUndo();
   if(sel.kind==='wall'){const gone=new Set(S.boxes.filter(b=>b.wallId===sel.id).map(b=>b.id));S.walls=S.walls.filter(w=>w.id!==sel.id);S.boxes=S.boxes.filter(b=>!gone.has(b.id));S.conduits=S.conduits.filter(c=>!gone.has(c.a)&&!gone.has(c.b));}
   else if(sel.kind==='room')S.rooms=S.rooms.filter(r=>r.id!==sel.id);
   else if(sel.kind==='box'){S.boxes=S.boxes.filter(b=>b.id!==sel.id);S.conduits=S.conduits.filter(c=>c.a!==sel.id&&c.b!==sel.id);}
@@ -722,7 +785,7 @@ function syncToolbar(){
   document.querySelectorAll('[data-tool]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tool===view.tool));
   document.querySelectorAll('[data-floor]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.floor===view.edit));
   const wsel=sel&&sel.kind==='wall';
-  $('#gMove').disabled=!wsel;$('#gRot').disabled=!wsel;$('#bDel').disabled=!sel;
+  $('#gMove').disabled=!wsel;$('#gRot').disabled=!wsel;$('#bDel').disabled=!sel||sel.kind==='struct';
   $('#gMove').setAttribute('aria-pressed',wsel&&view.gizmo==='translate');$('#gRot').setAttribute('aria-pressed',wsel&&view.gizmo==='rotate');
   syncHistory();
   if(sel&&sel.kind==='wall'){const w=wallById(sel.id);if(w&&!tcDrag)showReadout(w);}else if(view.tool==='select')setReadout('');
@@ -754,11 +817,12 @@ $('#vRoof').onchange=e=>{view.roof=e.target.checked;refresh();};
 $('#vLabels').onchange=e=>{view.labels=e.target.checked;refresh();};
 $('#vApprox').onchange=e=>{view.approx=e.target.checked;refresh();};
 $('#vXray').onchange=e=>{view.xray=e.target.checked;refresh();};
+$('#vStruct').onchange=e=>{view.struct=e.target.checked;if(!view.struct&&sel&&sel.kind==='struct')sel=null;refresh();};
 $('#wvisAll').onclick=()=>{view.wallVis={};refresh();toast('All walls visible');};
 function syncWallVis(){
   const v=Object.entries(view.wallVis).filter(([id])=>wallById(id)),g=v.filter(x=>x[1]==='ghost').length,h=v.filter(x=>x[1]==='hidden').length;
   $('#wvis').hidden=!(g||h);$('#wvisTxt').textContent=[g?g+' see-through':'',h?h+' hidden':''].filter(Boolean).join(' · ');
-  $('#vXray').checked=view.xray;
+  $('#vXray').checked=view.xray;$('#vStruct').checked=view.struct;
 }
 let sliderDirty=false;
 function heightSlider(id,f){
@@ -779,6 +843,21 @@ function renderPanel(){
   if(view.tab==='data')return renderData();
   if(view.tab==='rooms')return renderRooms();
   const o=getSel();
+  if(o&&sel.kind==='struct'){
+    const e=o,fmt=v=>Math.round(v);
+    const rows=e.type==='pillar'?[['Section',e.section+' cm'],['Plan x',fmt(e.x0)+' – '+fmt(e.x1)],['Plan y',fmt(e.y0)+' – '+fmt(e.y1)],['From',fmt(e.bottom)+' cm (top of footing)'],['To',fmt(pillarTop(e))+' cm (roof slab)'],['Footing',e.footing||'none']]
+      :e.type==='beam'?[['Section',e.section+' cm'],['Axis',`(${fmt(e.x1)}, ${fmt(e.y1)}) → (${fmt(e.x2)}, ${fmt(e.y2)})`],['Length',fmt(Math.hypot(e.x2-e.x1,e.y2-e.y1))+' cm'],['Top',fmt(e.top)+' cm ('+e.level.toFixed(2)+' m in the project)'],['Bottom',fmt(e.top-e.h)+' cm']]
+      :e.type==='joists'?[['Area x',fmt(e.x0)+' – '+fmt(e.x1)],['Area y',fmt(e.y0)+' – '+fmt(e.y1)],['Direction',e.dir==='x'?'Across (corridor → external wall)':'Lengthwise (back → front)'],['Spacing',e.spacing+' cm (estimate)'],['Joist width',(e.width||12)+' cm'],['Level','Underside of the roof slab']]
+      :e.type==='rooftop'?[['Plan x',fmt(e.x0)+' – '+fmt(e.x1)],['Plan y',fmt(e.y0)+' – '+fmt(e.y1)],['Height',e.height+' cm above the roof slab'],['Status','Estimated position']]
+      :[['Size',fmt(e.x1-e.x0)+' × '+fmt(e.y1-e.y0)+' cm'],['Plan x',fmt(e.x0)+' – '+fmt(e.x1)],['Plan y',fmt(e.y0)+' – '+fmt(e.y1)],['Height',e.height+' cm'],['Base',fmt(e.bottom)+' cm'],['Pillar',e.pillar]];
+    pane.innerHTML=`<div class="ins-head"><span class="kind">${STRUCT_TYPES[e.type]}</span><span class="badge">locked</span></div>
+      <h2 style="font:600 20px/1.1 var(--font-d);margin:0">${esc(e.id)}</h2>
+      <div class="grid2">${rows.map(([k,v])=>`<div class="fld"><span>${k}</span><b style="font:500 13px var(--font-m)">${esc(v)}</b></div>`).join('')}</div>
+      ${e.note?`<p class="muted">${esc(e.note)}</p>`:''}
+      <p class="muted">Structural element: do not cut, drill or remove in the real house. Heights are relative to the Térreo floor. It cannot be moved or deleted here; edit house.json to change it.</p>
+      <p class="muted">Source: ${esc(S.structure.source||'')}</p>`;
+    return;
+  }
   if(o&&sel.kind==='room'){
     const r=o,[x0,y0,x1,y1]=r.bounds;
     pane.innerHTML=`<div class="ins-head"><span class="kind">Room · ${esc(S.floors[r.floor].name)}</span></div>
@@ -877,6 +956,7 @@ function renderElec(){
   const total=S.conduits.reduce((s,c)=>s+conLen(c),0);
   pane.innerHTML=`<div class="stats"><div class="stat"><b>${S.boxes.length}</b><span>boxes</span></div><div class="stat"><b>${S.conduits.length}</b><span>conduits</span></div><div class="stat"><b>${(total/100).toFixed(1)}</b><span>m total</span></div></div>
     <div class="checks" role="group" aria-label="Show conduit types">${Object.entries(CTYPES).map(([k,l])=>`<label><input type="checkbox" data-scope="ctype" data-f="${k}"${view.ctype[k]!==false?' checked':''}> <span class="sw" style="background:var(${ctVar(k)})"></span>${l} (${S.conduits.filter(c=>c.type===k).length})</label>`).join('')}</div>
+    ${(S.structure.pillars||[]).length?`<h3>Structure (locked)</h3><div class="list">${[...S.structure.pillars.map(p=>[p.id,'Pillar '+p.section]),...S.structure.beams.map(b=>[b.id,'Beam '+b.section]),...S.structure.footings.map(f=>[f.id,'Footing · '+f.pillar]),...(S.structure.joists||[]).map(j=>[j.id,'Slab joists ≈']),...(S.structure.rooftop||[]).map(r=>[r.id,'Rooftop ≈'])].map(([id,t])=>`<button class="li" data-act="sel-struct" data-id="${id}"><span class="sw" style="background:var(--struct)"></span><span class="grow">${esc(id)}</span><span class="num">${esc(t)}</span></button>`).join('')}</div>`:''}
     <h3>Junction boxes</h3>
     ${S.boxes.length?`<div class="list">${S.boxes.map(b=>{const n=S.conduits.filter(c=>c.a===b.id||c.b===b.id).length;return`<button class="li" data-act="sel-box" data-id="${b.id}"><span class="sw" style="background:var(--accent)"></span><span class="grow">${esc(b.label)}${b.circuit?' · c'+esc(b.circuit):''}</span><span class="num">${esc(S.floors[boxFloor(b)].name)} · ${n}↔</span></button>`;}).join('')}</div>`:'<p class="muted">No boxes yet. Choose the Box tool and click a wall.</p>'}
     <h3>Conduits</h3>
@@ -910,6 +990,18 @@ function focusConduit(id){
   const bb=new THREE.Box3().setFromPoints(pts),ctr=bb.getCenter(new THREE.Vector3()),ext=bb.getSize(new THREE.Vector3()).length();
   const {n,u}=boxNormal(A);
   flyTo(ctr,ctr.clone().addScaledVector(n,Math.max(230,ext*1.15+120)).addScaledVector(u,ext*.25).add(new THREE.Vector3(0,60+ext*.25,0)));
+}
+function focusStruct(id){
+  const e=structById(id);if(!e)return;ensureFloor(0);if(!view.struct){view.struct=true;syncControls();}
+  let c;
+  if(e.type==='beam'){c=new THREE.Vector3((e.x1+e.x2)/2,e.top,(e.y1+e.y2)/2);if(!view.xray){view.xray=true;syncControls();toast('X-ray on so the foundation is visible');}}
+  else if(e.type==='footing'){c=new THREE.Vector3((e.x0+e.x1)/2,e.bottom+e.height,(e.y0+e.y1)/2);if(!view.xray){view.xray=true;syncControls();toast('X-ray on so the foundation is visible');}}
+  else if(e.type==='joists'||e.type==='rooftop'){ensureFloor(1);c=new THREE.Vector3((e.x0+e.x1)/2,e.type==='joists'?base(1)+floorH(1):roofTop()+e.height/2,(e.y0+e.y1)/2);
+    if(view.roof){view.roof=false;syncControls();}flyTo(c,c.clone().add(new THREE.Vector3(-240,e.type==='joists'?300:340,240)));return;}
+  else c=new THREE.Vector3((e.x0+e.x1)/2,130,(e.y0+e.y1)/2);
+  // approach from inside the house, towards its centre line, slightly from the street side
+  const d=new THREE.Vector3(248-c.x,0,60).normalize();
+  flyTo(c,c.clone().addScaledVector(d,330).add(new THREE.Vector3(0,e.type==='pillar'?170:260,0)));
 }
 function focusRoom(id){
   const r=roomById(id);if(!r)return;ensureFloor(r.floor);
@@ -956,8 +1048,24 @@ function buildMd(embed=true){
   L.push('','## Conduits','',`${S.conduits.length} conduits, ${(total/100).toFixed(2)} m in total. Orthogonal routing runs on the wall face; otherwise it rises to 6 cm below the ceiling, runs straight through the ceiling/slab to the other box (ceiling boxes connect directly at that level) and drops to it. Straight routing is a direct line. Custom routing passes through the listed joints.`,'','| ID | Type | From | To | Routing | Length (m) | Path points (x, y, abs. elevation) |','|---|---|---|---|---|---|---|');
   S.conduits.forEach(c=>{const A=boxById(c.a),B=boxById(c.b),pts=conduitPts(c)||[];
     L.push(`| ${c.id} | ${CTYPES[c.type]} | ${A.id} ${cell(A.label)} | ${B.id} ${cell(B.label)} | ${c.mode} | ${(conLen(c)/100).toFixed(2)} | ${pts.map(p=>`(${R(p.x)}, ${R(p.z)}, ${R(p.y)})`).join(' → ')} |`);});
+  const sx=S.structure||{};
+  if((sx.pillars||[]).length){
+    L.push('','## Structure (do not alter)','','Reinforced-concrete elements from the builder\'s structural set. Do not cut, drill or remove them; route conduits and pipes around them. z is cm relative to the Térreo floor.','');
+    (sx.notes||[]).forEach(n=>L.push('- '+n));
+    L.push('','### Pillars','','| ID | Section (cm) | Plan x | Plan y | From z | To z | Footing | Note |','|---|---|---|---|---|---|---|---|');
+    sx.pillars.forEach(p=>L.push(`| ${p.id} | ${p.section} | ${R(p.x0)}–${R(p.x1)} | ${R(p.y0)}–${R(p.y1)} | ${R(p.bottom)} | ${R(pillarTop(p))} | ${p.footing||'—'} | ${cell(p.note||'')} |`));
+    L.push('','### Grade beams (baldrame)','','| ID | Section b×h (cm) | Axis from (x,y) | Axis to (x,y) | Top z | Bottom z | Level in project (m) |','|---|---|---|---|---|---|---|');
+    sx.beams.forEach(b=>L.push(`| ${b.id} | ${b.section} | ${R(b.x1)}, ${R(b.y1)} | ${R(b.x2)}, ${R(b.y2)} | ${R(b.top)} | ${R(b.top-b.h)} | ${b.level.toFixed(2)} |`));
+    L.push('','### Footings (sapatas)','','| ID | Pillar | Plan x | Plan y | Base z | Height | Note |','|---|---|---|---|---|---|---|');
+    sx.footings.forEach(f=>L.push(`| ${f.id} | ${f.pillar} | ${R(f.x0)}–${R(f.x1)} | ${R(f.y0)}–${R(f.y1)} | ${R(f.bottom)} | ${f.height} | ${cell(f.note||'')} |`));
+    if((sx.joists||[]).length||(sx.rooftop||[]).length){
+      L.push('','### Roof slab and rooftop (estimates)','','| ID | What | Plan x | Plan y | Details | Note |','|---|---|---|---|---|---|');
+      (sx.joists||[]).forEach(j=>L.push(`| ${j.id} | ${cell(j.label||'Slab joists')} | ${R(j.x0)}–${R(j.x1)} | ${R(j.y0)}–${R(j.y1)} | joists run along ${j.dir}, spacing ≈${j.spacing} cm, under the roof slab (z ${R(base(1)+floorH(1))}) | ${cell(j.note||'')} |`));
+      (sx.rooftop||[]).forEach(r=>L.push(`| ${r.id} | ${cell(r.label||'Rooftop')} | ${R(r.x0)}–${R(r.x1)} | ${R(r.y0)}–${R(r.y1)} | ${r.height} cm above the roof slab (z ${R(roofTop())}) | ${cell(r.note||'')} |`));
+    }
+  }
   L.push('','## Not modelled','','- Floor level steps (−0,70 / −0,65 / +0,60 / +0,65 m); every floor plate is flat.','- Roof parapet, rufo, marquise and façade cladding.','- Door leaves and swing direction.','');
-  L.push('## Editing the model','',(embed?'To change the house, edit the JSON below and paste it into Data → Import in the 3D model.':'The full model lives in `house.json` next to this file; edit it directly (then use Data → Reload in the page) or through the page. This file is regenerated on every save.')+' Schema: `floors[2]{name,height}`, `slab`, `walls[]{id,floor(0|1),name,x1,y1,x2,y2,t,h(null = floor height),type("wall"|"glass"),exterior,approx,openings[]{id,kind("door"|"window"),offset,width,height,sill}}`, `rooms[]{id,floor,name,area,x,y,bounds[x0,y0,x1,y1]}`, `boxes[]{id,label,kind,circuit,approx,mount("wall"|"ceiling"); wall: wallId,along,z,side(1 = Face A, -1 = Face B); ceiling: floor,x,y}`, `conduits[]{id,a,b,type("power"|"lighting"|"communication"|"alarm"|"water_cold"|"water_hot"|"sewer"),mode("orthogonal"|"straight"|"custom"),points[]{x,y,z(abs. elevation)}}`, plus `slabs{ground,upper,roof}{outer[[x,y]],holes[[[x,y]]]}` and `stair`.','');
+  L.push('## Editing the model','',(embed?'To change the house, edit the JSON below and paste it into Data → Import in the 3D model.':'The full model lives in `house.json` next to this file; edit it directly (then use Data → Reload in the page) or through the page. This file is regenerated on every save.')+' Schema: `floors[2]{name,height}`, `slab`, `walls[]{id,floor(0|1),name,x1,y1,x2,y2,t,h(null = floor height),type("wall"|"glass"),exterior,approx,openings[]{id,kind("door"|"window"),offset,width,height,sill}}`, `rooms[]{id,floor,name,area,x,y,bounds[x0,y0,x1,y1]}`, `boxes[]{id,label,kind,circuit,approx,mount("wall"|"ceiling"); wall: wallId,along,z,side(1 = Face A, -1 = Face B); ceiling: floor,x,y}`, `structure{source,locked,notes[],pillars[]{id,section,x0,y0,x1,y1,bottom,top("roof"|z),footing,note},beams[]{id,section,b,h,x1,y1,x2,y2,level,top,note},footings[]{id,pillar,x0,y0,x1,y1,height,bottom,note},joists[]{id,label,x0,y0,x1,y1,dir("x"|"y"),spacing,width,approx,note},rooftop[]{id,label,x0,y0,x1,y1,height,approx,note}}` (locked in the editor), `conduits[]{id,a,b,type("power"|"lighting"|"communication"|"alarm"|"water_cold"|"water_hot"|"sewer"),mode("orthogonal"|"straight"|"custom"),points[]{x,y,z(abs. elevation)}}`, plus `slabs{ground,upper,roof}{outer[[x,y]],holes[[[x,y]]]}` and `stair`.','');
   if(embed)L.push('```json',JSON.stringify(S),'```','');
   return L.join('\n');
 }
@@ -1071,6 +1179,7 @@ pane.addEventListener('click',e=>{
   else if(a==='del')deleteSel();
   else if(a==='sel-box'){sel={kind:'box',id:b.dataset.id};focusBox(sel.id);setTab('ins');refresh();}
   else if(a==='sel-conduit'){sel={kind:'conduit',id:b.dataset.id};focusConduit(sel.id);setTab('ins');refresh();}
+  else if(a==='sel-struct'){sel={kind:'struct',id:b.dataset.id};focusStruct(sel.id);setTab('ins');refresh();}
   else if(a==='sel-room'){sel={kind:'room',id:b.dataset.id};focusRoom(sel.id);setTab('ins');refresh();}
   else if(a==='focus-room'){focusRoom(b.dataset.id);refresh();}
   else if(a==='center-label'){const r=sel&&sel.kind==='room'&&roomById(sel.id);if(!r)return;pushUndo();r.x=r1((r.bounds[0]+r.bounds[2])/2);r.y=r1((r.bounds[1]+r.bounds[3])/2);save();refresh();}
